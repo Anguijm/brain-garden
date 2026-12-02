@@ -14,13 +14,13 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 48 | 80 |
-| tone | 51 | 85 |
-| clarity | 67 | 45 |
-| creativity | 34 | 70 |
-| energy | 73 | 75 |
-| confidence | 32 | 70 |
-| affection | 69 | 45 |
+| social | 62 | 80 |
+| tone | 58 | 85 |
+| clarity | 64 | 45 |
+| creativity | 44 | 70 |
+| energy | 95 | 75 |
+| confidence | 38 | 70 |
+| affection | 60 | 45 |
 
 ## How they feel about the others
 
