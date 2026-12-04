@@ -40,6 +40,11 @@ last checked.
 Each issue is readable on the web (with links into the rest of this garden) and
 downloadable as the print PDF (source links only).
 
+- **[Vol. 1, No. 21, Week 49, December 2026](2026-w49)**
+  ([download the PDF](pdf/2026-w49.dd779052.pdf)): the stopgap that funds the Navy ends Dec. 11, and a second one could delay
+  nine private repair awards due by March 31; two destroyers home from the Iran war are booked for repairs under half
+  their earlier slots; USS John Warner beat its revised date but finished about 14 months late; a Navy test of a deck
+  robot's map; printed parts as a routine submarine buy; six watch items; and a page of dated events.
 - **[Vol. 1, No. 20, Week 48, November 2026](2026-w48)**
   ([download the PDF](pdf/2026-w48.95fb4e1d.pdf)): the Navy's submarine and destroyer fleets shrink before they grow;
   tagouts stall yard work, and no record we read counts the days; Sen. Roger Wicker calls steam catapults a

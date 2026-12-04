@@ -7,7 +7,7 @@ tags:
 
 This page lists every external link cited anywhere in the garden, article by article, in the order each source first appears in that article. It is generated from the notes at every publish, so it cannot drift from what the articles actually cite.
 
-1531 citations across 151 articles. Some journal and publisher links (DOIs, Wiley, Oxford, Elsevier and similar) sit behind robot checks or paywalls; they open normally in a regular browser and remain the canonical sources.
+1572 citations across 152 articles. Some journal and publisher links (DOIs, Wiley, Oxford, Elsevier and similar) sit behind robot checks or paywalls; they open normally in a regular browser and remain the canonical sources.
 
 ## Projects
 
@@ -595,6 +595,50 @@ This page lists every external link cited anywhere in the garden, article by art
 27. [The Navy's April 2026 operations budget book](https://web.archive.org/web/20260927025227/https://www.secnav.navy.mil/fmc/fmb/Documents/27pres/OMN_Book.pdf)
 28. [the Navy announced](https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4451254/george-h-w-bush-carrier-strike-group-departs-for-deployment/)
 29. [USNI News reported Oct. 29](https://news.usni.org/2026/10/29/long-deployments-to-be-navy-standard-for-next-couple-years-mcpon-cno-say)
+
+### [The Waterfront Brief, Vol. 1 No. 21 (week 49)](projects/waterfront-brief/2026-w49)
+
+1. [H.R. 6500, the current stopgap](https://www.govinfo.gov/content/pkg/BILLS-119hr6500enr/html/BILLS-119hr6500enr.htm)
+2. [USA Today Network reported](https://www.yahoo.com/news/politics/articles/government-shutdown-2026-latest-updates-181031414.html)
+3. [USNI News reported on Nov. 24](https://news.usni.org/?p=126860)
+4. [The Navy's April 2026 operations budget book](https://web.archive.org/web/20260927025227/https://www.secnav.navy.mil/fmc/fmb/Documents/27pres/OMN_Book.pdf)
+5. [Senate appropriators' majority draft of Nov. 16](https://web.archive.org/web/20261118010806/https://www.appropriations.senate.gov/imo/media/doc/def_explanatory_stmt.pdf)
+6. [Political.org reported on Nov. 23](https://political.org/2026/11/23/white-house-sends-congress-anomalies-request-for-billions-in-add-ons-to-stopgap-funding-bill/)
+7. [USNI News reported in November 2019](https://news.usni.org/2019/11/15/continuing-resolution-forcing-navy-to-delay-ship-maintenance-curtail-training)
+8. [President Trump's Aug. 13 memorandum on rebuilding the Navy](https://www.whitehouse.gov/presidential-actions/2026/08/rebuilding-the-united-states-navy-and-americas-shipbuilding-industrial-base/)
+9. [The National Desk reported](https://thenationaldesk.com/news/americas-news-now/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland)
+10. [The U.S. 3rd Fleet said](https://www.cpf.navy.mil/Newsroom/News/Article/4648498/uss-spruance-returns-to-san-diego-following-historic-12-month-combat-deployment/)
+11. [Stars and Stripes reported on Nov. 13](https://www.stripes.com/branches/navy/2026-11-13/navy-destroyer-11-month-deployment-23450500.html)
+12. [Breaking Defense reported on Oct. 28](https://breakingdefense.com/2026/10/navy-faces-years-long-maintenance-crunch-amid-record-breaking-extended-deployments/)
+13. [The June 2025 plan](https://web.archive.org/web/20250709201504/https://www.secnav.navy.mil/fmc/fmb/Documents/26pres/OMN_Book.pdf)
+14. [The Defense Department's Oct. 13 contract announcement](https://www.war.gov/News/Contracts/Contract/Article/4624853/contracts-for-oct-13-2026/)
+15. [Norfolk Naval Shipyard's story, posted Dec. 3 on the Defense Visual Information](https://www.dvidshub.net/news/580626/norfolk-naval-shipyard-completes-extended-availability-uss-john-warner)
+16. [A DVIDS photo taken Nov. 16, 2026](https://www.dvidshub.net/image/10131698/norfolk-naval-shipyard-completes-extended-availability-uss-john-warner)
+17. [The Navy's fiscal 2023 budget book](https://web.archive.org/web/20260315200043/https://www.secnav.navy.mil/fmc/fmb/Documents/23pres/OMN_Book.pdf)
+18. [Vice Adm. Rob Gaucher, the Navy's submarine portfolio manager, told a symposium Nov. 12](https://breakingdefense.com/2026/11/submarine-maintenance-delays-saw-significant-improvements-in-fy26-sub-czar-says/)
+19. [undocked Feb. 26, 2026, DVIDS reported](https://www.dvidshub.net/news/558852/portsmouth-naval-shipyard-undocks-uss-north-dakota-ssn-784)
+20. [Portsmouth finished it Aug. 29](https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4586562/pnsy-returns-north-dakota-to-the-fleet/)
+21. [The fiscal 2024 book](https://web.archive.org/web/20230328150351/https://www.secnav.navy.mil/fmc/fmb/Documents/24pres/OMN_Book.pdf)
+22. [The fiscal 2025 book](https://web.archive.org/web/20240329012805/https://www.secnav.navy.mil/fmc/fmb/Documents/25pres/OMN_Book.pdf)
+23. [The Navy reported](https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4636386/uss-washington-ssn-787-undocks-at-portsmouth-naval-shipyard-on-schedule/)
+24. [Gecko's operations lead said](https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4661966/us-navy-gecko-robotics-test-emat-technology-aboard-uss-mesa-verde/)
+25. [Seapower reported in May](https://seapowermagazine.org/gecko-robotics-komodo-robot-aids-ship-flight-deck-maintenance/)
+26. [Stars and Stripes reported on Oct. 21](https://www.stripes.com/theaters/us/2026-10-21/navy-ai-robotic-ship-inspections-23215705.html)
+27. [The supply office said on Nov. 30](https://www.dvidshub.net/news/580398/navsup-wss-advances-additive-manufacturing-strengthen-fleet-readiness)
+28. [The Navy announced on Aug. 21](https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4580193/navy-removes-bureaucratic-barriers-to-accelerate-3d-printing-and-accelerate-sub/)
+29. [The Navy's 2025 Year in Review for its industrial base program](https://www.secnav.navy.mil/rda/sib/Documents/2025%20Year%20in%20Review%20Report.pdf)
+30. [The Vice Chief of Naval Operations told Congress in April 2026](https://armedservices.house.gov/UploadedFiles/VCNO_Kilby_Statement.pdf)
+31. [the Navy reported Nov. 19](https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4653722/reserve-sailors-strengthen-fleet-readiness-during-training-at-sima-norfolk/)
+32. [the Navy reported Nov. 16](https://www.dvidshub.net/news/579397/fleet-maintenance-director-reviews-expanding-forward-deployed-repair-capabilities)
+33. [ProPublica reported Nov. 24](https://www.propublica.org/article/donald-trump-jr-hadrian-pentagon-loan)
+34. [Maritime Gateway reports](https://www.maritimegateway.com/us-navys-wally-schirra-arrives-at-kattupalli-for-fifth-repair-visit-to-lt-yard/)
+35. [The Herald Business reported Nov. 20](https://biz.heraldcorp.com/article/10944269)
+36. [a July 2026 Navy filing with the Maine Coastal Program says](https://www.maine.gov/moca/sites/maine.gov.moca/files/pnsy-dd2_czma-ccd_15jul2026.pdf)
+37. [the Navy's fiscal 2027 military construction budget book says](https://www.secnav.navy.mil/fmc/fmb/Documents/27pres/MCON_Book.pdf)
+38. [a Sept. 28 Naval Sea Systems Command (NAVSEA) release says](https://www.navsea.navy.mil/Media/News/Article-View/Article/4662840/first-in-decades-phnsy-imf-welcomes-a-new-heavy-lift-crane-to-bolster-submarine/)
+39. [a May 2021 Navy award notice](https://www.navfac.navy.mil/Home/News-Detail/Article/3008225/navfac-atlantic-awards-modification-under-a-firm-fixed-price-contract-for-175-t)
+40. [The Navy's fiscal 2026 military construction book](https://www.secnav.navy.mil/fmc/fmb/Documents/26pres/MCON_Book.pdf)
+41. [the Government Accountability Office (GAO) reported in September](https://files.gao.gov/reports/GAO-26-107830/index.html)
 
 ### [The Waterfront Brief: reference shelf](projects/waterfront-brief/reference-shelf)
 
