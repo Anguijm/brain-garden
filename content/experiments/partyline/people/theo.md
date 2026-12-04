@@ -14,13 +14,13 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 44 | 35 |
-| tone | 35 | 30 |
-| clarity | 82 | 80 |
-| creativity | 52 | 60 |
-| energy | 57 | 45 |
-| confidence | 19 | 35 |
-| affection | 79 | 60 |
+| social | 46 | 35 |
+| tone | 31 | 30 |
+| clarity | 85 | 80 |
+| creativity | 56 | 60 |
+| energy | 73 | 45 |
+| confidence | 23 | 35 |
+| affection | 74 | 60 |
 
 ## How they feel about the others
 
