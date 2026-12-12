@@ -7,7 +7,7 @@ tags:
 
 This page lists every external link cited anywhere in the garden, article by article, in the order each source first appears in that article. It is generated from the notes at every publish, so it cannot drift from what the articles actually cite.
 
-1572 citations across 152 articles. Some journal and publisher links (DOIs, Wiley, Oxford, Elsevier and similar) sit behind robot checks or paywalls; they open normally in a regular browser and remain the canonical sources.
+1604 citations across 153 articles. Some journal and publisher links (DOIs, Wiley, Oxford, Elsevier and similar) sit behind robot checks or paywalls; they open normally in a regular browser and remain the canonical sources.
 
 ## Projects
 
@@ -639,6 +639,41 @@ This page lists every external link cited anywhere in the garden, article by art
 39. [a May 2021 Navy award notice](https://www.navfac.navy.mil/Home/News-Detail/Article/3008225/navfac-atlantic-awards-modification-under-a-firm-fixed-price-contract-for-175-t)
 40. [The Navy's fiscal 2026 military construction book](https://www.secnav.navy.mil/fmc/fmb/Documents/26pres/MCON_Book.pdf)
 41. [the Government Accountability Office (GAO) reported in September](https://files.gao.gov/reports/GAO-26-107830/index.html)
+
+### [The Waterfront Brief, Vol. 1 No. 22 (week 50)](projects/waterfront-brief/2026-w50)
+
+1. [H.R. 6500](https://www.govinfo.gov/content/pkg/BILLS-119hr6500enr/html/BILLS-119hr6500enr.htm)
+2. [The Navy's April 2026 operations budget book](https://web.archive.org/web/20260927025227/https://www.secnav.navy.mil/fmc/fmb/Documents/27pres/OMN_Book.pdf)
+3. [The House bill text](https://docs.house.gov/billsthisweek/20261207/H1520%20ANS%20(FY%202027%20CR).pdf)
+4. [The House Clerk's Roll Call 343](https://clerk.house.gov/evs/2026/roll343.xml)
+5. [USNI News reported in 2019](https://news.usni.org/2019/11/15/continuing-resolution-forcing-navy-to-delay-ship-maintenance-curtail-training)
+6. [USNI News reported in 2017](https://news.usni.org/2017/09/28/navy-using-legally-creative-contract-structure-keep-ship-availabilities-track-despite-continuing-resolutions)
+7. [National Public Radio reported](https://www.kpbs.org/news/politics/2026/12/11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown)
+8. [The Washington Times](https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/)
+9. [The Hill, Dec. 10, 2026](https://thehill.com/homenews/senate/6271842-senate-set-vote-shutdown/)
+10. [USNI News reported Dec. 7](https://news.usni.org/2026/12/07/uss-zumwalt-back-to-navy-after-3-year-modernization-now-underway-in-the-caribbean)
+11. [reported in July](https://www.gao.gov/assets/gao-26-107974.pdf)
+12. [USNI News reported in January](https://news.usni.org/2026/01/21/uss-zumwalt-underway-for-first-time-since-2023-after-missile-refit)
+13. [Naval News reports](https://www.navalnews.com/naval-news/2026/11/u-s-navy-prepares-for-third-zumwalt-hypersonic-upgrade/)
+14. [The Navy's release](https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4668841/pearl-harbor-naval-shipyard-returns-illinois-to-the-fleet/)
+15. [the yard's undocking release](https://www.navsea.navy.mil/Media/News/Article/4535400/uss-illinois-successfully-undocks-at-pearl-harbor-naval-shipyard/)
+16. [Portsmouth](https://www.dvidshub.net/news/558852/portsmouth-naval-shipyard-undocks-uss-north-dakota-ssn-784)
+17. [the Navy](https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4586562/pnsy-returns-north-dakota-to-the-fleet/)
+18. [Norfolk's Dec. 3 story](https://www.dvidshub.net/news/580626/norfolk-naval-shipyard-completes-extended-availability-uss-john-warner)
+19. [photo taken Nov. 16](https://www.dvidshub.net/image/10131698/norfolk-naval-shipyard-completes-extended-availability-uss-john-warner)
+20. [Norfolk's undocking release](https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4450770/norfolk-naval-shipyard-undocks-uss-john-warner/)
+21. [Bardex Corporation's Sept. 22 release, carried by gCaptain](https://gcaptain.com/transforming-the-river-port-llc-shipyard-expanding-whats-possible/)
+22. [The Navy's Danville center, which Austal USA operates, reported Oct. 30](https://oceannews.com/news/defense/chief-of-naval-operations-tours-austal-usa-additive-manufacturing-center-of-excellence/)
+23. [3D Printing Industry reported May 13](https://3dprintingindustry.com/news/aml3d-deploys-portable-metal-printer-to-us-navys-manufacturing-hub-251376)
+24. [USNI News reported Dec. 1](https://news.usni.org/2026/12/01/attack-boat-uss-colorado-wraps-repair-period-in-australia)
+25. [the Navy release](https://seapowermagazine.org/allied-team-successfully-completes-4thh-submarine-maintenance-period-in-western-australia/)
+26. [The Aug. 13 White House memo](https://www.whitehouse.gov/presidential-actions/2026/08/rebuilding-the-united-states-navy-and-americas-shipbuilding-industrial-base/)
+27. [positioned more than 100 keel, side and roll-off blocks](https://www.navsea.navy.mil/Media/News/Article/4578015/the-impossible-turnaround-of-dry-dock-2-at-phnsy/)
+28. [Defense Daily reported Nov. 12](https://www.defensedaily.com/hasc-dem-leaders-reveal-navy-did-not-notify-congress-of-submarine-grounding-incident-sub-triad-leaders-relieved/navy-usmc/)
+29. [the fourth Military Sealift Command ship to visit in four years](https://www.cpf.navy.mil/Newsroom/News/Article/4671598/growing-us-india-maritime-partnership-us-naval-ship-wally-schirra-completes-vis/)
+30. [the Philadelphia Inquirer reported Nov. 24](https://www.inquirer.com/news/hanwha-accident-navy-yard-20261124.html)
+31. [The Defense Post reported Dec. 9](https://thedefensepost.com/2026/12/09/turbine-generators-us-nuclear-warships/)
+32. [A War on the Rocks essay of Oct. 7](https://warontherocks.com/2026/10/cogs-of-war/the-navys-missing-welders-are-stocking-shelves/)
 
 ### [The Waterfront Brief: reference shelf](projects/waterfront-brief/reference-shelf)
 

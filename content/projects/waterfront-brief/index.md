@@ -40,6 +40,11 @@ last checked.
 Each issue is readable on the web (with links into the rest of this garden) and
 downloadable as the print PDF (source links only).
 
+- **[Vol. 1, No. 22, Week 50, December 2026](2026-w50)**
+  ([download the PDF](pdf/2026-w50.bc8356bf.pdf)): held for the Senate vote, which passed the Navy's stopgap 82 to 14 on Dec.
+  11; the stopgap now runs to March 19, and nine private repair award dates fall inside its window; USS Zumwalt left
+  Ingalls after its hypersonic missile refit, about 14 months later than earlier plans; Pearl Harbor finished USS
+  Illinois 152 days after undocking, faster than the two boats before it; plus ten watch items and the events page.
 - **[Vol. 1, No. 21, Week 49, December 2026](2026-w49)**
   ([download the PDF](pdf/2026-w49.dd779052.pdf)): the stopgap that funds the Navy ends Dec. 11, and a second one could delay
   nine private repair awards due by March 31; two destroyers home from the Iran war are booked for repairs under half
