@@ -14,7 +14,7 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 82 | 50 |
+| social | 90 | 50 |
 | tone | 48 | 50 |
 | clarity | 56 | 60 |
 | creativity | 24 | 30 |
