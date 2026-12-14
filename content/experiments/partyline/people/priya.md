@@ -14,13 +14,13 @@ Sharp, competitive, brutally honest. Wins trivia and lets everyone know.
 
 | scale | now | resting |
 |---|---|---|
-| social | 100 | 55 |
-| tone | 33 | 40 |
-| clarity | 81 | 85 |
-| creativity | 39 | 45 |
+| social | 86 | 55 |
+| tone | 36 | 40 |
+| clarity | 80 | 85 |
+| creativity | 36 | 45 |
 | energy | 100 | 65 |
-| confidence | 82 | 85 |
-| affection | 38 | 35 |
+| confidence | 87 | 85 |
+| affection | 37 | 35 |
 
 ## How they feel about the others
 
