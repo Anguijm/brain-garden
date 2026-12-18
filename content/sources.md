@@ -7,7 +7,7 @@ tags:
 
 This page lists every external link cited anywhere in the garden, article by article, in the order each source first appears in that article. It is generated from the notes at every publish, so it cannot drift from what the articles actually cite.
 
-1604 citations across 153 articles. Some journal and publisher links (DOIs, Wiley, Oxford, Elsevier and similar) sit behind robot checks or paywalls; they open normally in a regular browser and remain the canonical sources.
+1626 citations across 154 articles. Some journal and publisher links (DOIs, Wiley, Oxford, Elsevier and similar) sit behind robot checks or paywalls; they open normally in a regular browser and remain the canonical sources.
 
 ## Projects
 
@@ -674,6 +674,31 @@ This page lists every external link cited anywhere in the garden, article by art
 30. [the Philadelphia Inquirer reported Nov. 24](https://www.inquirer.com/news/hanwha-accident-navy-yard-20261124.html)
 31. [The Defense Post reported Dec. 9](https://thedefensepost.com/2026/12/09/turbine-generators-us-nuclear-warships/)
 32. [A War on the Rocks essay of Oct. 7](https://warontherocks.com/2026/10/cogs-of-war/the-navys-missing-welders-are-stocking-shelves/)
+
+### [The Waterfront Brief, Vol. 1 No. 23 (week 51)](projects/waterfront-brief/2026-w51)
+
+1. [USNI News reported](https://news.usni.org/2026/09/23/3-years-of-middle-east-combat-altering-how-navy-supplies-maintains-fleet-leaders-say)
+2. [Defense News reported on Dec. 9](https://www.defensenews.com/naval/2026/12/09/us-navy-to-eliminate-most-post-shakedown-availability-for-virginia-class-subs/)
+3. [Naval News](https://www.navalnews.com/naval-news/2026/11/us-submarine-industrial-base-cuts-maintenance-delays/)
+4. [GAO-17-418](https://www.gao.gov/products/gao-17-418)
+5. [The Navy's Dec. 14 release](https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4678328/uss-abraham-lincoln-arrives-in-bremerton-for-dpia/)
+6. [The Navy's April 2026 fiscal 2027 maintenance budget book](https://web.archive.org/web/20260927025227/https://www.secnav.navy.mil/fmc/fmb/Documents/27pres/OMN_Book.pdf)
+7. [The fiscal 2026 budget book](https://web.archive.org/web/20250709201504/https://www.secnav.navy.mil/fmc/fmb/Documents/26pres/OMN_Book.pdf)
+8. [Roll Call reported Dec. 17](https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house)
+9. [Military Times, via Yahoo, Dec. 17](https://www.yahoo.com/news/politics/articles/senators-prepared-weekend-ndaa-remains-012054908.html)
+10. [The Hill, via Yahoo, Dec. 17](https://www.yahoo.com/news/politics/articles/senate-scrambles-save-ndaa-house-222949594.html)
+11. [197 to 224 on Dec. 10](https://clerk.house.gov/Votes/2026351)
+12. [212 to 216 on Dec. 15](https://www.stripes.com/theaters/us/2026-12-15/house-procedural-vote-defense-bill-fails-23770812.html)
+13. [The Navy release of Dec. 8](https://www.cpf.navy.mil/Newsroom/News/Article/4673238/navy-re-establishes-sima-pearl-harbor-strengthening-sailor-maintenance-skills-f/)
+14. [Stars and Stripes reported Dec. 9](https://www.stripes.com/branches/navy/2026-12-09/navy-ship-repair-unit-pearl-harbor-23717092.html)
+15. [The Defense Post reported Dec. 15](https://thedefensepost.com/2026/12/15/samsung-ship-repair-us-navy/)
+16. [HD HHI's 2024 release, carried by Naval News](https://www.navalnews.com/naval-news/2024/07/south-koreas-hd-hhi-inks-mro-agreement-with-the-us-navy/)
+17. [Hanwha Ocean signed July 22, 2024](https://www.navalnews.com/naval-news/2024/08/hanwha-ocean-becomes-first-south-korean-shipyard-to-secure-u-s-navy-mro-contract/)
+18. [Maritime Executive](https://maritime-executive.com/article/samsung-heavy-industries-certified-for-us-navy-maintenance-projects)
+19. [A second Maritime Executive page](https://maritime-executive.com/article/u-s-navy-expands-maintenance-and-repair-work-with-south-korea-s-shipyards)
+20. [The Navy release](https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4679672/mid-atlantic-regional-maintenance-center-returns-uss-gravely-to-the-fleet-ahead-of-schedule/)
+21. [the White House](https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/)
+22. [PBS](https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown)
 
 ### [The Waterfront Brief: reference shelf](projects/waterfront-brief/reference-shelf)
 

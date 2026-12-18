@@ -40,6 +40,11 @@ last checked.
 Each issue is readable on the web (with links into the rest of this garden) and
 downloadable as the print PDF (source links only).
 
+- **[Vol. 1, No. 23, Week 51, December 2026](2026-w51)**
+  ([download the PDF](pdf/2026-w51.cc8493c1.pdf)): a Navy list released to the brief under the Freedom of Information Act
+  gives one reason, "Funding Deficit," for all 18 canceled maintenance periods on it, and three more ships slip into
+  fiscal 2028; the Navy says most Virginia-class boats will skip the yard period after delivery; USS Abraham Lincoln
+  is at Puget Sound with no stated end date for its docking; plus four watch items and the events page.
 - **[Vol. 1, No. 22, Week 50, December 2026](2026-w50)**
   ([download the PDF](pdf/2026-w50.bc8356bf.pdf)): held for the Senate vote, which passed the Navy's stopgap 82 to 14 on Dec.
   11; the stopgap now runs to March 19, and nine private repair award dates fall inside its window; USS Zumwalt left
