@@ -14,7 +14,7 @@ Sharp, competitive, brutally honest. Wins trivia and lets everyone know.
 
 | scale | now | resting |
 |---|---|---|
-| social | 97 | 55 |
+| social | 100 | 55 |
 | tone | 38 | 40 |
 | clarity | 86 | 85 |
 | creativity | 37 | 45 |
