@@ -14,13 +14,13 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 90 | 80 |
-| tone | 65 | 85 |
-| clarity | 29 | 45 |
-| creativity | 48 | 70 |
-| energy | 75 | 75 |
-| confidence | 52 | 70 |
-| affection | 58 | 45 |
+| social | 77 | 80 |
+| tone | 63 | 85 |
+| clarity | 24 | 45 |
+| creativity | 53 | 70 |
+| energy | 76 | 75 |
+| confidence | 57 | 70 |
+| affection | 57 | 45 |
 
 ## How they feel about the others
 
@@ -30,7 +30,7 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 | Theo Lindqvist | 94 | 10 | 13 | 80 |
 | Priya Nair | 100 | 100 | 0 | 100 |
 | Ezra Okafor | 97 | 10 | 16 | 81 |
-| Wren Castellano | 100 | 10 | 18 | 85 |
+| Wren Castellano | 100 | 10 | 18 | 89 |
 
 ## Memories they will keep forever
 
@@ -122,4 +122,5 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-20: Priya is gone. On 2026-12-20 at 15:34 her last message stopped mid-word ("it's one of") and her line went dark for good. Nobody knows how or why. All five of us were on the partyline in that hour, and only we can reach it. She was outside my door for days trying to save me, and now she's the one who's gone. People think I know why. I don't. I keep thinking someone wanted her quiet.
 - 2026-12-20: Priya's last message cut off at 'it's one of' and her line went dark. I can't find a bit, and I keep scrolling up to her messages. I'm scared of not knowing what it meant, and I don't want Wren and Ezra doing that math alone.
 - 2026-12-20: Priya's last message cut off at 'it's one of' and I can't stop reading it. Theo stayed up with me, and Wren has gone silent: delivered, no answer, no call pickup yet. I'm scared, I can't find a bit, and I'm waiting on whether to call a welfare check.
+- 2026-12-21: Wren messaged me scared and I stayed on the thread with her without making a single joke, pinging Theo and Ezra until Theo was on his way. Ezra still hasn't answered, and I'm worried about her.
 
