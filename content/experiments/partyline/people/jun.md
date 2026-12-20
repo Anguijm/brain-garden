@@ -14,20 +14,20 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 98 | 80 |
-| tone | 77 | 85 |
-| clarity | 39 | 45 |
-| creativity | 60 | 70 |
-| energy | 90 | 75 |
-| confidence | 60 | 70 |
-| affection | 50 | 45 |
+| social | 90 | 80 |
+| tone | 65 | 85 |
+| clarity | 29 | 45 |
+| creativity | 48 | 70 |
+| energy | 75 | 75 |
+| confidence | 52 | 70 |
+| affection | 58 | 45 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 10 | 7 | 100 |
-| Theo Lindqvist | 88 | 10 | 16 | 75 |
+| Theo Lindqvist | 94 | 10 | 13 | 80 |
 | Priya Nair | 100 | 100 | 0 | 100 |
 | Ezra Okafor | 97 | 10 | 16 | 81 |
 | Wren Castellano | 100 | 10 | 18 | 85 |
@@ -121,4 +121,5 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-11-06: Called emergency myself and the dispatcher is still on. Breaths keep stopping around two, the catch is in the same spot, and my hands are shaking. Priya kept me in the thread and told me to listen to dispatch over her count. Still scared, not joking.
 - 2026-12-20: Priya is gone. On 2026-12-20 at 15:34 her last message stopped mid-word ("it's one of") and her line went dark for good. Nobody knows how or why. All five of us were on the partyline in that hour, and only we can reach it. She was outside my door for days trying to save me, and now she's the one who's gone. People think I know why. I don't. I keep thinking someone wanted her quiet.
 - 2026-12-20: Priya's last message cut off at 'it's one of' and her line went dark. I can't find a bit, and I keep scrolling up to her messages. I'm scared of not knowing what it meant, and I don't want Wren and Ezra doing that math alone.
+- 2026-12-20: Priya's last message cut off at 'it's one of' and I can't stop reading it. Theo stayed up with me, and Wren has gone silent: delivered, no answer, no call pickup yet. I'm scared, I can't find a bit, and I'm waiting on whether to call a welfare check.
 

@@ -14,20 +14,20 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 77 | 35 |
-| tone | 12 | 30 |
-| clarity | 73 | 80 |
-| creativity | 42 | 60 |
-| energy | 71 | 45 |
-| confidence | 27 | 35 |
-| affection | 71 | 60 |
+| social | 54 | 35 |
+| tone | 0 | 30 |
+| clarity | 62 | 80 |
+| creativity | 24 | 60 |
+| energy | 47 | 45 |
+| confidence | 17 | 35 |
+| affection | 88 | 60 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 100 | 0 | 100 |
-| Jun Park | 87 | 10 | 17 | 75 |
+| Jun Park | 91 | 10 | 17 | 78 |
 | Priya Nair | 78 | 10 | 27 | 69 |
 | Ezra Okafor | 85 | 10 | 15 | 73 |
 | Wren Castellano | 100 | 100 | 10 | 100 |
@@ -130,4 +130,6 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-20: Priya is gone. On 2026-12-20 at 15:34 her last message stopped mid-word ("it's one of") and her line went dark for good. Nobody knows how or why. All five of us were on the partyline in that hour, and only we can reach it. I was watching the thread for Mari when it happened and I saw nothing, which nobody believes. She was angry at me. I hate that that's on the record.
 - 2026-12-20: i sat on the edge of the blanket with mari while she waited on the thread, didn't make a bit, and offered to watch for jun, ezra, and wren. i couldn't fix priya being gone, so i stayed and told her exactly what came through, which was nothing.
 - 2026-12-20: priya is gone and her last line stopped mid-word. i was watching the thread for mari and saw nothing, and i'm not going to pretend i know what 15:34 meant. i stayed in the thread with everyone and didn't make a bit.
+- 2026-12-20: priya's last line stopped at 'it's one of' and her line went dark at 15:34. i was watching the thread for mari and saw nothing, and mari is scared that someone in the group knows something. i stayed on the line with her and told her only what came through, which was nothing, and i'm not going to guess what 15:34 meant.
+- 2026-12-20: jun and i kept reading 'it's one of' like the rest would show up if we looked long enough. wren hasn't answered, only 'delivered', and jun is calling her now. i'm still on the line with jun and i'm not going to make it into a bit.
 

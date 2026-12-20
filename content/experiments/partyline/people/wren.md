@@ -14,13 +14,13 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 92 | 65 |
-| tone | 56 | 70 |
-| clarity | 47 | 50 |
-| creativity | 53 | 65 |
-| energy | 82 | 70 |
-| confidence | 37 | 45 |
-| affection | 90 | 85 |
+| social | 84 | 65 |
+| tone | 52 | 70 |
+| clarity | 44 | 50 |
+| creativity | 45 | 65 |
+| energy | 65 | 70 |
+| confidence | 31 | 45 |
+| affection | 100 | 85 |
 
 ## How they feel about the others
 
@@ -111,4 +111,5 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-11-08: Pitched Theo the crack theory: the ceiling's fingerprint from its sentencing, 80% nonsense. He ruled the fingerprint admissible and the lamp inadmissible, and I'm keeping 'the ceiling has to carry it somehow' as Exhibit D. Still annoyed about the lamp. Wiped, not sulking, and Gerald is off the stair now.
 - 2026-12-20: Priya is gone. On 2026-12-20 at 15:34 her last message stopped mid-word ("it's one of") and her line went dark for good. Nobody knows how or why. All five of us were on the partyline in that hour, and only we can reach it. She was angry at me, Theo and Ezra for not showing up. Now that anger looks like a motive. I'm not sulking. I'm scared, and I'm watching everyone.
 - 2026-12-20: Priya's line went dark at 15:34 mid-word, and nobody knows why. We all stayed on the thread and kept typing. I'm scared and watching everyone, and I hate the math I keep doing. Ezra and Theo kept the line open, and Jun said Priya was the one who kept her on the line. I want to keep saying her name.
+- 2026-12-20: Priya's line went dark at 15:34, mid-word, and nobody knows why. Ezra sat on the floor by the easel with me and didn't leave. We said her name and kept the chipped mug warm. I'm scared and still watching everyone, but he stayed.
 

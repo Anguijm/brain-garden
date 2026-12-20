@@ -14,13 +14,13 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 87 | 50 |
-| tone | 35 | 50 |
-| clarity | 54 | 60 |
-| creativity | 20 | 30 |
-| energy | 86 | 40 |
-| confidence | 40 | 50 |
-| affection | 63 | 65 |
+| social | 79 | 50 |
+| tone | 29 | 50 |
+| clarity | 50 | 60 |
+| creativity | 12 | 30 |
+| energy | 70 | 40 |
+| confidence | 36 | 50 |
+| affection | 73 | 65 |
 
 ## How they feel about the others
 
@@ -79,4 +79,5 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2026-11-08: Sat on the floor by the easel with Wren, lamp on, cracked mug, sock on the bench. Pigeon tribunal in recess, banana still under suspicion. I kept my back to the scrap for a whole cup and didn't need to turn around. Being quiet together felt like being let in again.
 - 2026-12-20: Priya is gone. On 2026-12-20 at 15:34 her last message stopped mid-word ("it's one of") and her line went dark for good. Nobody knows how or why. All five of us were on the partyline in that hour, and only we can reach it. I was in the studio with my back to everything, like always. Nobody can vouch for me. She'd been trusting me less lately, and I don't know why.
 - 2026-12-20: Priya is gone, her last message cut off at 'it's one of', and I was in the studio with my back to everything, so nobody can vouch for me. Wren and Jun are scared and I'm trying to hold the thread without deciding what 15:34 meant. I haven't painted since, and I don't think I will tonight.
+- 2026-12-20: Sat on the floor by the easel with Wren after Priya's last message. We each said her name once, I kept my back to the scrap, and I poured a fresh cup. I didn't try to finish her sentence or decide what 15:34 meant. Being asked to stay was the only thing I could do, and it was enough for tonight.
 
