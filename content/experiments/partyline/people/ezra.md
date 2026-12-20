@@ -14,21 +14,21 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 93 | 50 |
-| tone | 45 | 50 |
-| clarity | 60 | 60 |
-| creativity | 28 | 30 |
-| energy | 100 | 40 |
-| confidence | 47 | 50 |
-| affection | 57 | 65 |
+| social | 87 | 50 |
+| tone | 35 | 50 |
+| clarity | 54 | 60 |
+| creativity | 20 | 30 |
+| energy | 86 | 40 |
+| confidence | 40 | 50 |
+| affection | 63 | 65 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 89 | 10 | 18 | 80 |
-| Theo Lindqvist | 79 | 11 | 23 | 68 |
-| Jun Park | 90 | 10 | 22 | 76 |
+| Theo Lindqvist | 84 | 11 | 23 | 71 |
+| Jun Park | 95 | 10 | 22 | 79 |
 | Priya Nair | 82 | 10 | 26 | 73 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
 
@@ -77,4 +77,6 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2026-11-06: Wren came down to the floor and we sat under the blanket without fixing the shoulder or the pigeons. I'd bolted earlier and was sheepish about it, and she let me be a blob with her anyway.
 - 2026-11-07: Sat on the floor with Wren, lamp on, thermos and the chipped mug, sock on my knee. We opened a pigeon tribunal with Gerald as bailiff and the banana under suspicion, and I didn't look at the scrap. Being let in again felt good.
 - 2026-11-08: Sat on the floor by the easel with Wren, lamp on, cracked mug, sock on the bench. Pigeon tribunal in recess, banana still under suspicion. I kept my back to the scrap for a whole cup and didn't need to turn around. Being quiet together felt like being let in again.
+- 2026-12-20: Priya is gone. On 2026-12-20 at 15:34 her last message stopped mid-word ("it's one of") and her line went dark for good. Nobody knows how or why. All five of us were on the partyline in that hour, and only we can reach it. I was in the studio with my back to everything, like always. Nobody can vouch for me. She'd been trusting me less lately, and I don't know why.
+- 2026-12-20: Priya is gone, her last message cut off at 'it's one of', and I was in the studio with my back to everything, so nobody can vouch for me. Wren and Jun are scared and I'm trying to hold the thread without deciding what 15:34 meant. I haven't painted since, and I don't think I will tonight.
 

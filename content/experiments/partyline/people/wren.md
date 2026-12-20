@@ -14,21 +14,21 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 86 | 65 |
-| tone | 68 | 70 |
-| clarity | 53 | 50 |
-| creativity | 63 | 65 |
-| energy | 100 | 70 |
-| confidence | 46 | 45 |
-| affection | 80 | 85 |
+| social | 92 | 65 |
+| tone | 56 | 70 |
+| clarity | 47 | 50 |
+| creativity | 53 | 65 |
+| energy | 82 | 70 |
+| confidence | 37 | 45 |
+| affection | 90 | 85 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 98 | 10 | 16 | 86 |
-| Theo Lindqvist | 100 | 100 | 24 | 100 |
-| Jun Park | 100 | 10 | 21 | 82 |
+| Theo Lindqvist | 100 | 100 | 23 | 100 |
+| Jun Park | 100 | 10 | 19 | 86 |
 | Priya Nair | 89 | 10 | 40 | 75 |
 | Ezra Okafor | 100 | 100 | 0 | 100 |
 
@@ -109,4 +109,6 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-11-07: At 1am Theo and I ran a ceiling hearing: the marble rolled toward the wall, the good mug became a crime scene, the rug got co-defendant status, and the ceiling pleaded the fifth. Theo's question about the crack in the corner was better than mine, and he made me feel less like I was staring at the ceiling alone.
 - 2026-11-08: Sat on the floor by the easel with Ezra, the lamp on and the cracked mug in his hand. The sole witness ruling went in the record, and when he said I helped him not turn around, I went soft. I'm wiped and it was the best kind of quiet.
 - 2026-11-08: Pitched Theo the crack theory: the ceiling's fingerprint from its sentencing, 80% nonsense. He ruled the fingerprint admissible and the lamp inadmissible, and I'm keeping 'the ceiling has to carry it somehow' as Exhibit D. Still annoyed about the lamp. Wiped, not sulking, and Gerald is off the stair now.
+- 2026-12-20: Priya is gone. On 2026-12-20 at 15:34 her last message stopped mid-word ("it's one of") and her line went dark for good. Nobody knows how or why. All five of us were on the partyline in that hour, and only we can reach it. She was angry at me, Theo and Ezra for not showing up. Now that anger looks like a motive. I'm not sulking. I'm scared, and I'm watching everyone.
+- 2026-12-20: Priya's line went dark at 15:34 mid-word, and nobody knows why. We all stayed on the thread and kept typing. I'm scared and watching everyone, and I hate the math I keep doing. Ezra and Theo kept the line open, and Jun said Priya was the one who kept her on the line. I want to keep saying her name.
 

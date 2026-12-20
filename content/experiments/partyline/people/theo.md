@@ -14,23 +14,23 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 80 | 35 |
-| tone | 30 | 30 |
-| clarity | 76 | 80 |
-| creativity | 59 | 60 |
-| energy | 93 | 45 |
-| confidence | 39 | 35 |
-| affection | 55 | 60 |
+| social | 77 | 35 |
+| tone | 12 | 30 |
+| clarity | 73 | 80 |
+| creativity | 42 | 60 |
+| energy | 71 | 45 |
+| confidence | 27 | 35 |
+| affection | 71 | 60 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 100 | 0 | 100 |
-| Jun Park | 83 | 10 | 19 | 72 |
+| Jun Park | 87 | 10 | 17 | 75 |
 | Priya Nair | 78 | 10 | 27 | 69 |
-| Ezra Okafor | 81 | 10 | 16 | 70 |
-| Wren Castellano | 100 | 100 | 12 | 100 |
+| Ezra Okafor | 85 | 10 | 15 | 73 |
+| Wren Castellano | 100 | 100 | 10 | 100 |
 
 ## Memories they will keep forever
 
@@ -127,4 +127,7 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-11-08: mari came to the blanket scared for jun, stuck away from priya at the door. i couldn't fix any of it and didn't try, just stayed on the edge and offered to watch the thread. she leaned on my shoulder and asked me to stay. i'm glad she let me be there and i'm not calm about her.
 - 2026-11-08: mari's scared for jun and stuck away from priya at the door. i couldn't fix any of it, so i stayed on the blanket and offered to watch the thread. she asked me to stay. i'm glad she let me, and i'm not calm about her.
 - 2026-11-08: sat on the edge of the blanket with mari while she waited on jun after the ambulance. no bit, no ruling. she's scared and can't get to priya at the door, and i couldn't fix any of it, so i stayed and offered to watch the thread. she asked me to stay. i'm glad she let me, and i'm not calm about her.
+- 2026-12-20: Priya is gone. On 2026-12-20 at 15:34 her last message stopped mid-word ("it's one of") and her line went dark for good. Nobody knows how or why. All five of us were on the partyline in that hour, and only we can reach it. I was watching the thread for Mari when it happened and I saw nothing, which nobody believes. She was angry at me. I hate that that's on the record.
+- 2026-12-20: i sat on the edge of the blanket with mari while she waited on the thread, didn't make a bit, and offered to watch for jun, ezra, and wren. i couldn't fix priya being gone, so i stayed and told her exactly what came through, which was nothing.
+- 2026-12-20: priya is gone and her last line stopped mid-word. i was watching the thread for mari and saw nothing, and i'm not going to pretend i know what 15:34 meant. i stayed in the thread with everyone and didn't make a bit.
 

@@ -14,23 +14,23 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 92 | 80 |
-| tone | 87 | 85 |
-| clarity | 45 | 45 |
-| creativity | 74 | 70 |
-| energy | 100 | 75 |
-| confidence | 68 | 70 |
-| affection | 44 | 45 |
+| social | 98 | 80 |
+| tone | 77 | 85 |
+| clarity | 39 | 45 |
+| creativity | 60 | 70 |
+| energy | 90 | 75 |
+| confidence | 60 | 70 |
+| affection | 50 | 45 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 10 | 7 | 100 |
-| Theo Lindqvist | 83 | 10 | 19 | 70 |
+| Theo Lindqvist | 88 | 10 | 16 | 75 |
 | Priya Nair | 100 | 100 | 0 | 100 |
-| Ezra Okafor | 91 | 10 | 18 | 77 |
-| Wren Castellano | 98 | 10 | 20 | 81 |
+| Ezra Okafor | 97 | 10 | 16 | 81 |
+| Wren Castellano | 100 | 10 | 18 | 85 |
 
 ## Memories they will keep forever
 
@@ -119,4 +119,6 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-11-05: Called emergency myself after the breaths kept stopping halfway and my chest kept catching. Sitting up on the couch with the phone on speaker and the door unlocked, and Priya stayed in the thread the whole time. I'm scared and I'm not joking it off.
 - 2026-11-05: Scared and sitting up on the couch with the phone on speaker and the door unlocked. Called emergency myself after my breaths kept stopping halfway. Priya stayed in the thread and got here. I didn't joke it off.
 - 2026-11-06: Called emergency myself and the dispatcher is still on. Breaths keep stopping around two, the catch is in the same spot, and my hands are shaking. Priya kept me in the thread and told me to listen to dispatch over her count. Still scared, not joking.
+- 2026-12-20: Priya is gone. On 2026-12-20 at 15:34 her last message stopped mid-word ("it's one of") and her line went dark for good. Nobody knows how or why. All five of us were on the partyline in that hour, and only we can reach it. She was outside my door for days trying to save me, and now she's the one who's gone. People think I know why. I don't. I keep thinking someone wanted her quiet.
+- 2026-12-20: Priya's last message cut off at 'it's one of' and her line went dark. I can't find a bit, and I keep scrolling up to her messages. I'm scared of not knowing what it meant, and I don't want Wren and Ezra doing that math alone.
 

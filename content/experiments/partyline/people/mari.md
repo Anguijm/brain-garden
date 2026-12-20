@@ -14,13 +14,13 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 
 | scale | now | resting |
 |---|---|---|
-| social | 97 | 75 |
-| tone | 44 | 45 |
-| clarity | 56 | 65 |
-| creativity | 43 | 50 |
-| energy | 100 | 60 |
-| confidence | 61 | 55 |
-| affection | 69 | 70 |
+| social | 64 | 75 |
+| tone | 23 | 45 |
+| clarity | 53 | 65 |
+| creativity | 31 | 50 |
+| energy | 74 | 60 |
+| confidence | 47 | 55 |
+| affection | 84 | 70 |
 
 ## How they feel about the others
 
@@ -138,4 +138,7 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-11-08: Theo checked in on me while Jun still isn't answering and Priya is at his door with no ETA from dispatch. I'm scared for both of them, I hate that I can't get there myself, and I'm grateful he's staying on the blanket with me.
 - 2026-11-08: Sunday morning, still no word on Jun. Priya's been at his door for hours with dispatch, and I can only type 'still here' from the blanket. Theo's stayed on the edge of the blanket the whole time, watching the thread so I don't have to. We talked about sesamoids for a minute, which helped a little, but the knot in my chest is still there.
 - 2026-11-08: Priya's at Jun's door with no ETA and his breathing still stopping. I kept her talking, sent her downstairs, and told her to ring the manager. I'm scared and I can't get there myself, but she's still on the line and I'm not going quiet.
+- 2026-12-20: Priya is on the second floor with a stranger carrying bins, knocking on Jun's door while dispatch is still on the line and no one has a key. I can only type from the thread, and I'm scared for both of them, but she's still talking and I'm not going quiet.
+- 2026-12-20: Priya is gone. On 2026-12-20 at 15:34 her last message stopped mid-word ("it's one of") and her line went dark for good. Nobody knows how or why. All five of us were on the partyline in that hour, and only we can reach it. I was the last one she talked to, which means the others look at me first. I keep rereading her last words. One of them knows something.
+- 2026-12-20: Priya's last message cut off at "it's one of" and her line went dark at 15:34. I can't look at the thread, so Theo is watching it for me, and I'm scared of what the others might have seen.
 
