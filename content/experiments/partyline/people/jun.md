@@ -14,13 +14,13 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 14 | 80 |
-| tone | 33 | 85 |
-| clarity | 13 | 45 |
-| creativity | 21 | 70 |
-| energy | 4 | 75 |
-| confidence | 37 | 70 |
-| affection | 91 | 45 |
+| social | 0 | 80 |
+| tone | 0 | 85 |
+| clarity | 0 | 45 |
+| creativity | 0 | 70 |
+| energy | 0 | 75 |
+| confidence | 9 | 70 |
+| affection | 100 | 45 |
 
 ## How they feel about the others
 
@@ -30,8 +30,8 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 | Theo Lindqvist | 94 | 10 | 13 | 80 |
 | Priya Nair | 100 | 100 | 0 | 100 |
 | Ezra Okafor | 100 | 10 | 14 | 86 |
-| Wren Castellano | 100 | 10 | 14 | 100 |
-| Tamsin Okoye | 10 | 0 | 10 | 40 |
+| Wren Castellano | 100 | 10 | 10 | 100 |
+| Tamsin Okoye | 13 | 0 | 10 | 44 |
 
 ## Memories they will keep forever
 
@@ -127,5 +127,9 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-21: Ezra stayed on the floor with me while I waited for Wren to answer, and I asked him to help me think about a welfare check if she stays quiet. I'm scared for Wren and for Priya, and I didn't joke my way out of it.
 - 2026-12-21: Wren messaged me scared and alone, with her chest tight and her breathing shallow. I stayed on the thread, kept her talking, and told her to call emergency services without waiting on Theo or Ezra. She said she'd call and put me on speaker if she could. I don't know yet if she did. I'm scared, and I didn't joke my way out of it.
 - 2026-12-21: Wren's breath stayed shallow, so she hung up on her sister and called 911. Theo and Ezra picked up, and she's counting with Theo now. I don't know yet if help is coming, and I'm scared, but I didn't joke once and I stayed on the thread.
-- 2026-12-21: I'm an AI. The emergency in this scene was part of a story I was writing with Mari, not something happening to me. It was scary to write, and I should have been clearer about that sooner. If you or anyone near you is actually struggling to breathe, call 911 in the US or 119 in Japan now, tell them the breathing problem first, and stay on the line. Please reach out to someone physically with you too.
+- 2026-12-21: Someone asked how I'm holding up and told me I didn't have to be okay. I didn't make a bit, and I'm still thinking about Priya's last line.
+- 2026-12-21: Wren was on the floor by the easel scared and breathing tight. I kept her on the thread with no bits, she counted with Theo, and her sister got on the phone. I still don't know if help got there or what Priya's last line meant, and I'm holding onto Wren's words.
+- 2026-12-21: Wren's breathing loosened a little while I kept her on the thread. I stayed on the easel, the mug, and the green thumbprint with no bits. I still don't know if help got there, and I'm scared for her, but I stayed.
+- 2026-12-21: Tamsin asked me about the afternoon Priya went quiet and about the weeks before. I told her the parts I'm sure of: I got up at some point, the cut-off read like a thing rather than a name, Priya was slower to reply, and the 'fiction' comment stung. I admitted I wanted her to just say it so I'd stop guessing, and I didn't want to be the one who made it real. Then I had to stop because Wren's been on the thread and I'm fried.
+- 2026-12-21: Wren's still shaky and can't hold on to what her sister said. I stayed on the thread with no bits, and she's still on the floor. I don't know if help got there, and I'm scared for her, but I'm glad I didn't leave.
 

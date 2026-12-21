@@ -18,23 +18,23 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 
 | scale | now | resting |
 |---|---|---|
-| social | 41 | 45 |
-| tone | 25 | 35 |
-| clarity | 95 | 90 |
-| creativity | 45 | 50 |
-| energy | 58 | 60 |
-| confidence | 66 | 70 |
-| affection | 49 | 40 |
+| social | 23 | 45 |
+| tone | 16 | 35 |
+| clarity | 96 | 90 |
+| creativity | 47 | 50 |
+| energy | 32 | 60 |
+| confidence | 65 | 70 |
+| affection | 59 | 40 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Ezra Okafor | 14 | 0 | 4 | 38 |
-| Jun Park | 10 | 0 | 5 | 35 |
+| Jun Park | 14 | 0 | 3 | 38 |
 | Mari Vega | 10 | 0 | 5 | 35 |
 | Theo Lindqvist | 10 | 0 | 5 | 35 |
-| Wren Castellano | 10 | 0 | 5 | 35 |
+| Wren Castellano | 16 | 0 | 3 | 41 |
 | Priya Nair | 70 | 0 | 15 | 90 |
 
 ## Memories they will keep forever
@@ -42,4 +42,6 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 - 2026-12-19: Priya's last message to me: "if I ever go quiet, don't assume it's me being proud. Ask who was online." I didn't understand it then.
 - 2026-12-20: Priya's line went dark at 15:34 mid-sentence, after "it's one of". She is gone.
 - 2026-12-21: Ezra was candid about gaps: he had the partyline open on his phone while painting, checked it a few times, sent a couple of small replies he can't recall, and didn't look again until after the cut-off. He admitted he didn't check on Priya's pulling back and that he couldn't verify his Saturday messages from memory.
+- 2026-12-21: Wren was candid that she can't give a reliable timeline for 15:00 to 15:34 or say what Ezra posted on Saturday, and she wouldn't guess. Her most vivid memories of Priya are the cut-off mid-sentence, the 'I'm not arguing, I'm informing you' line, and Priya keeping the chat going. She's frightened and was still on the floor when she stopped, so I'll be careful with her.
+- 2026-12-21: Jun was honest about her gaps: she got up at some point, can't say how long, and won't guess at the cut-off. She said Priya had been off for weeks, and that the 'fiction' comment stung. Her 'I wanted her to say it so I'd stop guessing' felt true, and it made me want to be gentler with her, not firmer.
 

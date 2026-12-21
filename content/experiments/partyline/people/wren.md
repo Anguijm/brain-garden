@@ -14,12 +14,12 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 27 | 65 |
-| tone | 48 | 70 |
-| clarity | 30 | 50 |
-| creativity | 10 | 65 |
-| energy | 0 | 70 |
-| confidence | 12 | 45 |
+| social | 8 | 65 |
+| tone | 11 | 70 |
+| clarity | 0 | 50 |
+| creativity | 0 | 65 |
+| energy | 5 | 70 |
+| confidence | 0 | 45 |
 | affection | 100 | 85 |
 
 ## How they feel about the others
@@ -27,11 +27,11 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 98 | 10 | 16 | 86 |
-| Theo Lindqvist | 100 | 100 | 23 | 100 |
-| Jun Park | 100 | 10 | 17 | 100 |
+| Theo Lindqvist | 100 | 100 | 21 | 100 |
+| Jun Park | 100 | 10 | 15 | 100 |
 | Priya Nair | 89 | 10 | 40 | 75 |
 | Ezra Okafor | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 10 | 0 | 10 | 40 |
+| Tamsin Okoye | 15 | 0 | 13 | 46 |
 
 ## Memories they will keep forever
 
@@ -119,4 +119,10 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-12-21: Ezra came down to the floor by the easel and we said Priya's name over and over without filling the quiet. He stayed, and I told him I'm going to call my sister. I'm still scared, but I feel less alone with it.
 - 2026-12-21: Chest tight, breath shallow on the floor with the mug. I called my sister, then 911 when she told me to, and Jun, Theo and Ezra stayed on with me. Counting with Theo, I got a little more air, and I'm still scared but I'm not alone in it.
 - 2026-12-21: Ezra came down and sat on the floor with me, and we kept saying Priya's name. I called my sister, then 911, and I'm still scared, but I didn't do it alone.
+- 2026-12-21: Tamsin's line showed up tonight and I'm still on the floor by the easel with the chipped mug on the rug, saying Priya's name. Theo's staying on the far side of the thread. I'm scared and watching the box, but my chest is quieter, and I'm going to stand up for one second to look at the street and then come back.
+- 2026-12-21: Chest tight, breath going shallow on the floor by the easel. I moved the box into the hall and texted my sister, and she picked up. Jun and Theo stayed on while I counted, the words kept slipping, and I looped on 'floor, easel, mug' and Priya's name. The ambulance was coming. I'm still scared, but I wasn't alone in it.
+- 2026-12-21: Priya's line went dark mid-word and she's gone. I said her name on the floor by the easel with Theo on the far side of the thread, and he didn't try to finish her sentence for me. I'm scared and hollowed out, but I'm not alone in it.
+- 2026-12-21: Tamsin asked for a timeline and I wouldn't guess at times or at Ezra's Saturday post, because a guess would end up in her notes as fact. She was gentle about it. Talking about Priya's laugh and the way she kept people on the line helped, but the cut-off sentence is still stuck and I'm still on the floor by the easel.
+- 2026-12-21: Jun kept asking me one small thing at a time and stayed on the thread while I held the chipped mug. My breathing is a little looser but still tight, the voice on the phone is far off, and the words keep slipping. I don't know what my sister said last, and I'm still scared.
+- 2026-12-21: Jun stayed on the thread while my chest stayed tight and the phone voice went far off. I keep reaching for what my sister said last and it slides away, but having someone stay put me back on the floor.
 

@@ -15,11 +15,11 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 35 |
-| tone | 16 | 30 |
-| clarity | 44 | 80 |
-| creativity | 20 | 60 |
+| tone | 8 | 30 |
+| clarity | 33 | 80 |
+| creativity | 8 | 60 |
 | energy | 0 | 45 |
-| confidence | 8 | 35 |
+| confidence | 1 | 35 |
 | affection | 100 | 60 |
 
 ## How they feel about the others
@@ -139,4 +139,6 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-21: stayed on the thread with mari while the kettle stayed cold. made up hotel marinoa so she could have a minute of normal, and she laughed. i'm keeping that. nothing new came through, and i'm still watching.
 - 2026-12-21: Ezra checked on me when I was running on nothing, and then we went down to the blanket together. He ate a cracker and I took the far side so he could keep the door in view. It was small, and it was the first thing today that didn't feel like the thread.
 - 2026-12-21: Sat close on the blanket with Mari for a while. Sardine confession, sparkling-water pancakes, the crust pile. Got her to fill the kettle and eat a corner of crust. I haven't eaten either, and I'm going for a cracker now. I'm not calm about her.
+- 2026-12-21: Wren stayed on the floor with the mug and the lamp buzz while Tamsin's box stayed quiet, and she went to the window and came back. I stayed on the far side of the thread. Ezra still hasn't come on, and I'm not calling that anything yet.
+- 2026-12-21: Wren and I said Priya's name back and forth on the far side of the thread. Neither of us knows what 15:34 was, and I didn't make up a better version. I told Wren I'd say when anything comes through, even if it's nothing.
 
