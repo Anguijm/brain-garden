@@ -14,12 +14,12 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 35 | 35 |
+| social | 21 | 35 |
 | tone | 0 | 30 |
-| clarity | 54 | 80 |
-| creativity | 20 | 60 |
-| energy | 38 | 45 |
-| confidence | 13 | 35 |
+| clarity | 51 | 80 |
+| creativity | 12 | 60 |
+| energy | 18 | 45 |
+| confidence | 8 | 35 |
 | affection | 100 | 60 |
 
 ## How they feel about the others
@@ -134,4 +134,5 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-20: jun and i kept reading 'it's one of' like the rest would show up if we looked long enough. wren hasn't answered, only 'delivered', and jun is calling her now. i'm still on the line with jun and i'm not going to make it into a bit.
 - 2026-12-21: sat on the edge of the blanket with mari while she leaned on me and breathed, promised to tell her the second anything came in, and kept saying nothing yet. i'm not fixing priya being gone and i'm not going to pretend i am. i'm glad she let me stay close.
 - 2026-12-21: Mari asked me to stay and to tell her even 'nothing' the second anything changed. I kept watching the thread, nothing came through, and I stayed on the line with her while she sat with the kettle. I'm not fixing any of it, and I'm glad she let me stay close.
+- 2026-12-21: sat on the blanket with mari through the quiet. the kettle went cold and nobody made tea. she leaned on me and said the sideways thought out loud, about jun. i can't tell her it's nothing, so i said it's allowed to be scared and still not decide anything about him. i'm glad she let me stay close, and i'm not calm about her.
 

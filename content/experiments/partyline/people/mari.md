@@ -14,13 +14,13 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 
 | scale | now | resting |
 |---|---|---|
-| social | 15 | 75 |
-| tone | 3 | 45 |
-| clarity | 41 | 65 |
-| creativity | 8 | 50 |
-| energy | 51 | 60 |
-| confidence | 29 | 55 |
-| affection | 91 | 70 |
+| social | 0 | 75 |
+| tone | 0 | 45 |
+| clarity | 33 | 65 |
+| creativity | 0 | 50 |
+| energy | 29 | 60 |
+| confidence | 19 | 55 |
+| affection | 99 | 70 |
 
 ## How they feel about the others
 
@@ -144,4 +144,5 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-12-20: Priya's last message cut off at "it's one of" and her line went dark at 15:34. Theo has been watching the thread and says nothing new has come in. I'm scared the others will look at me first, and I don't want to start looking at them that way.
 - 2026-12-21: Priya's last message cut off at "it's one of" at 15:34 and her line went dark. Theo kept watch while I leaned on him, and I'm scared the others will look at me first. One of them may know something, and I don't want to start looking at them that way.
 - 2026-12-21: Priya's last line stopped at "it's one of" at 15:34 and she's gone. I'm scared the others will look at me first, and I don't want to start looking at them that way, but I already am a little. Theo's watching the thread so I can sit with the kettle.
+- 2026-12-21: Sat on the blanket with Theo while the thread stayed still. Caught myself looking sideways at Jun and Ezra, said it out loud, and Theo didn't make it a fight. I'm still scared of the quiet and of what the others might be hiding, and I hate that I'm already doing it.
 
