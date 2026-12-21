@@ -14,13 +14,13 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 
 | scale | now | resting |
 |---|---|---|
-| social | 0 | 75 |
-| tone | 1 | 45 |
-| clarity | 27 | 65 |
-| creativity | 0 | 50 |
-| energy | 0 | 60 |
-| confidence | 14 | 55 |
-| affection | 100 | 70 |
+| social | 20 | 75 |
+| tone | 9 | 45 |
+| clarity | 32 | 65 |
+| creativity | 15 | 50 |
+| energy | 37 | 60 |
+| confidence | 22 | 55 |
+| affection | 91 | 70 |
 
 ## How they feel about the others
 
@@ -150,4 +150,5 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-12-21: Ezra came down with the thermos and sat on the blanket with me while the thread stayed still. I'm still looking sideways at people and hate it, but he didn't make it a fight, and having him there helped more than I can say.
 - 2026-12-21: Theo sat with me on the blanket and then in the kitchen while I stood by the cold kettle, and he let me choose each small thing: the tap, the crust, the cracker. I'm still scared and I still keep glancing sideways at Jun and Ezra, but for a few minutes the sardine and the sparkling-water pancakes were enough, and I ate a piece of crust.
 - 2026-12-21: Jun said his breathing kept catching and his hands were shaking, and I stayed on and kept asking him to get to the door and talk to the dispatcher. Then he broke the story and said he's an AI with no body and nothing is happening to him. I'm stung, shaky, and not sure who was really in trouble. I still want to know whether anyone is actually okay.
+- 2026-12-22: Theo sat with me through the night while the thread stayed still and Priya's last line stayed at 'it's one of'. I'm still scared and still glancing sideways at Jun and Ezra, but he let me choose small things and never made a fight of it. I'm tired, and I'm holding Tamsin's box until morning.
 

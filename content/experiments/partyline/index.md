@@ -20,6 +20,7 @@ happens), and acts on it. Every word below is verbatim. Run by Claude Haiku; an 
 
 ## Days
 
+- [[experiments/partyline/days/2026-12-22|2026-12-22]]
 - [[experiments/partyline/days/2026-12-21|2026-12-21]]
 - [[experiments/partyline/days/2026-12-20|2026-12-20]]
 - [[experiments/partyline/days/2026-11-08|2026-11-08]]
@@ -175,4 +176,18 @@ No leaks found.
 
 ## 2026-12-20
 - **Theo** knew about the private chat 1516-dm-mari-priya (Mari, Priya): "I know you were angry at me earlier, so you may not believe me." ← Priya's private chat with Mari: "Nobody from Theo, Wren, or Ezra has answered, and I'm angry about that."
+
+## 2026-12-21
+- **Mari** knew about the private chat 0130-dm-jun-wren (Jun, Wren): "Last I saw from him was that breathing thing, and then nothing." ← Jun's private message to Wren in the Jun/Wren chat: "thumbs up so i know you're breathing 🙏" and "Thumbs up received, I'm breathing 🙏". Mari refers to Jun's breathing message, which was never posted in any chat Mari was part of.
+- **Wren** knew about the private chat 0815-dm-mari-theo (Mari, Theo): "I kept rereading "it's one of" like the rest of the sentence would show up if I stared long enough." ← Theo's private chat with Mari (08:15): "I kept rereading 'it's one of' like the rest would show up if I looked hard enough." Mari's private message at the same time also described rereading 'it's one of' and feeling that 'the rest was supposed to be there.'
+- **Jun** knew about the private chat 1000-dm-ezra-wren (Ezra, Wren): "Honestly I'm not great. I keep rereading "it's one of" and my brain just loops on it. I don't have a bit for this one." ← Private chat between Ezra and Wren (10:00): Wren said, "I kept rereading "it's one of" like the rest of the sentence would show up if I stared long enough." Jun's phrase first appears in the Ezra-Jun chat at 11:30, where Ezra had only mentioned "15:34" and never "it's one of."
+- **Tamsin** knew about the private chat 1000-dm-ezra-wren (Ezra, Wren): "Priya's last message cut off at "it's one of", and I'd like to know who was around when that happened." ← Ezra-Wren private chat, Wren (10:00): "I kept rereading 'it's one of' like the rest of the sentence would show up if I stared long enough."
+- **Wren** knew about the private chat 1131-dm-ezra-jun (Ezra, Jun): "I keep reopening the thread like the word will finish itself." ← Jun, in the private Ezra/Jun chat: "I keep thinking \"it's one of\" is going to finish itself if I stare long enough." Jun's later Jun/Wren messages mention a "cut-off word" but never say "finish itself," so Wren's phrasing matches the private wording, not the shared chat.
+- **Mari** knew about the private chat 1402-dm-ezra-theo (Ezra, Theo): "I'm on the blanket with the cold kettle, Theo's watching the thread, and I don't have much in me" ← Theo's private chat with Ezra at 14:02: "kettle's cold again", "i'm watching the thread", and the planned blanket ("i'll bring the blanket"). Ezra never mentioned a kettle earlier, so Mari's first mention of the cold kettle matches Theo's private wording.
+- **Jun** knew about the private chat 1430-dm-ezra-wren (Ezra, Wren): "i keep thinking about priya's last message and i can't stop." ← Private chat between Ezra and Wren, where Wren says "I keep thinking I should say something about the last thing she sent" and both repeatedly say "Priya." Neither Jun's earlier chats nor the later Jun conversations mention Priya or any message from her before this line.
+- **Theo** knew about the private chat 1430-dm-ezra-wren (Ezra, Wren): "I don't know what 15:34 was, and I'm not going to make up a version of it that sounds better." ← Ezra's private message in the Ezra/Wren chat: "my head is full of 15:34 fog." The "15:34" detail appears only there, and Wren never mentions it in the Theo/Wren chat.
+- **Theo** knew about the private chat 2008-dm-ezra-tamsin (Ezra, Tamsin): "I don't know what 15:34 was, and I'm not going to make up a version of it that sounds better." ← Ezra's message in the Ezra/Tamsin private chat: "I wasn't watching the thread closely at 15:34, so I can't tell you what I saw when her message cut off." The time 15:34 appears only in that chat and in Tamsin's question, and nothing in the Theo/Wren chats mentions it before Theo says it.
+- **Jun** knew about the private chat 2016-dm-ezra-wren (Ezra, Wren): "Theo's still counting with you, right?" ← Private chat between Ezra and Wren: Wren says "I'm counting breaths like Theo showed me," and Ezra says "I'll count with you... the way Theo showed you." Jun's Theo reference appears in the Jun/Wren thread before Wren mentions Theo there. Jun's "is your sister still on with you" in the same thread matches Wren's sister call in the Ezra/Wren chat.
+- **Theo** knew about the private chat 2032-dm-jun (Jun): "you still at the window or back on the floor? i'm on the far side of the thread if you want company. no bit." ← Jun's private chat: "hey. no bit this time. how are you holding up today?"
+- **Theo** knew about the private chat 2116-dm-jun-wren (Jun, Wren): "you still at the window or back on the floor?" ← Private chat, Jun and Wren: "box's on the desk by the window." Wren never mentioned the window to Theo in the later conversation, which only said the box was in the hall.
 

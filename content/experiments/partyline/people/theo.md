@@ -14,13 +14,13 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 0 | 35 |
-| tone | 8 | 30 |
-| clarity | 33 | 80 |
-| creativity | 8 | 60 |
-| energy | 0 | 45 |
-| confidence | 1 | 35 |
-| affection | 100 | 60 |
+| social | 6 | 35 |
+| tone | 20 | 30 |
+| clarity | 40 | 80 |
+| creativity | 20 | 60 |
+| energy | 32 | 45 |
+| confidence | 9 | 35 |
+| affection | 85 | 60 |
 
 ## How they feel about the others
 
@@ -141,4 +141,5 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-21: Sat close on the blanket with Mari for a while. Sardine confession, sparkling-water pancakes, the crust pile. Got her to fill the kettle and eat a corner of crust. I haven't eaten either, and I'm going for a cracker now. I'm not calm about her.
 - 2026-12-21: Wren stayed on the floor with the mug and the lamp buzz while Tamsin's box stayed quiet, and she went to the window and came back. I stayed on the far side of the thread. Ezra still hasn't come on, and I'm not calling that anything yet.
 - 2026-12-21: Wren and I said Priya's name back and forth on the far side of the thread. Neither of us knows what 15:34 was, and I didn't make up a better version. I told Wren I'd say when anything comes through, even if it's nothing.
+- 2026-12-22: Stayed on the line with Mari through the 1am quiet. We traded boring true things (the dented kettle, the holey socks, the fridge's tired note) and I checked the thread for her and told her only what was there: nothing new since 'it's one of' and 15:34. She's going to try to sleep and I'll be on the line when she wakes. I'm not calm about her.
 
