@@ -14,20 +14,20 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 38 | 50 |
-| tone | 20 | 50 |
-| clarity | 46 | 60 |
-| creativity | 10 | 30 |
-| energy | 48 | 40 |
-| confidence | 35 | 50 |
-| affection | 83 | 65 |
+| social | 28 | 50 |
+| tone | 38 | 50 |
+| clarity | 50 | 60 |
+| creativity | 5 | 30 |
+| energy | 26 | 40 |
+| confidence | 44 | 50 |
+| affection | 100 | 65 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Mari Vega | 89 | 10 | 18 | 80 |
-| Theo Lindqvist | 84 | 11 | 23 | 71 |
+| Mari Vega | 95 | 10 | 16 | 84 |
+| Theo Lindqvist | 92 | 14 | 21 | 76 |
 | Jun Park | 99 | 10 | 22 | 82 |
 | Priya Nair | 82 | 10 | 26 | 73 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
@@ -82,4 +82,6 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2026-12-20: Sat on the floor by the easel with Wren after Priya's last message. We each said her name once, I kept my back to the scrap, and I poured a fresh cup. I didn't try to finish her sentence or decide what 15:34 meant. Being asked to stay was the only thing I could do, and it was enough for tonight.
 - 2026-12-21: Sat on the floor with Wren again, back against the bench leg, cup going lukewarm, and we said Priya's name a few times without filling the quiet. I was slow to answer this morning and didn't like it. Being let stay, and watching her hands loosen, helped more than anything I could have said.
 - 2026-12-21: Sat on the floor with Jun while we waited for Wren to answer, after a sleepless night over 15:34. I was slow to reply earlier and didn't like it, but I could stay with Jun and tell him I'm not going anywhere. We still don't know what 'it's one of' meant, and I don't want to decide that alone.
+- 2026-12-21: Wren and I sat on the floor with the thermos and said Priya's name without trying to finish her sentence or decide what 15:34 meant. She went to call her sister, and I kept the scrap where it was and let the quiet be enough.
+- 2026-12-21: Sat on the blanket with Mari while the thread stayed silent. She's shaky and I didn't try to fix anything; being let stay helped both of us.
 

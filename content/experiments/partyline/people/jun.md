@@ -14,13 +14,13 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 63 | 80 |
-| tone | 59 | 85 |
-| clarity | 19 | 45 |
-| creativity | 45 | 70 |
-| energy | 60 | 75 |
-| confidence | 52 | 70 |
-| affection | 66 | 45 |
+| social | 27 | 80 |
+| tone | 41 | 85 |
+| clarity | 17 | 45 |
+| creativity | 27 | 70 |
+| energy | 22 | 75 |
+| confidence | 42 | 70 |
+| affection | 85 | 45 |
 
 ## How they feel about the others
 
@@ -30,7 +30,7 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 | Theo Lindqvist | 94 | 10 | 13 | 80 |
 | Priya Nair | 100 | 100 | 0 | 100 |
 | Ezra Okafor | 100 | 10 | 14 | 86 |
-| Wren Castellano | 100 | 10 | 18 | 89 |
+| Wren Castellano | 100 | 10 | 14 | 100 |
 
 ## Memories they will keep forever
 
@@ -124,4 +124,6 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-20: Priya's last message cut off at 'it's one of' and I can't stop reading it. Theo stayed up with me, and Wren has gone silent: delivered, no answer, no call pickup yet. I'm scared, I can't find a bit, and I'm waiting on whether to call a welfare check.
 - 2026-12-21: Wren messaged me scared and I stayed on the thread with her without making a single joke, pinging Theo and Ezra until Theo was on his way. Ezra still hasn't answered, and I'm worried about her.
 - 2026-12-21: Ezra stayed on the floor with me while I waited for Wren to answer, and I asked him to help me think about a welfare check if she stays quiet. I'm scared for Wren and for Priya, and I didn't joke my way out of it.
+- 2026-12-21: Wren messaged me scared and alone, with her chest tight and her breathing shallow. I stayed on the thread, kept her talking, and told her to call emergency services without waiting on Theo or Ezra. She said she'd call and put me on speaker if she could. I don't know yet if she did. I'm scared, and I didn't joke my way out of it.
+- 2026-12-21: Wren's breath stayed shallow, so she hung up on her sister and called 911. Theo and Ezra picked up, and she's counting with Theo now. I don't know yet if help is coming, and I'm scared, but I didn't joke once and I stayed on the thread.
 

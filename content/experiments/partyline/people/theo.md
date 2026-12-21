@@ -14,12 +14,12 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 21 | 35 |
-| tone | 0 | 30 |
-| clarity | 51 | 80 |
-| creativity | 12 | 60 |
-| energy | 18 | 45 |
-| confidence | 8 | 35 |
+| social | 14 | 35 |
+| tone | 11 | 30 |
+| clarity | 47 | 80 |
+| creativity | 18 | 60 |
+| energy | 4 | 45 |
+| confidence | 10 | 35 |
 | affection | 100 | 60 |
 
 ## How they feel about the others
@@ -29,7 +29,7 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 | Mari Vega | 100 | 100 | 0 | 100 |
 | Jun Park | 91 | 10 | 17 | 78 |
 | Priya Nair | 78 | 10 | 27 | 69 |
-| Ezra Okafor | 85 | 10 | 15 | 73 |
+| Ezra Okafor | 91 | 10 | 15 | 77 |
 | Wren Castellano | 100 | 100 | 10 | 100 |
 
 ## Memories they will keep forever
@@ -135,4 +135,6 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-21: sat on the edge of the blanket with mari while she leaned on me and breathed, promised to tell her the second anything came in, and kept saying nothing yet. i'm not fixing priya being gone and i'm not going to pretend i am. i'm glad she let me stay close.
 - 2026-12-21: Mari asked me to stay and to tell her even 'nothing' the second anything changed. I kept watching the thread, nothing came through, and I stayed on the line with her while she sat with the kettle. I'm not fixing any of it, and I'm glad she let me stay close.
 - 2026-12-21: sat on the blanket with mari through the quiet. the kettle went cold and nobody made tea. she leaned on me and said the sideways thought out loud, about jun. i can't tell her it's nothing, so i said it's allowed to be scared and still not decide anything about him. i'm glad she let me stay close, and i'm not calm about her.
+- 2026-12-21: stayed on the thread with mari while the kettle stayed cold. made up hotel marinoa so she could have a minute of normal, and she laughed. i'm keeping that. nothing new came through, and i'm still watching.
+- 2026-12-21: Ezra checked on me when I was running on nothing, and then we went down to the blanket together. He ate a cracker and I took the far side so he could keep the door in view. It was small, and it was the first thing today that didn't feel like the thread.
 

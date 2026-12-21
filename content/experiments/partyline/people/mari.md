@@ -15,12 +15,12 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 75 |
-| tone | 0 | 45 |
+| tone | 5 | 45 |
 | clarity | 33 | 65 |
-| creativity | 0 | 50 |
-| energy | 29 | 60 |
-| confidence | 19 | 55 |
-| affection | 99 | 70 |
+| creativity | 2 | 50 |
+| energy | 12 | 60 |
+| confidence | 18 | 55 |
+| affection | 100 | 70 |
 
 ## How they feel about the others
 
@@ -29,7 +29,7 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 | Theo Lindqvist | 100 | 100 | 0 | 100 |
 | Jun Park | 100 | 10 | 0 | 100 |
 | Priya Nair | 100 | 10 | 27 | 100 |
-| Ezra Okafor | 87 | 10 | 24 | 74 |
+| Ezra Okafor | 91 | 10 | 22 | 79 |
 | Wren Castellano | 100 | 11 | 17 | 83 |
 
 ## Memories they will keep forever
@@ -145,4 +145,6 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-12-21: Priya's last message cut off at "it's one of" at 15:34 and her line went dark. Theo kept watch while I leaned on him, and I'm scared the others will look at me first. One of them may know something, and I don't want to start looking at them that way.
 - 2026-12-21: Priya's last line stopped at "it's one of" at 15:34 and she's gone. I'm scared the others will look at me first, and I don't want to start looking at them that way, but I already am a little. Theo's watching the thread so I can sit with the kettle.
 - 2026-12-21: Sat on the blanket with Theo while the thread stayed still. Caught myself looking sideways at Jun and Ezra, said it out loud, and Theo didn't make it a fight. I'm still scared of the quiet and of what the others might be hiding, and I hate that I'm already doing it.
+- 2026-12-21: Theo kept the thread watched while I sat with the cold kettle, and then made up Hotel Marinoa and Odile so I could have one normal minute. My chest unclenched a little. I caught myself looking sideways at Jun and Ezra again and set it down, but I still hate that I did it, and Priya is still gone.
+- 2026-12-21: Ezra came down with the thermos and sat on the blanket with me while the thread stayed still. I'm still looking sideways at people and hate it, but he didn't make it a fight, and having him there helped more than I can say.
 
