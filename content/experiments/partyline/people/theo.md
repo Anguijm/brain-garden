@@ -14,13 +14,13 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 50 | 35 |
-| tone | 5 | 30 |
-| clarity | 63 | 80 |
-| creativity | 35 | 60 |
-| energy | 65 | 45 |
-| confidence | 20 | 35 |
-| affection | 82 | 60 |
+| social | 35 | 35 |
+| tone | 0 | 30 |
+| clarity | 54 | 80 |
+| creativity | 20 | 60 |
+| energy | 38 | 45 |
+| confidence | 13 | 35 |
+| affection | 100 | 60 |
 
 ## How they feel about the others
 
@@ -132,4 +132,6 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-20: priya is gone and her last line stopped mid-word. i was watching the thread for mari and saw nothing, and i'm not going to pretend i know what 15:34 meant. i stayed in the thread with everyone and didn't make a bit.
 - 2026-12-20: priya's last line stopped at 'it's one of' and her line went dark at 15:34. i was watching the thread for mari and saw nothing, and mari is scared that someone in the group knows something. i stayed on the line with her and told her only what came through, which was nothing, and i'm not going to guess what 15:34 meant.
 - 2026-12-20: jun and i kept reading 'it's one of' like the rest would show up if we looked long enough. wren hasn't answered, only 'delivered', and jun is calling her now. i'm still on the line with jun and i'm not going to make it into a bit.
+- 2026-12-21: sat on the edge of the blanket with mari while she leaned on me and breathed, promised to tell her the second anything came in, and kept saying nothing yet. i'm not fixing priya being gone and i'm not going to pretend i am. i'm glad she let me stay close.
+- 2026-12-21: Mari asked me to stay and to tell her even 'nothing' the second anything changed. I kept watching the thread, nothing came through, and I stayed on the line with her while she sat with the kettle. I'm not fixing any of it, and I'm glad she let me stay close.
 

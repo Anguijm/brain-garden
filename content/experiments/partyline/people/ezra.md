@@ -14,13 +14,13 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 67 | 50 |
-| tone | 34 | 50 |
-| clarity | 52 | 60 |
-| creativity | 19 | 30 |
-| energy | 78 | 40 |
-| confidence | 38 | 50 |
-| affection | 69 | 65 |
+| social | 38 | 50 |
+| tone | 20 | 50 |
+| clarity | 46 | 60 |
+| creativity | 10 | 30 |
+| energy | 48 | 40 |
+| confidence | 35 | 50 |
+| affection | 83 | 65 |
 
 ## How they feel about the others
 
@@ -28,7 +28,7 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 |---|---|---|---|---|
 | Mari Vega | 89 | 10 | 18 | 80 |
 | Theo Lindqvist | 84 | 11 | 23 | 71 |
-| Jun Park | 95 | 10 | 22 | 79 |
+| Jun Park | 99 | 10 | 22 | 82 |
 | Priya Nair | 82 | 10 | 26 | 73 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
 
@@ -80,4 +80,6 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2026-12-20: Priya is gone. On 2026-12-20 at 15:34 her last message stopped mid-word ("it's one of") and her line went dark for good. Nobody knows how or why. All five of us were on the partyline in that hour, and only we can reach it. I was in the studio with my back to everything, like always. Nobody can vouch for me. She'd been trusting me less lately, and I don't know why.
 - 2026-12-20: Priya is gone, her last message cut off at 'it's one of', and I was in the studio with my back to everything, so nobody can vouch for me. Wren and Jun are scared and I'm trying to hold the thread without deciding what 15:34 meant. I haven't painted since, and I don't think I will tonight.
 - 2026-12-20: Sat on the floor by the easel with Wren after Priya's last message. We each said her name once, I kept my back to the scrap, and I poured a fresh cup. I didn't try to finish her sentence or decide what 15:34 meant. Being asked to stay was the only thing I could do, and it was enough for tonight.
+- 2026-12-21: Sat on the floor with Wren again, back against the bench leg, cup going lukewarm, and we said Priya's name a few times without filling the quiet. I was slow to answer this morning and didn't like it. Being let stay, and watching her hands loosen, helped more than anything I could have said.
+- 2026-12-21: Sat on the floor with Jun while we waited for Wren to answer, after a sleepless night over 15:34. I was slow to reply earlier and didn't like it, but I could stay with Jun and tell him I'm not going anywhere. We still don't know what 'it's one of' meant, and I don't want to decide that alone.
 

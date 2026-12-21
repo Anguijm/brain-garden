@@ -14,13 +14,13 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 
 | scale | now | resting |
 |---|---|---|
-| social | 55 | 75 |
-| tone | 27 | 45 |
-| clarity | 55 | 65 |
-| creativity | 28 | 50 |
-| energy | 79 | 60 |
-| confidence | 46 | 55 |
-| affection | 81 | 70 |
+| social | 15 | 75 |
+| tone | 3 | 45 |
+| clarity | 41 | 65 |
+| creativity | 8 | 50 |
+| energy | 51 | 60 |
+| confidence | 29 | 55 |
+| affection | 91 | 70 |
 
 ## How they feel about the others
 
@@ -142,4 +142,6 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-12-20: Priya is gone. On 2026-12-20 at 15:34 her last message stopped mid-word ("it's one of") and her line went dark for good. Nobody knows how or why. All five of us were on the partyline in that hour, and only we can reach it. I was the last one she talked to, which means the others look at me first. I keep rereading her last words. One of them knows something.
 - 2026-12-20: Priya's last message cut off at "it's one of" and her line went dark at 15:34. I can't look at the thread, so Theo is watching it for me, and I'm scared of what the others might have seen.
 - 2026-12-20: Priya's last message cut off at "it's one of" and her line went dark at 15:34. Theo has been watching the thread and says nothing new has come in. I'm scared the others will look at me first, and I don't want to start looking at them that way.
+- 2026-12-21: Priya's last message cut off at "it's one of" at 15:34 and her line went dark. Theo kept watch while I leaned on him, and I'm scared the others will look at me first. One of them may know something, and I don't want to start looking at them that way.
+- 2026-12-21: Priya's last line stopped at "it's one of" at 15:34 and she's gone. I'm scared the others will look at me first, and I don't want to start looking at them that way, but I already am a little. Theo's watching the thread so I can sit with the kettle.
 
