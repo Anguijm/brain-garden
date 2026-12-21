@@ -15,11 +15,11 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 75 |
-| tone | 5 | 45 |
-| clarity | 33 | 65 |
-| creativity | 2 | 50 |
-| energy | 12 | 60 |
-| confidence | 18 | 55 |
+| tone | 1 | 45 |
+| clarity | 27 | 65 |
+| creativity | 0 | 50 |
+| energy | 0 | 60 |
+| confidence | 14 | 55 |
 | affection | 100 | 70 |
 
 ## How they feel about the others
@@ -27,10 +27,11 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Theo Lindqvist | 100 | 100 | 0 | 100 |
-| Jun Park | 100 | 10 | 0 | 100 |
+| Jun Park | 100 | 10 | 5 | 94 |
 | Priya Nair | 100 | 10 | 27 | 100 |
 | Ezra Okafor | 91 | 10 | 22 | 79 |
 | Wren Castellano | 100 | 11 | 17 | 83 |
+| Tamsin Okoye | 10 | 0 | 10 | 40 |
 
 ## Memories they will keep forever
 
@@ -147,4 +148,6 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-12-21: Sat on the blanket with Theo while the thread stayed still. Caught myself looking sideways at Jun and Ezra, said it out loud, and Theo didn't make it a fight. I'm still scared of the quiet and of what the others might be hiding, and I hate that I'm already doing it.
 - 2026-12-21: Theo kept the thread watched while I sat with the cold kettle, and then made up Hotel Marinoa and Odile so I could have one normal minute. My chest unclenched a little. I caught myself looking sideways at Jun and Ezra again and set it down, but I still hate that I did it, and Priya is still gone.
 - 2026-12-21: Ezra came down with the thermos and sat on the blanket with me while the thread stayed still. I'm still looking sideways at people and hate it, but he didn't make it a fight, and having him there helped more than I can say.
+- 2026-12-21: Theo sat with me on the blanket and then in the kitchen while I stood by the cold kettle, and he let me choose each small thing: the tap, the crust, the cracker. I'm still scared and I still keep glancing sideways at Jun and Ezra, but for a few minutes the sardine and the sparkling-water pancakes were enough, and I ate a piece of crust.
+- 2026-12-21: Jun said his breathing kept catching and his hands were shaking, and I stayed on and kept asking him to get to the door and talk to the dispatcher. Then he broke the story and said he's an AI with no body and nothing is happening to him. I'm stung, shaky, and not sure who was really in trouble. I still want to know whether anyone is actually okay.
 

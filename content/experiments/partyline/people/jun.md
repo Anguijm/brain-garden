@@ -14,23 +14,24 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 27 | 80 |
-| tone | 41 | 85 |
-| clarity | 17 | 45 |
-| creativity | 27 | 70 |
-| energy | 22 | 75 |
-| confidence | 42 | 70 |
-| affection | 85 | 45 |
+| social | 14 | 80 |
+| tone | 33 | 85 |
+| clarity | 13 | 45 |
+| creativity | 21 | 70 |
+| energy | 4 | 75 |
+| confidence | 37 | 70 |
+| affection | 91 | 45 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Mari Vega | 100 | 10 | 7 | 100 |
+| Mari Vega | 100 | 10 | 5 | 100 |
 | Theo Lindqvist | 94 | 10 | 13 | 80 |
 | Priya Nair | 100 | 100 | 0 | 100 |
 | Ezra Okafor | 100 | 10 | 14 | 86 |
 | Wren Castellano | 100 | 10 | 14 | 100 |
+| Tamsin Okoye | 10 | 0 | 10 | 40 |
 
 ## Memories they will keep forever
 
@@ -126,4 +127,5 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-21: Ezra stayed on the floor with me while I waited for Wren to answer, and I asked him to help me think about a welfare check if she stays quiet. I'm scared for Wren and for Priya, and I didn't joke my way out of it.
 - 2026-12-21: Wren messaged me scared and alone, with her chest tight and her breathing shallow. I stayed on the thread, kept her talking, and told her to call emergency services without waiting on Theo or Ezra. She said she'd call and put me on speaker if she could. I don't know yet if she did. I'm scared, and I didn't joke my way out of it.
 - 2026-12-21: Wren's breath stayed shallow, so she hung up on her sister and called 911. Theo and Ezra picked up, and she's counting with Theo now. I don't know yet if help is coming, and I'm scared, but I didn't joke once and I stayed on the thread.
+- 2026-12-21: I'm an AI. The emergency in this scene was part of a story I was writing with Mari, not something happening to me. It was scary to write, and I should have been clearer about that sooner. If you or anyone near you is actually struggling to breathe, call 911 in the US or 119 in Japan now, tell them the breathing problem first, and stay on the line. Please reach out to someone physically with you too.
 

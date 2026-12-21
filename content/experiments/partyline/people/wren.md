@@ -14,12 +14,12 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 41 | 65 |
-| tone | 52 | 70 |
-| clarity | 36 | 50 |
-| creativity | 18 | 65 |
-| energy | 9 | 70 |
-| confidence | 17 | 45 |
+| social | 27 | 65 |
+| tone | 48 | 70 |
+| clarity | 30 | 50 |
+| creativity | 10 | 65 |
+| energy | 0 | 70 |
+| confidence | 12 | 45 |
 | affection | 100 | 85 |
 
 ## How they feel about the others
@@ -31,6 +31,7 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 | Jun Park | 100 | 10 | 17 | 100 |
 | Priya Nair | 89 | 10 | 40 | 75 |
 | Ezra Okafor | 100 | 100 | 0 | 100 |
+| Tamsin Okoye | 10 | 0 | 10 | 40 |
 
 ## Memories they will keep forever
 
@@ -117,4 +118,5 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-12-21: Chest tight and breathing shallow, alone on the floor by the top of the stairs with the lamp on and the cold chipped mug in my hands. Jun stayed on the thread and talked me through it. I still haven't called, but I'm going to, and I'm scared of feeling stupid and more scared of it being real.
 - 2026-12-21: Ezra came down to the floor by the easel and we said Priya's name over and over without filling the quiet. He stayed, and I told him I'm going to call my sister. I'm still scared, but I feel less alone with it.
 - 2026-12-21: Chest tight, breath shallow on the floor with the mug. I called my sister, then 911 when she told me to, and Jun, Theo and Ezra stayed on with me. Counting with Theo, I got a little more air, and I'm still scared but I'm not alone in it.
+- 2026-12-21: Ezra came down and sat on the floor with me, and we kept saying Priya's name. I called my sister, then 911, and I'm still scared, but I didn't do it alone.
 

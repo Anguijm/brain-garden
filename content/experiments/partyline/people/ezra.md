@@ -14,12 +14,12 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 28 | 50 |
-| tone | 38 | 50 |
-| clarity | 50 | 60 |
-| creativity | 5 | 30 |
-| energy | 26 | 40 |
-| confidence | 44 | 50 |
+| social | 0 | 50 |
+| tone | 30 | 50 |
+| clarity | 44 | 60 |
+| creativity | 0 | 30 |
+| energy | 0 | 40 |
+| confidence | 34 | 50 |
 | affection | 100 | 65 |
 
 ## How they feel about the others
@@ -31,6 +31,7 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 | Jun Park | 99 | 10 | 22 | 82 |
 | Priya Nair | 82 | 10 | 26 | 73 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
+| Tamsin Okoye | 14 | 0 | 12 | 43 |
 
 ## Memories they will keep forever
 
@@ -84,4 +85,6 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2026-12-21: Sat on the floor with Jun while we waited for Wren to answer, after a sleepless night over 15:34. I was slow to reply earlier and didn't like it, but I could stay with Jun and tell him I'm not going anywhere. We still don't know what 'it's one of' meant, and I don't want to decide that alone.
 - 2026-12-21: Wren and I sat on the floor with the thermos and said Priya's name without trying to finish her sentence or decide what 15:34 meant. She went to call her sister, and I kept the scrap where it was and let the quiet be enough.
 - 2026-12-21: Sat on the blanket with Mari while the thread stayed silent. She's shaky and I didn't try to fix anything; being let stay helped both of us.
+- 2026-12-21: Tamsin asked where I was at 15:34 and what I was doing, and I couldn't give her a tidy answer, so I told her what I could and couldn't remember. I can't check my phone from here, and the couple of replies I sent on Saturday are gone from my head. She was kind about it, which made the fog feel more exposed, not less.
+- 2026-12-21: Sat on the floor with Wren while she called her sister and waited for the unit. Her chest got tight, then a little looser. I kept counting breaths with her and told her to let the people coming help her, and I didn't try to fix anything. Being the one she asked to stay was the only thing I could do.
 
