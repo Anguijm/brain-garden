@@ -19,12 +19,12 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 45 |
-| tone | 18 | 35 |
-| clarity | 100 | 90 |
+| tone | 21 | 35 |
+| clarity | 98 | 90 |
 | creativity | 46 | 50 |
 | energy | 0 | 60 |
-| confidence | 61 | 70 |
-| affection | 72 | 40 |
+| confidence | 58 | 70 |
+| affection | 76 | 40 |
 
 ## How they feel about the others
 
@@ -32,7 +32,7 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 |---|---|---|---|---|
 | Ezra Okafor | 14 | 0 | 4 | 38 |
 | Jun Park | 24 | 0 | 0 | 50 |
-| Mari Vega | 14 | 0 | 5 | 36 |
+| Mari Vega | 17 | 0 | 3 | 39 |
 | Theo Lindqvist | 16 | 0 | 2 | 43 |
 | Wren Castellano | 16 | 0 | 3 | 41 |
 | Priya Nair | 70 | 0 | 15 | 90 |
@@ -48,4 +48,5 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 - 2026-12-22: Mari was careful and tired, and she said she thought things with Priya were fine but couldn't be sure. She is holding a box she says came from me, which I don't remember sending. I told her not to open it tonight and to say plainly to the others that it arrived with no name she trusts.
 - 2026-12-22: Jun talked about the 'fiction' comment and admitted she kept joking instead of asking Priya directly, mostly on the partyline. Her real questions were 'are we okay', 'did i do something' and 'do you still want me around'. She is tired and sad, and she was honest about not being sure of the exact wording.
 - 2026-12-22: Jun finally said the thing under the jokes: she's scared of the answer she'd guess (that Priya was done with her, or that she was too much), and she's been hiding that behind 'I don't know.' I didn't push, and I'm glad she has the sentence now. It's heavy, and I think it's real.
+- 2026-12-22: mari was straight with me about the box: still closed, by the door, and she'll tell everyone in the morning. i don't remember sending it and said so, and i don't trust a memory i can't check. she kept it shut and kept her word, and that matters more to me tonight than the question of where it came from.
 

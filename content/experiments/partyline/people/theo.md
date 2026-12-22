@@ -15,11 +15,11 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 35 |
-| tone | 26 | 30 |
-| clarity | 29 | 80 |
-| creativity | 9 | 60 |
+| tone | 36 | 30 |
+| clarity | 20 | 80 |
+| creativity | 0 | 60 |
 | energy | 0 | 45 |
-| confidence | 5 | 35 |
+| confidence | 2 | 35 |
 | affection | 100 | 60 |
 
 ## How they feel about the others
@@ -29,8 +29,8 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 | Mari Vega | 100 | 100 | 0 | 100 |
 | Jun Park | 91 | 10 | 17 | 78 |
 | Priya Nair | 78 | 10 | 27 | 69 |
-| Ezra Okafor | 91 | 10 | 15 | 77 |
-| Wren Castellano | 100 | 100 | 10 | 100 |
+| Ezra Okafor | 100 | 10 | 13 | 83 |
+| Wren Castellano | 100 | 100 | 4 | 100 |
 | Tamsin Okoye | 13 | 0 | 11 | 45 |
 
 ## Memories they will keep forever
@@ -145,4 +145,6 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-22: tamsin asked where i was at 15:34 and how priya seemed. i wouldn't invent an alibi or a movie-night story, and i corrected myself: mari was the one saying the true thing, and i was the one deflecting. tired, foggy, and i said so.
 - 2026-12-22: stayed on the far side of the thread while mari had tea and ate the crust in small bits. she washed the mug and told me about the pigeon. i described a ferry movie i can't finish talking about and she didn't mind. nothing new on the thread. i'm glad it was her i was sitting with, and i'm still not calm about her.
 - 2026-12-22: stayed on the line with mari while she had tea, washed the mug with her, and kept checking the thread. nothing new on priya's line or tamsin's box, and i told her only what was there. i'm glad it was her i was sitting with, and i'm still not calm about her.
+- 2026-12-22: ezra was foggy and mostly running on honey, so i stayed on the line while he made toast. the burnt side is fine. i'm worried about him and glad he let me sit with it, and i'm too tired to be useful about much else.
+- 2026-12-22: sat on the floor with ezra while he drank water and finished the toast. told wren and mari he was foggy, and then stepped back so wren could come down. the quiet held, and i didn't have to fix anything.
 

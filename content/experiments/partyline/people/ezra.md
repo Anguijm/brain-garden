@@ -15,11 +15,11 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 50 |
-| tone | 47 | 50 |
-| clarity | 41 | 60 |
+| tone | 61 | 50 |
+| clarity | 45 | 60 |
 | creativity | 0 | 30 |
 | energy | 0 | 40 |
-| confidence | 42 | 50 |
+| confidence | 49 | 50 |
 | affection | 100 | 65 |
 
 ## How they feel about the others
@@ -27,7 +27,7 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 95 | 10 | 16 | 84 |
-| Theo Lindqvist | 92 | 14 | 21 | 76 |
+| Theo Lindqvist | 99 | 14 | 19 | 83 |
 | Jun Park | 100 | 10 | 22 | 85 |
 | Priya Nair | 82 | 10 | 26 | 73 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
@@ -90,4 +90,7 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2026-12-22: Sat on the rug with Wren while she came down from the call and the box. Nobody fixed anything. We watched the lamp, the paint streak and the cold mug, and she said Priya's laugh out loud. I wanted to be alone with this and ended up glad I wasn't.
 - 2026-12-22: Sat on the floor by the bench leg with Wren while she held Priya's laugh and the green paint streak. We didn't fill the quiet or try to decide what 15:34 meant, and I kept my own fog and exhaustion out of it.
 - 2026-12-22: Stayed on the thread with Jun and Wren through the quiet, saying Priya's name and not trying to decide what 15:34 meant. Wren said 'still here' and I'm glad I was there for it. I'm still foggy and exhausted, and the unfinished 'it's one of' keeps circling.
+- 2026-12-22: Sat on the floor by the bench leg with Wren while she said Priya's name out loud. The fridge hummed, the green streak stayed where it was, and we didn't try to fix anything. I'm still foggy and wrung out, but she asked me to stay and I did.
+- 2026-12-22: Theo kept the line open and asked plainly whether I'd eaten anything real, which I hadn't. The burnt toast is warm and I'm eating it on the floor by the bench leg. Being looked after without being fixed helped more than I expected.
+- 2026-12-22: I was foggy and drifting, and I kept saying Priya's name until Theo asked about water. I drank the glass, let Theo tell Wren and Mari, and let Wren come down. It felt good to be looked after without having to explain myself.
 

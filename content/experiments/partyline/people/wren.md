@@ -14,12 +14,12 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 19 | 65 |
-| tone | 25 | 70 |
-| clarity | 17 | 50 |
-| creativity | 13 | 65 |
-| energy | 14 | 70 |
-| confidence | 15 | 45 |
+| social | 20 | 65 |
+| tone | 33 | 70 |
+| clarity | 13 | 50 |
+| creativity | 10 | 65 |
+| energy | 0 | 70 |
+| confidence | 16 | 45 |
 | affection | 100 | 85 |
 
 ## How they feel about the others
@@ -127,4 +127,5 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-12-21: Jun stayed on the thread while my chest stayed tight and the phone voice went far off. I keep reaching for what my sister said last and it slides away, but having someone stay put me back on the floor.
 - 2026-12-22: Ezra stayed on the thread while I sat on the rug by the easel, looking at the paint streak and the tea ring and listening to the fridge. I kept coming back to Priya's laugh, and we didn't have to fill the quiet.
 - 2026-12-22: Ezra came down, sat against the bench leg, and we stayed on the floor by the easel with the green paint streak and the cold thermos tea. We didn't fill the quiet. We just held Priya's laugh and the way she tipped her head back, and my hands started to feel a bit more like mine.
+- 2026-12-22: Ezra stayed on the thread while I sat by the easel with the green streak and the tea ring, and we said Priya's name and didn't fill the quiet. My breathing got a bit more even, and I felt less alone in the fog.
 
