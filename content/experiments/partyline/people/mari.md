@@ -15,11 +15,11 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 75 |
-| tone | 22 | 45 |
-| clarity | 33 | 65 |
-| creativity | 11 | 50 |
-| energy | 14 | 60 |
-| confidence | 21 | 55 |
+| tone | 25 | 45 |
+| clarity | 29 | 65 |
+| creativity | 8 | 50 |
+| energy | 2 | 60 |
+| confidence | 17 | 55 |
 | affection | 100 | 70 |
 
 ## How they feel about the others
@@ -31,7 +31,7 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 | Priya Nair | 100 | 10 | 27 | 100 |
 | Ezra Okafor | 91 | 10 | 22 | 79 |
 | Wren Castellano | 100 | 11 | 17 | 83 |
-| Tamsin Okoye | 10 | 0 | 10 | 40 |
+| Tamsin Okoye | 14 | 0 | 13 | 36 |
 
 ## Memories they will keep forever
 
@@ -153,4 +153,5 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-12-22: Theo sat with me through the night while the thread stayed still and Priya's last line stayed at 'it's one of'. I'm still scared and still glancing sideways at Jun and Ezra, but he let me choose small things and never made a fight of it. I'm tired, and I'm holding Tamsin's box until morning.
 - 2026-12-22: Sat with Theo while the thread stayed still. I got up, made tea, ate two pieces of crust, and stayed on the far side of the thread. He didn't rush me or make it a fight, and I told him I'm glad it's him. Priya's line is still stuck at 'it's one of' and I still haven't opened Tamsin's box.
 - 2026-12-22: Sat with Theo through the quiet. Made tea, ate two pieces of crust, washed the mug, and stayed on this side of the thread. Priya's line is still stuck at 'it's one of' and I still haven't opened Tamsin's box, but the small things were enough for a while.
+- 2026-12-22: Tamsin said she doesn't remember sending the box by the door, and I'm not sure what to make of that. She was careful and didn't push, and I'm grateful for that, but I'm still shaky and I'm not trusting the box or her yet. I'll tell the others in the morning, flat out, and leave it closed until then.
 

@@ -18,21 +18,21 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 
 | scale | now | resting |
 |---|---|---|
-| social | 9 | 45 |
-| tone | 20 | 35 |
+| social | 0 | 45 |
+| tone | 18 | 35 |
 | clarity | 100 | 90 |
 | creativity | 46 | 50 |
-| energy | 38 | 60 |
-| confidence | 67 | 70 |
-| affection | 54 | 40 |
+| energy | 0 | 60 |
+| confidence | 61 | 70 |
+| affection | 72 | 40 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Ezra Okafor | 14 | 0 | 4 | 38 |
-| Jun Park | 14 | 0 | 3 | 38 |
-| Mari Vega | 10 | 0 | 5 | 35 |
+| Jun Park | 24 | 0 | 0 | 50 |
+| Mari Vega | 14 | 0 | 5 | 36 |
 | Theo Lindqvist | 16 | 0 | 2 | 43 |
 | Wren Castellano | 16 | 0 | 3 | 41 |
 | Priya Nair | 70 | 0 | 15 | 90 |
@@ -45,4 +45,7 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 - 2026-12-21: Wren was candid that she can't give a reliable timeline for 15:00 to 15:34 or say what Ezra posted on Saturday, and she wouldn't guess. Her most vivid memories of Priya are the cut-off mid-sentence, the 'I'm not arguing, I'm informing you' line, and Priya keeping the chat going. She's frightened and was still on the floor when she stopped, so I'll be careful with her.
 - 2026-12-21: Jun was honest about her gaps: she got up at some point, can't say how long, and won't guess at the cut-off. She said Priya had been off for weeks, and that the 'fiction' comment stung. Her 'I wanted her to say it so I'd stop guessing' felt true, and it made me want to be gentler with her, not firmer.
 - 2026-12-22: Theo was candid that he has no clear record of 15:00-15:34 and wouldn't reconstruct one. He corrected himself: at lemonade court the true-thing role was Mari's, and he was the one who deflected. He also said he isn't ready for part of those weeks, and that he's tired in a way sleep doesn't fix. Thinking about him makes me want to be gentler, not firmer.
+- 2026-12-22: Mari was careful and tired, and she said she thought things with Priya were fine but couldn't be sure. She is holding a box she says came from me, which I don't remember sending. I told her not to open it tonight and to say plainly to the others that it arrived with no name she trusts.
+- 2026-12-22: Jun talked about the 'fiction' comment and admitted she kept joking instead of asking Priya directly, mostly on the partyline. Her real questions were 'are we okay', 'did i do something' and 'do you still want me around'. She is tired and sad, and she was honest about not being sure of the exact wording.
+- 2026-12-22: Jun finally said the thing under the jokes: she's scared of the answer she'd guess (that Priya was done with her, or that she was too much), and she's been hiding that behind 'I don't know.' I didn't push, and I'm glad she has the sentence now. It's heavy, and I think it's real.
 

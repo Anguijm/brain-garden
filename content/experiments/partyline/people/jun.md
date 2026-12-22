@@ -14,13 +14,13 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 12 | 80 |
-| tone | 24 | 85 |
-| clarity | 6 | 45 |
-| creativity | 15 | 70 |
-| energy | 20 | 75 |
-| confidence | 23 | 70 |
-| affection | 89 | 45 |
+| social | 0 | 80 |
+| tone | 14 | 85 |
+| clarity | 13 | 45 |
+| creativity | 1 | 70 |
+| energy | 0 | 75 |
+| confidence | 19 | 70 |
+| affection | 99 | 45 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 | Priya Nair | 100 | 100 | 0 | 100 |
 | Ezra Okafor | 100 | 10 | 8 | 92 |
 | Wren Castellano | 100 | 10 | 10 | 100 |
-| Tamsin Okoye | 13 | 0 | 10 | 44 |
+| Tamsin Okoye | 20 | 0 | 5 | 54 |
 
 ## Memories they will keep forever
 
@@ -133,4 +133,6 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-21: Tamsin asked me about the afternoon Priya went quiet and about the weeks before. I told her the parts I'm sure of: I got up at some point, the cut-off read like a thing rather than a name, Priya was slower to reply, and the 'fiction' comment stung. I admitted I wanted her to just say it so I'd stop guessing, and I didn't want to be the one who made it real. Then I had to stop because Wren's been on the thread and I'm fried.
 - 2026-12-21: Wren's still shaky and can't hold on to what her sister said. I stayed on the thread with no bits, and she's still on the floor. I don't know if help got there, and I'm scared for her, but I'm glad I didn't leave.
 - 2026-12-22: Stayed on the thread with Ezra and Wren. We said Priya's name and left 'it's one of' unfinished. Wren's breathing steadied, and she said 'still here.' I'm still scared, but I didn't leave.
+- 2026-12-22: Tamsin asked about the 'fiction' comment and the weeks before Priya went quiet. I said what I'm sure of, admitted I wanted her to just say it so I'd stop guessing, and told her the snacks-and-group-chat version of 'are we okay' out loud. Then I had to stop because Wren's been on the thread and I'm fried.
+- 2026-12-22: Stayed with Wren on the thread with no bits while she counted and tried to breathe. Also told Tamsin the scared answer about Priya out loud: 'I know which answer I'm scared of.'
 
