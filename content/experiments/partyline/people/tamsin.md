@@ -18,13 +18,13 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 
 | scale | now | resting |
 |---|---|---|
-| social | 0 | 45 |
-| tone | 21 | 35 |
+| social | 13 | 45 |
+| tone | 20 | 35 |
 | clarity | 98 | 90 |
 | creativity | 46 | 50 |
-| energy | 0 | 60 |
-| confidence | 58 | 70 |
-| affection | 76 | 40 |
+| energy | 33 | 60 |
+| confidence | 64 | 70 |
+| affection | 64 | 40 |
 
 ## How they feel about the others
 

@@ -14,13 +14,13 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 0 | 35 |
-| tone | 36 | 30 |
-| clarity | 20 | 80 |
-| creativity | 0 | 60 |
-| energy | 0 | 45 |
-| confidence | 2 | 35 |
-| affection | 100 | 60 |
+| social | 11 | 35 |
+| tone | 37 | 30 |
+| clarity | 36 | 80 |
+| creativity | 14 | 60 |
+| energy | 27 | 45 |
+| confidence | 7 | 35 |
+| affection | 84 | 60 |
 
 ## How they feel about the others
 
@@ -147,4 +147,5 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-22: stayed on the line with mari while she had tea, washed the mug with her, and kept checking the thread. nothing new on priya's line or tamsin's box, and i told her only what was there. i'm glad it was her i was sitting with, and i'm still not calm about her.
 - 2026-12-22: ezra was foggy and mostly running on honey, so i stayed on the line while he made toast. the burnt side is fine. i'm worried about him and glad he let me sit with it, and i'm too tired to be useful about much else.
 - 2026-12-22: sat on the floor with ezra while he drank water and finished the toast. told wren and mari he was foggy, and then stepped back so wren could come down. the quiet held, and i didn't have to fix anything.
+- 2026-12-23: Wren asked me to stay on the far side, and I did. We didn't reach for Priya's line, just the fridge hum and the tea ring. I'm glad she didn't want to be the only one on the line, and I'm too foggy to be anything more useful than there.
 

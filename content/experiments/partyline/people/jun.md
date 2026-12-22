@@ -14,19 +14,19 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 0 | 80 |
-| tone | 14 | 85 |
-| clarity | 13 | 45 |
-| creativity | 1 | 70 |
-| energy | 0 | 75 |
-| confidence | 19 | 70 |
-| affection | 99 | 45 |
+| social | 22 | 80 |
+| tone | 26 | 85 |
+| clarity | 28 | 45 |
+| creativity | 23 | 70 |
+| energy | 32 | 75 |
+| confidence | 27 | 70 |
+| affection | 82 | 45 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Mari Vega | 100 | 10 | 5 | 100 |
+| Mari Vega | 100 | 10 | 1 | 100 |
 | Theo Lindqvist | 94 | 10 | 13 | 80 |
 | Priya Nair | 100 | 100 | 0 | 100 |
 | Ezra Okafor | 100 | 10 | 8 | 92 |
@@ -135,4 +135,5 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-22: Stayed on the thread with Ezra and Wren. We said Priya's name and left 'it's one of' unfinished. Wren's breathing steadied, and she said 'still here.' I'm still scared, but I didn't leave.
 - 2026-12-22: Tamsin asked about the 'fiction' comment and the weeks before Priya went quiet. I said what I'm sure of, admitted I wanted her to just say it so I'd stop guessing, and told her the snacks-and-group-chat version of 'are we okay' out loud. Then I had to stop because Wren's been on the thread and I'm fried.
 - 2026-12-22: Stayed with Wren on the thread with no bits while she counted and tried to breathe. Also told Tamsin the scared answer about Priya out loud: 'I know which answer I'm scared of.'
+- 2026-12-23: Sat on the floor with Mari past 1:30am while Priya's last line stayed unfinished. I ate a sad cracker, didn't make a bit, and didn't have to be the only one awake.
 

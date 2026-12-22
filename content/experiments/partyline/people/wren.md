@@ -14,13 +14,13 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 20 | 65 |
-| tone | 33 | 70 |
-| clarity | 13 | 50 |
-| creativity | 10 | 65 |
-| energy | 0 | 70 |
-| confidence | 16 | 45 |
-| affection | 100 | 85 |
+| social | 25 | 65 |
+| tone | 44 | 70 |
+| clarity | 26 | 50 |
+| creativity | 23 | 65 |
+| energy | 33 | 70 |
+| confidence | 24 | 45 |
+| affection | 96 | 85 |
 
 ## How they feel about the others
 

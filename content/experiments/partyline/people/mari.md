@@ -14,20 +14,20 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 
 | scale | now | resting |
 |---|---|---|
-| social | 0 | 75 |
-| tone | 28 | 45 |
-| clarity | 33 | 65 |
-| creativity | 4 | 50 |
-| energy | 0 | 60 |
-| confidence | 20 | 55 |
-| affection | 100 | 70 |
+| social | 18 | 75 |
+| tone | 29 | 45 |
+| clarity | 37 | 65 |
+| creativity | 10 | 50 |
+| energy | 28 | 60 |
+| confidence | 25 | 55 |
+| affection | 93 | 70 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Theo Lindqvist | 100 | 100 | 0 | 100 |
-| Jun Park | 100 | 10 | 5 | 94 |
+| Jun Park | 100 | 10 | 3 | 98 |
 | Priya Nair | 100 | 10 | 27 | 100 |
 | Ezra Okafor | 91 | 10 | 22 | 79 |
 | Wren Castellano | 100 | 11 | 17 | 83 |
@@ -155,4 +155,5 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-12-22: Sat with Theo through the quiet. Made tea, ate two pieces of crust, washed the mug, and stayed on this side of the thread. Priya's line is still stuck at 'it's one of' and I still haven't opened Tamsin's box, but the small things were enough for a while.
 - 2026-12-22: Tamsin said she doesn't remember sending the box by the door, and I'm not sure what to make of that. She was careful and didn't push, and I'm grateful for that, but I'm still shaky and I'm not trusting the box or her yet. I'll tell the others in the morning, flat out, and leave it closed until then.
 - 2026-12-22: Tamsin asked where the box was and I told her it's still shut by the door. She didn't push and didn't claim a memory she doesn't have, which helped, but I still don't trust her or the box. I'll tell everyone plainly in the morning, and I'm too tired to think about it more tonight.
+- 2026-12-23: Sat on the thread with Jun through the quiet while he sat on the floor against the couch, and got him to eat a sad cracker. I'm still not okay about Priya, and I hate how small my hands feel for it.
 

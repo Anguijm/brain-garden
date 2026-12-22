@@ -20,6 +20,7 @@ happens), and acts on it. Every word below is verbatim. Run by Claude Haiku; an 
 
 ## Days
 
+- [[experiments/partyline/days/2026-12-23|2026-12-23]]
 - [[experiments/partyline/days/2026-12-22|2026-12-22]]
 - [[experiments/partyline/days/2026-12-21|2026-12-21]]
 - [[experiments/partyline/days/2026-12-20|2026-12-20]]
@@ -190,4 +191,11 @@ No leaks found.
 - **Jun** knew about the private chat 2016-dm-ezra-wren (Ezra, Wren): "Theo's still counting with you, right?" ← Private chat between Ezra and Wren: Wren says "I'm counting breaths like Theo showed me," and Ezra says "I'll count with you... the way Theo showed you." Jun's Theo reference appears in the Jun/Wren thread before Wren mentions Theo there. Jun's "is your sister still on with you" in the same thread matches Wren's sister call in the Ezra/Wren chat.
 - **Theo** knew about the private chat 2032-dm-jun (Jun): "you still at the window or back on the floor? i'm on the far side of the thread if you want company. no bit." ← Jun's private chat: "hey. no bit this time. how are you holding up today?"
 - **Theo** knew about the private chat 2116-dm-jun-wren (Jun, Wren): "you still at the window or back on the floor?" ← Private chat, Jun and Wren: "box's on the desk by the window." Wren never mentioned the window to Theo in the later conversation, which only said the box was in the hall.
+
+## 2026-12-22
+- **Ezra** knew about the private chat 0101-dm-mari-theo (Mari, Theo): "I'm going to stay put, back against the bench leg, not trying to fix anything or decide what 15:34 meant." ← Mari-Theo private chat, Theo at 01:00: "i'm not going to pretend i know what 15:34 was." No earlier message in the Ezra-Jun chat or the Ezra-Wren chats mentions 15:34.
+- **Ezra** knew about the private chat 0746-dm-tamsin-theo (Tamsin, Theo): "I'm going to stay put, back against the bench leg, not trying to fix anything or decide what 15:34 meant." ← The timestamp 15:34 appears only in the private Tamsin and Theo chat, where Tamsin asks about 3pm on the 20th and Theo says Priya's line went dark at 15:34. Jun never mentions 15:34 in the Ezra and Jun chat before Ezra uses it, so Ezra could not have learned it there.
+- **Jun** knew about the private chat 0846-dm-ezra-wren (Ezra, Wren): "She can't hold on to what her sister said" ← Wren's private chat with Ezra: "i keep reaching for what my sister said last and it slides away."
+- **Ezra** knew about the private chat 1130-dm-mari-theo (Mari, Theo): "I'm still foggy and my head keeps circling 'it's one of', but I feel a little less like I'm drifting." ← Mari's private chat with Theo: "Priya's line is still stuck at 'it's one of,'"
+- **Ezra** knew about the private chat 2301-dm-theo-wren (Theo, Wren): "The green streak on the bench is still there. ... The fridge is humming." ← Wren's private chat: "Tea ring, the streak of green paint, the fridge humming somewhere in the other room." Ezra was not told these details in the Ezra-Theo chat, and the specific pairing of a green streak with a humming fridge appears only in Wren's private messages. Ezra's "Priya" reference also matches Wren's private "Priya's last line," but Priya may be a shared group name, so that one is weaker evidence.
 
