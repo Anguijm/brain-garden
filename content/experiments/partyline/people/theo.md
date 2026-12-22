@@ -14,13 +14,13 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 6 | 35 |
-| tone | 20 | 30 |
-| clarity | 40 | 80 |
-| creativity | 20 | 60 |
-| energy | 32 | 45 |
-| confidence | 9 | 35 |
-| affection | 85 | 60 |
+| social | 0 | 35 |
+| tone | 26 | 30 |
+| clarity | 29 | 80 |
+| creativity | 9 | 60 |
+| energy | 0 | 45 |
+| confidence | 5 | 35 |
+| affection | 100 | 60 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 | Priya Nair | 78 | 10 | 27 | 69 |
 | Ezra Okafor | 91 | 10 | 15 | 77 |
 | Wren Castellano | 100 | 100 | 10 | 100 |
-| Tamsin Okoye | 10 | 0 | 10 | 40 |
+| Tamsin Okoye | 13 | 0 | 11 | 45 |
 
 ## Memories they will keep forever
 
@@ -142,4 +142,7 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-21: Wren stayed on the floor with the mug and the lamp buzz while Tamsin's box stayed quiet, and she went to the window and came back. I stayed on the far side of the thread. Ezra still hasn't come on, and I'm not calling that anything yet.
 - 2026-12-21: Wren and I said Priya's name back and forth on the far side of the thread. Neither of us knows what 15:34 was, and I didn't make up a better version. I told Wren I'd say when anything comes through, even if it's nothing.
 - 2026-12-22: Stayed on the line with Mari through the 1am quiet. We traded boring true things (the dented kettle, the holey socks, the fridge's tired note) and I checked the thread for her and told her only what was there: nothing new since 'it's one of' and 15:34. She's going to try to sleep and I'll be on the line when she wakes. I'm not calm about her.
+- 2026-12-22: tamsin asked where i was at 15:34 and how priya seemed. i wouldn't invent an alibi or a movie-night story, and i corrected myself: mari was the one saying the true thing, and i was the one deflecting. tired, foggy, and i said so.
+- 2026-12-22: stayed on the far side of the thread while mari had tea and ate the crust in small bits. she washed the mug and told me about the pigeon. i described a ferry movie i can't finish talking about and she didn't mind. nothing new on the thread. i'm glad it was her i was sitting with, and i'm still not calm about her.
+- 2026-12-22: stayed on the line with mari while she had tea, washed the mug with her, and kept checking the thread. nothing new on priya's line or tamsin's box, and i told her only what was there. i'm glad it was her i was sitting with, and i'm still not calm about her.
 

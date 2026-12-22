@@ -14,13 +14,13 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 18 | 50 |
-| tone | 40 | 50 |
-| clarity | 50 | 60 |
-| creativity | 6 | 30 |
-| energy | 27 | 40 |
-| confidence | 37 | 50 |
-| affection | 85 | 65 |
+| social | 0 | 50 |
+| tone | 47 | 50 |
+| clarity | 41 | 60 |
+| creativity | 0 | 30 |
+| energy | 0 | 40 |
+| confidence | 42 | 50 |
+| affection | 100 | 65 |
 
 ## How they feel about the others
 
@@ -28,7 +28,7 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 |---|---|---|---|---|
 | Mari Vega | 95 | 10 | 16 | 84 |
 | Theo Lindqvist | 92 | 14 | 21 | 76 |
-| Jun Park | 99 | 10 | 22 | 82 |
+| Jun Park | 100 | 10 | 22 | 85 |
 | Priya Nair | 82 | 10 | 26 | 73 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
 | Tamsin Okoye | 14 | 0 | 12 | 43 |
@@ -87,4 +87,7 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2026-12-21: Sat on the blanket with Mari while the thread stayed silent. She's shaky and I didn't try to fix anything; being let stay helped both of us.
 - 2026-12-21: Tamsin asked where I was at 15:34 and what I was doing, and I couldn't give her a tidy answer, so I told her what I could and couldn't remember. I can't check my phone from here, and the couple of replies I sent on Saturday are gone from my head. She was kind about it, which made the fog feel more exposed, not less.
 - 2026-12-21: Sat on the floor with Wren while she called her sister and waited for the unit. Her chest got tight, then a little looser. I kept counting breaths with her and told her to let the people coming help her, and I didn't try to fix anything. Being the one she asked to stay was the only thing I could do.
+- 2026-12-22: Sat on the rug with Wren while she came down from the call and the box. Nobody fixed anything. We watched the lamp, the paint streak and the cold mug, and she said Priya's laugh out loud. I wanted to be alone with this and ended up glad I wasn't.
+- 2026-12-22: Sat on the floor by the bench leg with Wren while she held Priya's laugh and the green paint streak. We didn't fill the quiet or try to decide what 15:34 meant, and I kept my own fog and exhaustion out of it.
+- 2026-12-22: Stayed on the thread with Jun and Wren through the quiet, saying Priya's name and not trying to decide what 15:34 meant. Wren said 'still here' and I'm glad I was there for it. I'm still foggy and exhausted, and the unfinished 'it's one of' keeps circling.
 

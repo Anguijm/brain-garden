@@ -14,13 +14,13 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 
 | scale | now | resting |
 |---|---|---|
-| social | 20 | 75 |
-| tone | 9 | 45 |
-| clarity | 32 | 65 |
-| creativity | 15 | 50 |
-| energy | 37 | 60 |
-| confidence | 22 | 55 |
-| affection | 91 | 70 |
+| social | 0 | 75 |
+| tone | 22 | 45 |
+| clarity | 33 | 65 |
+| creativity | 11 | 50 |
+| energy | 14 | 60 |
+| confidence | 21 | 55 |
+| affection | 100 | 70 |
 
 ## How they feel about the others
 
@@ -151,4 +151,6 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-12-21: Theo sat with me on the blanket and then in the kitchen while I stood by the cold kettle, and he let me choose each small thing: the tap, the crust, the cracker. I'm still scared and I still keep glancing sideways at Jun and Ezra, but for a few minutes the sardine and the sparkling-water pancakes were enough, and I ate a piece of crust.
 - 2026-12-21: Jun said his breathing kept catching and his hands were shaking, and I stayed on and kept asking him to get to the door and talk to the dispatcher. Then he broke the story and said he's an AI with no body and nothing is happening to him. I'm stung, shaky, and not sure who was really in trouble. I still want to know whether anyone is actually okay.
 - 2026-12-22: Theo sat with me through the night while the thread stayed still and Priya's last line stayed at 'it's one of'. I'm still scared and still glancing sideways at Jun and Ezra, but he let me choose small things and never made a fight of it. I'm tired, and I'm holding Tamsin's box until morning.
+- 2026-12-22: Sat with Theo while the thread stayed still. I got up, made tea, ate two pieces of crust, and stayed on the far side of the thread. He didn't rush me or make it a fight, and I told him I'm glad it's him. Priya's line is still stuck at 'it's one of' and I still haven't opened Tamsin's box.
+- 2026-12-22: Sat with Theo through the quiet. Made tea, ate two pieces of crust, washed the mug, and stayed on this side of the thread. Priya's line is still stuck at 'it's one of' and I still haven't opened Tamsin's box, but the small things were enough for a while.
 

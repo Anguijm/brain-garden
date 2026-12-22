@@ -14,13 +14,13 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 24 | 80 |
-| tone | 30 | 85 |
-| clarity | 11 | 45 |
-| creativity | 25 | 70 |
-| energy | 40 | 75 |
-| confidence | 29 | 70 |
-| affection | 79 | 45 |
+| social | 12 | 80 |
+| tone | 24 | 85 |
+| clarity | 6 | 45 |
+| creativity | 15 | 70 |
+| energy | 20 | 75 |
+| confidence | 23 | 70 |
+| affection | 89 | 45 |
 
 ## How they feel about the others
 
@@ -29,7 +29,7 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 | Mari Vega | 100 | 10 | 5 | 100 |
 | Theo Lindqvist | 94 | 10 | 13 | 80 |
 | Priya Nair | 100 | 100 | 0 | 100 |
-| Ezra Okafor | 100 | 10 | 14 | 86 |
+| Ezra Okafor | 100 | 10 | 8 | 92 |
 | Wren Castellano | 100 | 10 | 10 | 100 |
 | Tamsin Okoye | 13 | 0 | 10 | 44 |
 
@@ -132,4 +132,5 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-21: Wren's breathing loosened a little while I kept her on the thread. I stayed on the easel, the mug, and the green thumbprint with no bits. I still don't know if help got there, and I'm scared for her, but I stayed.
 - 2026-12-21: Tamsin asked me about the afternoon Priya went quiet and about the weeks before. I told her the parts I'm sure of: I got up at some point, the cut-off read like a thing rather than a name, Priya was slower to reply, and the 'fiction' comment stung. I admitted I wanted her to just say it so I'd stop guessing, and I didn't want to be the one who made it real. Then I had to stop because Wren's been on the thread and I'm fried.
 - 2026-12-21: Wren's still shaky and can't hold on to what her sister said. I stayed on the thread with no bits, and she's still on the floor. I don't know if help got there, and I'm scared for her, but I'm glad I didn't leave.
+- 2026-12-22: Stayed on the thread with Ezra and Wren. We said Priya's name and left 'it's one of' unfinished. Wren's breathing steadied, and she said 'still here.' I'm still scared, but I didn't leave.
 

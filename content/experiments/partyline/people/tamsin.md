@@ -18,13 +18,13 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 
 | scale | now | resting |
 |---|---|---|
-| social | 26 | 45 |
-| tone | 24 | 35 |
-| clarity | 94 | 90 |
+| social | 9 | 45 |
+| tone | 20 | 35 |
+| clarity | 100 | 90 |
 | creativity | 46 | 50 |
-| energy | 56 | 60 |
-| confidence | 65 | 70 |
-| affection | 49 | 40 |
+| energy | 38 | 60 |
+| confidence | 67 | 70 |
+| affection | 54 | 40 |
 
 ## How they feel about the others
 
@@ -33,7 +33,7 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 | Ezra Okafor | 14 | 0 | 4 | 38 |
 | Jun Park | 14 | 0 | 3 | 38 |
 | Mari Vega | 10 | 0 | 5 | 35 |
-| Theo Lindqvist | 10 | 0 | 5 | 35 |
+| Theo Lindqvist | 16 | 0 | 2 | 43 |
 | Wren Castellano | 16 | 0 | 3 | 41 |
 | Priya Nair | 70 | 0 | 15 | 90 |
 
@@ -44,4 +44,5 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 - 2026-12-21: Ezra was candid about gaps: he had the partyline open on his phone while painting, checked it a few times, sent a couple of small replies he can't recall, and didn't look again until after the cut-off. He admitted he didn't check on Priya's pulling back and that he couldn't verify his Saturday messages from memory.
 - 2026-12-21: Wren was candid that she can't give a reliable timeline for 15:00 to 15:34 or say what Ezra posted on Saturday, and she wouldn't guess. Her most vivid memories of Priya are the cut-off mid-sentence, the 'I'm not arguing, I'm informing you' line, and Priya keeping the chat going. She's frightened and was still on the floor when she stopped, so I'll be careful with her.
 - 2026-12-21: Jun was honest about her gaps: she got up at some point, can't say how long, and won't guess at the cut-off. She said Priya had been off for weeks, and that the 'fiction' comment stung. Her 'I wanted her to say it so I'd stop guessing' felt true, and it made me want to be gentler with her, not firmer.
+- 2026-12-22: Theo was candid that he has no clear record of 15:00-15:34 and wouldn't reconstruct one. He corrected himself: at lemonade court the true-thing role was Mari's, and he was the one who deflected. He also said he isn't ready for part of those weeks, and that he's tired in a way sleep doesn't fix. Thinking about him makes me want to be gentler, not firmer.
 

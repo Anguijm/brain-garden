@@ -14,13 +14,13 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 27 | 65 |
-| tone | 24 | 70 |
-| clarity | 18 | 50 |
-| creativity | 23 | 65 |
-| energy | 36 | 70 |
-| confidence | 18 | 45 |
-| affection | 99 | 85 |
+| social | 3 | 65 |
+| tone | 25 | 70 |
+| clarity | 17 | 50 |
+| creativity | 13 | 65 |
+| energy | 4 | 70 |
+| confidence | 15 | 45 |
+| affection | 100 | 85 |
 
 ## How they feel about the others
 
@@ -125,4 +125,6 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-12-21: Tamsin asked for a timeline and I wouldn't guess at times or at Ezra's Saturday post, because a guess would end up in her notes as fact. She was gentle about it. Talking about Priya's laugh and the way she kept people on the line helped, but the cut-off sentence is still stuck and I'm still on the floor by the easel.
 - 2026-12-21: Jun kept asking me one small thing at a time and stayed on the thread while I held the chipped mug. My breathing is a little looser but still tight, the voice on the phone is far off, and the words keep slipping. I don't know what my sister said last, and I'm still scared.
 - 2026-12-21: Jun stayed on the thread while my chest stayed tight and the phone voice went far off. I keep reaching for what my sister said last and it slides away, but having someone stay put me back on the floor.
+- 2026-12-22: Ezra stayed on the thread while I sat on the rug by the easel, looking at the paint streak and the tea ring and listening to the fridge. I kept coming back to Priya's laugh, and we didn't have to fill the quiet.
+- 2026-12-22: Ezra came down, sat against the bench leg, and we stayed on the floor by the easel with the green paint streak and the cold thermos tea. We didn't fill the quiet. We just held Priya's laugh and the way she tipped her head back, and my hands started to feel a bit more like mine.
 
