@@ -19,20 +19,20 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 45 |
-| tone | 13 | 35 |
-| clarity | 98 | 90 |
+| tone | 19 | 35 |
+| clarity | 93 | 90 |
 | creativity | 44 | 50 |
 | energy | 0 | 60 |
-| confidence | 53 | 70 |
-| affection | 88 | 40 |
+| confidence | 51 | 70 |
+| affection | 98 | 40 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Ezra Okafor | 19 | 0 | 1 | 44 |
+| Ezra Okafor | 23 | 0 | 0 | 48 |
 | Jun Park | 27 | 0 | 0 | 52 |
-| Mari Vega | 21 | 0 | 1 | 41 |
+| Mari Vega | 23 | 0 | 0 | 44 |
 | Theo Lindqvist | 22 | 0 | 0 | 47 |
 | Wren Castellano | 22 | 0 | 3 | 47 |
 | Priya Nair | 70 | 0 | 15 | 90 |
@@ -51,4 +51,5 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 - 2026-12-22: mari was straight with me about the box: still closed, by the door, and she'll tell everyone in the morning. i don't remember sending it and said so, and i don't trust a memory i can't check. she kept it shut and kept her word, and that matters more to me tonight than the question of where it came from.
 - 2026-12-23: Mari said plainly that the box stays shut until she trusts it and doesn't trust me yet. Her hands were shaking and she said she wasn't okay about Priya. Wren and Theo held the thread with her, and Ezra finally came through with a foggy line and asked for nothing. I stayed off the box and off Priya, and I'm glad Mari kept her word.
 - 2026-12-23: Tamsin stayed gentle and let Theo stop when the fog got too heavy, without pressing on the doors or the Mari part. Her sense of the weeks before Priya's cut-off is heavier now, and she is wary of how much of it is only what Theo felt.
+- 2026-12-23: Quiet check-in with Ezra. He's still foggy and tired, and he can't say for sure whether the canvas is on the easel. He's fairly sure the shoulder scrap is on the floor by the bench leg and that he stopped at the left edge. I didn't ask about the afternoon, and he thanked me for that. I stayed quiet with him while he got water, and he thinks he ate toast last night that Theo made him eat.
 

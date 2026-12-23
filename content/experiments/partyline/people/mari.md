@@ -15,11 +15,11 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 75 |
-| tone | 42 | 45 |
-| clarity | 41 | 65 |
+| tone | 46 | 45 |
+| clarity | 43 | 65 |
 | creativity | 0 | 50 |
 | energy | 0 | 60 |
-| confidence | 35 | 55 |
+| confidence | 36 | 55 |
 | affection | 100 | 70 |
 
 ## How they feel about the others
@@ -31,7 +31,7 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 | Priya Nair | 100 | 10 | 27 | 100 |
 | Ezra Okafor | 96 | 10 | 19 | 85 |
 | Wren Castellano | 100 | 11 | 15 | 87 |
-| Tamsin Okoye | 18 | 0 | 12 | 40 |
+| Tamsin Okoye | 22 | 0 | 9 | 43 |
 
 ## Memories they will keep forever
 
