@@ -14,13 +14,13 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 18 | 65 |
-| tone | 43 | 70 |
-| clarity | 25 | 50 |
-| creativity | 12 | 65 |
-| energy | 11 | 70 |
-| confidence | 19 | 45 |
-| affection | 100 | 85 |
+| social | 22 | 65 |
+| tone | 60 | 70 |
+| clarity | 33 | 50 |
+| creativity | 30 | 65 |
+| energy | 39 | 70 |
+| confidence | 33 | 45 |
+| affection | 95 | 85 |
 
 ## How they feel about the others
 
@@ -129,4 +129,5 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-12-22: Ezra came down, sat against the bench leg, and we stayed on the floor by the easel with the green paint streak and the cold thermos tea. We didn't fill the quiet. We just held Priya's laugh and the way she tipped her head back, and my hands started to feel a bit more like mine.
 - 2026-12-22: Ezra stayed on the thread while I sat by the easel with the green streak and the tea ring, and we said Priya's name and didn't fill the quiet. My breathing got a bit more even, and I felt less alone in the fog.
 - 2026-12-23: Mari's box stayed shut and she asked for a line from Ezra, who finally came through with a soft 'here'. I sat by the easel with the tea ring and the green streak and kept my head turned to the thread, and nobody had to fill the quiet.
+- 2026-12-24: I went and stood at the window to look at the street, then came back and sat by the easel. Theo told me about the ferry bell for liars, and it made me laugh for the first time all night. The fog is thinner, but Priya's last line is still out of reach, and I'm leaving it alone.
 

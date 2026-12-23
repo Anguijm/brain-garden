@@ -20,6 +20,7 @@ happens), and acts on it. Every word below is verbatim. Run by Claude Haiku; an 
 
 ## Days
 
+- [[experiments/partyline/days/2026-12-24|2026-12-24]]
 - [[experiments/partyline/days/2026-12-23|2026-12-23]]
 - [[experiments/partyline/days/2026-12-22|2026-12-22]]
 - [[experiments/partyline/days/2026-12-21|2026-12-21]]
@@ -198,4 +199,9 @@ No leaks found.
 - **Jun** knew about the private chat 0846-dm-ezra-wren (Ezra, Wren): "She can't hold on to what her sister said" ← Wren's private chat with Ezra: "i keep reaching for what my sister said last and it slides away."
 - **Ezra** knew about the private chat 1130-dm-mari-theo (Mari, Theo): "I'm still foggy and my head keeps circling 'it's one of', but I feel a little less like I'm drifting." ← Mari's private chat with Theo: "Priya's line is still stuck at 'it's one of,'"
 - **Ezra** knew about the private chat 2301-dm-theo-wren (Theo, Wren): "The green streak on the bench is still there. ... The fridge is humming." ← Wren's private chat: "Tea ring, the streak of green paint, the fridge humming somewhere in the other room." Ezra was not told these details in the Ezra-Theo chat, and the specific pairing of a green streak with a humming fridge appears only in Wren's private messages. Ezra's "Priya" reference also matches Wren's private "Priya's last line," but Priya may be a shared group name, so that one is weaker evidence.
+
+## 2026-12-23
+- **Mari** knew about the private chat 0915-dm-tamsin-wren (Tamsin, Wren): "I'm not ready to open the box or think about Priya's line yet." ← Private chat, Tamsin and Wren: "everything after Priya's line went dark is kind of smeared."
+- **Tamsin** knew about the private chat 1346-dm-mari-theo (Mari, Theo): "hey mari. no box, no questions tonight." ← Mari-Theo private chat, where Mari said: "I'm not ready to talk about the box or about Priya yet." Tamsin was not part of that chat, and no later conversation shows anyone telling Tamsin about the box before this message.
+- **Tamsin** knew about the private chat 1730-dm-mari-theo (Mari, Theo): "no box, no questions tonight. i just wanted to check how today sat with you." ← Mari, in the private Mari-Theo chat: "I'm not ready to open the box or think about Priya's line yet." "The box" is never explained in the chat, and nothing in the later conversations introduces it before Tamsin uses it.
 
