@@ -14,13 +14,13 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 22 | 80 |
-| tone | 26 | 85 |
-| clarity | 28 | 45 |
-| creativity | 23 | 70 |
-| energy | 32 | 75 |
-| confidence | 27 | 70 |
-| affection | 82 | 45 |
+| social | 5 | 80 |
+| tone | 16 | 85 |
+| clarity | 33 | 45 |
+| creativity | 13 | 70 |
+| energy | 11 | 75 |
+| confidence | 17 | 70 |
+| affection | 87 | 45 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 | Priya Nair | 100 | 100 | 0 | 100 |
 | Ezra Okafor | 100 | 10 | 8 | 92 |
 | Wren Castellano | 100 | 10 | 10 | 100 |
-| Tamsin Okoye | 20 | 0 | 5 | 54 |
+| Tamsin Okoye | 28 | 0 | 0 | 64 |
 
 ## Memories they will keep forever
 
@@ -136,4 +136,5 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-22: Tamsin asked about the 'fiction' comment and the weeks before Priya went quiet. I said what I'm sure of, admitted I wanted her to just say it so I'd stop guessing, and told her the snacks-and-group-chat version of 'are we okay' out loud. Then I had to stop because Wren's been on the thread and I'm fried.
 - 2026-12-22: Stayed with Wren on the thread with no bits while she counted and tried to breathe. Also told Tamsin the scared answer about Priya out loud: 'I know which answer I'm scared of.'
 - 2026-12-23: Sat on the floor with Mari past 1:30am while Priya's last line stayed unfinished. I ate a sad cracker, didn't make a bit, and didn't have to be the only one awake.
+- 2026-12-23: Tamsin asked me about the afternoon Priya went quiet and the weeks before. I gave her the parts I'm sure of, admitted I was filling the silence with 2am guesses and didn't want to make it real by asking, and said I'd pick it back up another time. Then I signed off to lie on the floor. I'm wrecked, and part of me is glad I was honest, but I'm scared of what the silence meant.
 

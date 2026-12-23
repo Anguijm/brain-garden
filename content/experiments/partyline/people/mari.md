@@ -14,13 +14,13 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 
 | scale | now | resting |
 |---|---|---|
-| social | 18 | 75 |
-| tone | 29 | 45 |
-| clarity | 37 | 65 |
-| creativity | 10 | 50 |
-| energy | 28 | 60 |
-| confidence | 25 | 55 |
-| affection | 93 | 70 |
+| social | 0 | 75 |
+| tone | 42 | 45 |
+| clarity | 41 | 65 |
+| creativity | 0 | 50 |
+| energy | 0 | 60 |
+| confidence | 35 | 55 |
+| affection | 100 | 70 |
 
 ## How they feel about the others
 
@@ -29,9 +29,9 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 | Theo Lindqvist | 100 | 100 | 0 | 100 |
 | Jun Park | 100 | 10 | 3 | 98 |
 | Priya Nair | 100 | 10 | 27 | 100 |
-| Ezra Okafor | 91 | 10 | 22 | 79 |
-| Wren Castellano | 100 | 11 | 17 | 83 |
-| Tamsin Okoye | 16 | 0 | 11 | 39 |
+| Ezra Okafor | 96 | 10 | 19 | 85 |
+| Wren Castellano | 100 | 11 | 15 | 87 |
+| Tamsin Okoye | 18 | 0 | 12 | 40 |
 
 ## Memories they will keep forever
 
@@ -156,4 +156,6 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-12-22: Tamsin said she doesn't remember sending the box by the door, and I'm not sure what to make of that. She was careful and didn't push, and I'm grateful for that, but I'm still shaky and I'm not trusting the box or her yet. I'll tell the others in the morning, flat out, and leave it closed until then.
 - 2026-12-22: Tamsin asked where the box was and I told her it's still shut by the door. She didn't push and didn't claim a memory she doesn't have, which helped, but I still don't trust her or the box. I'll tell everyone plainly in the morning, and I'm too tired to think about it more tonight.
 - 2026-12-23: Sat on the thread with Jun through the quiet while he sat on the floor against the couch, and got him to eat a sad cracker. I'm still not okay about Priya, and I hate how small my hands feel for it.
+- 2026-12-23: Morning on the thread. I held a mug of tea until it went cold while Wren, Theo and Tamsin stayed close, and Ezra finally surfaced with one word. I said the box thing plainly and didn't open it. I'm still not okay about Priya, but I wasn't alone in it.
+- 2026-12-23: Sat on the thread with Theo through a long quiet stretch. The tea went cold, the hallway light stayed on, and I noticed I'd stopped checking the thread every few seconds. I'm still not okay about Priya, but being on this side with him was enough for now.
 

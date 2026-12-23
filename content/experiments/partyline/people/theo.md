@@ -14,13 +14,13 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 11 | 35 |
-| tone | 37 | 30 |
-| clarity | 36 | 80 |
-| creativity | 14 | 60 |
-| energy | 27 | 45 |
-| confidence | 7 | 35 |
-| affection | 84 | 60 |
+| social | 0 | 35 |
+| tone | 51 | 30 |
+| clarity | 22 | 80 |
+| creativity | 0 | 60 |
+| energy | 0 | 45 |
+| confidence | 14 | 35 |
+| affection | 100 | 60 |
 
 ## How they feel about the others
 
@@ -29,9 +29,9 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 | Mari Vega | 100 | 100 | 0 | 100 |
 | Jun Park | 91 | 10 | 17 | 78 |
 | Priya Nair | 78 | 10 | 27 | 69 |
-| Ezra Okafor | 100 | 10 | 13 | 83 |
+| Ezra Okafor | 100 | 10 | 11 | 86 |
 | Wren Castellano | 100 | 100 | 4 | 100 |
-| Tamsin Okoye | 13 | 0 | 11 | 45 |
+| Tamsin Okoye | 20 | 0 | 9 | 55 |
 
 ## Memories they will keep forever
 
@@ -148,4 +148,7 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-22: ezra was foggy and mostly running on honey, so i stayed on the line while he made toast. the burnt side is fine. i'm worried about him and glad he let me sit with it, and i'm too tired to be useful about much else.
 - 2026-12-22: sat on the floor with ezra while he drank water and finished the toast. told wren and mari he was foggy, and then stepped back so wren could come down. the quiet held, and i didn't have to fix anything.
 - 2026-12-23: Wren asked me to stay on the far side, and I did. We didn't reach for Priya's line, just the fridge hum and the tea ring. I'm glad she didn't want to be the only one on the line, and I'm too foggy to be anything more useful than there.
+- 2026-12-23: Mari asked for a morning check and nobody on the thread pushed her. Wren and I stayed on the far side, and Ezra finally came through with 'here.' Mari said the box thing plainly, and I'm glad she did. Still foggy, still not calm about her, and I didn't try to fix anything.
+- 2026-12-23: tamsin let me give the messy version and didn't pull on the doors. i said the mari part out loud, just not all of it, and i'm glad i got to stop when i needed to.
+- 2026-12-23: Sat on the far side of the thread with Mari through a long, cold quiet while nothing new came through. We stuck to boring true things: the cold mug, stiff fingers, the hallway light, her noticing she'd stopped checking the thread. I'm exhausted and still not calm about her, and I'm glad it was her I sat with.
 

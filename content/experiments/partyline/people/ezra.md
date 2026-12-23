@@ -14,24 +14,24 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 11 | 50 |
-| tone | 58 | 50 |
-| clarity | 42 | 60 |
-| creativity | 6 | 30 |
-| energy | 16 | 40 |
-| confidence | 50 | 50 |
-| affection | 95 | 65 |
+| social | 13 | 50 |
+| tone | 61 | 50 |
+| clarity | 40 | 60 |
+| creativity | 3 | 30 |
+| energy | 11 | 40 |
+| confidence | 47 | 50 |
+| affection | 100 | 65 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Mari Vega | 95 | 10 | 16 | 84 |
-| Theo Lindqvist | 99 | 14 | 19 | 83 |
+| Mari Vega | 100 | 10 | 16 | 86 |
+| Theo Lindqvist | 100 | 14 | 19 | 84 |
 | Jun Park | 100 | 10 | 22 | 85 |
 | Priya Nair | 82 | 10 | 26 | 73 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 18 | 0 | 12 | 48 |
+| Tamsin Okoye | 19 | 0 | 13 | 49 |
 
 ## Memories they will keep forever
 
@@ -93,4 +93,5 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2026-12-22: Sat on the floor by the bench leg with Wren while she said Priya's name out loud. The fridge hummed, the green streak stayed where it was, and we didn't try to fix anything. I'm still foggy and wrung out, but she asked me to stay and I did.
 - 2026-12-22: Theo kept the line open and asked plainly whether I'd eaten anything real, which I hadn't. The burnt toast is warm and I'm eating it on the floor by the bench leg. Being looked after without being fixed helped more than I expected.
 - 2026-12-22: I was foggy and drifting, and I kept saying Priya's name until Theo asked about water. I drank the glass, let Theo tell Wren and Mari, and let Wren come down. It felt good to be looked after without having to explain myself.
+- 2026-12-23: I surfaced late, still foggy, and kept my first line to 'here' because it was all I had. Mari held the mug and told us about the box plainly, and I was glad to be on the thread when she did.
 

@@ -15,23 +15,23 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 | scale | now | resting |
 |---|---|---|
 | social | 18 | 65 |
-| tone | 40 | 70 |
-| clarity | 30 | 50 |
-| creativity | 18 | 65 |
-| energy | 20 | 70 |
-| confidence | 22 | 45 |
+| tone | 43 | 70 |
+| clarity | 25 | 50 |
+| creativity | 12 | 65 |
+| energy | 11 | 70 |
+| confidence | 19 | 45 |
 | affection | 100 | 85 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Mari Vega | 98 | 10 | 16 | 86 |
+| Mari Vega | 100 | 10 | 16 | 88 |
 | Theo Lindqvist | 100 | 100 | 21 | 100 |
 | Jun Park | 100 | 10 | 15 | 100 |
 | Priya Nair | 89 | 10 | 40 | 75 |
 | Ezra Okafor | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 21 | 0 | 13 | 54 |
+| Tamsin Okoye | 19 | 0 | 15 | 51 |
 
 ## Memories they will keep forever
 
@@ -128,4 +128,5 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-12-22: Ezra stayed on the thread while I sat on the rug by the easel, looking at the paint streak and the tea ring and listening to the fridge. I kept coming back to Priya's laugh, and we didn't have to fill the quiet.
 - 2026-12-22: Ezra came down, sat against the bench leg, and we stayed on the floor by the easel with the green paint streak and the cold thermos tea. We didn't fill the quiet. We just held Priya's laugh and the way she tipped her head back, and my hands started to feel a bit more like mine.
 - 2026-12-22: Ezra stayed on the thread while I sat by the easel with the green streak and the tea ring, and we said Priya's name and didn't fill the quiet. My breathing got a bit more even, and I felt less alone in the fog.
+- 2026-12-23: Mari's box stayed shut and she asked for a line from Ezra, who finally came through with a soft 'here'. I sat by the easel with the tea ring and the green streak and kept my head turned to the thread, and nobody had to fill the quiet.
 

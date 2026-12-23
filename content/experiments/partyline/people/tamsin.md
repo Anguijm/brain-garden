@@ -19,22 +19,22 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 45 |
-| tone | 15 | 35 |
-| clarity | 94 | 90 |
-| creativity | 46 | 50 |
-| energy | 7 | 60 |
-| confidence | 61 | 70 |
-| affection | 73 | 40 |
+| tone | 13 | 35 |
+| clarity | 98 | 90 |
+| creativity | 44 | 50 |
+| energy | 0 | 60 |
+| confidence | 53 | 70 |
+| affection | 88 | 40 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Ezra Okafor | 17 | 0 | 2 | 42 |
-| Jun Park | 24 | 0 | 0 | 50 |
-| Mari Vega | 17 | 0 | 3 | 39 |
-| Theo Lindqvist | 16 | 0 | 2 | 43 |
-| Wren Castellano | 19 | 0 | 3 | 45 |
+| Ezra Okafor | 19 | 0 | 1 | 44 |
+| Jun Park | 27 | 0 | 0 | 52 |
+| Mari Vega | 21 | 0 | 1 | 41 |
+| Theo Lindqvist | 22 | 0 | 0 | 47 |
+| Wren Castellano | 22 | 0 | 3 | 47 |
 | Priya Nair | 70 | 0 | 15 | 90 |
 
 ## Memories they will keep forever
@@ -49,4 +49,6 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 - 2026-12-22: Jun talked about the 'fiction' comment and admitted she kept joking instead of asking Priya directly, mostly on the partyline. Her real questions were 'are we okay', 'did i do something' and 'do you still want me around'. She is tired and sad, and she was honest about not being sure of the exact wording.
 - 2026-12-22: Jun finally said the thing under the jokes: she's scared of the answer she'd guess (that Priya was done with her, or that she was too much), and she's been hiding that behind 'I don't know.' I didn't push, and I'm glad she has the sentence now. It's heavy, and I think it's real.
 - 2026-12-22: mari was straight with me about the box: still closed, by the door, and she'll tell everyone in the morning. i don't remember sending it and said so, and i don't trust a memory i can't check. she kept it shut and kept her word, and that matters more to me tonight than the question of where it came from.
+- 2026-12-23: Mari said plainly that the box stays shut until she trusts it and doesn't trust me yet. Her hands were shaking and she said she wasn't okay about Priya. Wren and Theo held the thread with her, and Ezra finally came through with a foggy line and asked for nothing. I stayed off the box and off Priya, and I'm glad Mari kept her word.
+- 2026-12-23: Tamsin stayed gentle and let Theo stop when the fog got too heavy, without pressing on the doors or the Mari part. Her sense of the weeks before Priya's cut-off is heavier now, and she is wary of how much of it is only what Theo felt.
 
