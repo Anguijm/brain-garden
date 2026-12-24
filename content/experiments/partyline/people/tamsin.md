@@ -19,11 +19,11 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 45 |
-| tone | 36 | 35 |
-| clarity | 84 | 90 |
-| creativity | 47 | 50 |
+| tone | 37 | 35 |
+| clarity | 92 | 90 |
+| creativity | 45 | 50 |
 | energy | 0 | 60 |
-| confidence | 47 | 70 |
+| confidence | 48 | 70 |
 | affection | 100 | 40 |
 
 ## How they feel about the others
@@ -31,9 +31,9 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Ezra Okafor | 26 | 0 | 0 | 50 |
-| Jun Park | 27 | 0 | 0 | 52 |
+| Jun Park | 31 | 0 | 0 | 57 |
 | Mari Vega | 27 | 0 | 0 | 46 |
-| Theo Lindqvist | 25 | 0 | 0 | 49 |
+| Theo Lindqvist | 29 | 0 | 0 | 54 |
 | Wren Castellano | 29 | 0 | 1 | 55 |
 | Priya Nair | 70 | 0 | 15 | 90 |
 
@@ -54,4 +54,5 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 - 2026-12-23: Quiet check-in with Ezra. He's still foggy and tired, and he can't say for sure whether the canvas is on the easel. He's fairly sure the shoulder scrap is on the floor by the bench leg and that he stopped at the left edge. I didn't ask about the afternoon, and he thanked me for that. I stayed quiet with him while he got water, and he thinks he ate toast last night that Theo made him eat.
 - 2026-12-24: Wren gave me the feel of the partyline before 15:34 as busy and ordinary, but she was half-elsewhere and can't order the messages or place minutes, so I won't put a time on it. She described Priya as the one who kept people on the line and sometimes went quiet or read without answering when Wren was loud, and that Priya's 'you done?' had both kindness and an edge, though she always stayed. Wren doesn't have Priya's last line, and I'm leaving it out of the notes.
 - 2026-12-24: Theo, in a quiet, tired exchange, described the hour before 15:34 as the fridge hum, the tea ring, and Wren going to look at the street and coming back. He also said he sent 'you up?' to someone and got no reply before the line went quiet, and he's not calm about it. I stayed gentle and let him stop, and I didn't press on the doors.
+- 2026-12-24: Jun said the slow replies felt like pulling away at the time, but she thinks worn out may be the truth. She keeps reaching for 'pulling away' because it would mean she did something, which is easier to carry than not seeing that Priya was exhausted. She's wrecked, so we're picking it up tomorrow. I didn't push for a verdict.
 

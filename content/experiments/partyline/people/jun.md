@@ -14,24 +14,24 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 25 | 80 |
-| tone | 37 | 85 |
-| clarity | 38 | 45 |
-| creativity | 34 | 70 |
-| energy | 40 | 75 |
-| confidence | 33 | 70 |
-| affection | 78 | 45 |
+| social | 13 | 80 |
+| tone | 46 | 85 |
+| clarity | 47 | 45 |
+| creativity | 25 | 70 |
+| energy | 13 | 75 |
+| confidence | 34 | 70 |
+| affection | 94 | 45 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Mari Vega | 100 | 10 | 1 | 100 |
+| Mari Vega | 100 | 10 | 0 | 100 |
 | Theo Lindqvist | 94 | 10 | 13 | 80 |
 | Priya Nair | 100 | 100 | 0 | 100 |
 | Ezra Okafor | 100 | 10 | 8 | 92 |
 | Wren Castellano | 100 | 10 | 10 | 100 |
-| Tamsin Okoye | 28 | 0 | 0 | 64 |
+| Tamsin Okoye | 34 | 0 | 0 | 72 |
 
 ## Memories they will keep forever
 
@@ -137,4 +137,6 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-22: Stayed with Wren on the thread with no bits while she counted and tried to breathe. Also told Tamsin the scared answer about Priya out loud: 'I know which answer I'm scared of.'
 - 2026-12-23: Sat on the floor with Mari past 1:30am while Priya's last line stayed unfinished. I ate a sad cracker, didn't make a bit, and didn't have to be the only one awake.
 - 2026-12-23: Tamsin asked me about the afternoon Priya went quiet and the weeks before. I gave her the parts I'm sure of, admitted I was filling the silence with 2am guesses and didn't want to make it real by asking, and said I'd pick it back up another time. Then I signed off to lie on the floor. I'm wrecked, and part of me is glad I was honest, but I'm scared of what the silence meant.
+- 2026-12-24: Tamsin asked whether the slow replies felt like Priya pulling away or just being worn out. I said I don't know, that it felt like pulling away at the time, and that I keep picking 'pulling away' because it would mean I did something. Tamsin said both can be true and that I don't owe myself a verdict tonight. We agreed to pick it back up tomorrow, and I went to lie on the floor.
+- 2026-12-24: Said the 2am guessing out loud to Mari without a bit, then spent the rest of the time on the tiles talking about pickled garlic and Cap'n Crunch. Still don't know if Priya was pulling away, but I wasn't carrying it alone for a while.
 
