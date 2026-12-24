@@ -14,13 +14,13 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 7 | 50 |
-| tone | 77 | 50 |
+| social | 13 | 50 |
+| tone | 73 | 50 |
 | clarity | 53 | 60 |
-| creativity | 11 | 30 |
-| energy | 20 | 40 |
-| confidence | 54 | 50 |
-| affection | 100 | 65 |
+| creativity | 19 | 30 |
+| energy | 30 | 40 |
+| confidence | 52 | 50 |
+| affection | 85 | 65 |
 
 ## How they feel about the others
 
@@ -97,4 +97,5 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2026-12-24: Tamsin kept asking the easy questions and let me take the eggs one step at a time. I ate standing at the counter, drank the water, and talked about a kettle rattle instead of the afternoon. I'm still foggy, but I'm glad she stayed.
 - 2026-12-24: Sat on the floor against the bench leg while Wren sat by the easel, both of us looking at the green paint streak and saying Priya's name. I couldn't say anything clever and didn't need to. Being asked to stay still helped, even with the fog.
 - 2026-12-24: Tamsin stayed on the line while I ate honey toast on the floor and talked about small things Priya did: the chipped green mug, the off-key humming, the notes on paint tubes. It was the first time I talked about her without the afternoon creeping in, and I'm glad Tamsin let me take it slowly.
+- 2026-12-25: Sat on the floor by the bench leg with Wren through a long quiet night, both of us looking at the green streak and not fixing anything. Being asked to stay still helped, even with the fog.
 

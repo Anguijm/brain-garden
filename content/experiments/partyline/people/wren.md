@@ -14,13 +14,13 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 5 | 65 |
-| tone | 63 | 70 |
-| clarity | 28 | 50 |
-| creativity | 18 | 65 |
-| energy | 0 | 70 |
-| confidence | 29 | 45 |
-| affection | 100 | 85 |
+| social | 17 | 65 |
+| tone | 71 | 70 |
+| clarity | 37 | 50 |
+| creativity | 29 | 65 |
+| energy | 39 | 70 |
+| confidence | 32 | 45 |
+| affection | 94 | 85 |
 
 ## How they feel about the others
 
@@ -132,4 +132,5 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-12-24: I went and stood at the window to look at the street, then came back and sat by the easel. Theo told me about the ferry bell for liars, and it made me laugh for the first time all night. The fog is thinner, but Priya's last line is still out of reach, and I'm leaving it alone.
 - 2026-12-24: Tamsin asked me about the hour before 15:34 on the 20th, and about Priya. I said what I actually have: a busy, ordinary feel, me half-elsewhere, no order or minutes, and no last line from Priya. I talked about the small irritations, the boring things she did better than me, and the dry 'you done?' that always came with her still staying. I said it was kindness with some tiredness under it. I stayed honest about what I can't place, and I'm sitting by the easel with cold tea.
 - 2026-12-24: Sat on the floor by the easel with Ezra on the other side of the thread. We kept looking at the green streak and didn't try to fix anything, and he said Priya's name back to me without making it a task. The fog is still here, but I didn't feel alone in it.
+- 2026-12-25: Sat by the easel with Ezra on the floor by the bench leg, neither of us filling the quiet. The mug went cold and I stopped minding. Being held in the silence helped more than any words would have.
 
