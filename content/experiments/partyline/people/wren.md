@@ -14,13 +14,13 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 22 | 65 |
-| tone | 60 | 70 |
-| clarity | 33 | 50 |
-| creativity | 30 | 65 |
-| energy | 39 | 70 |
-| confidence | 33 | 45 |
-| affection | 95 | 85 |
+| social | 6 | 65 |
+| tone | 53 | 70 |
+| clarity | 32 | 50 |
+| creativity | 16 | 65 |
+| energy | 11 | 70 |
+| confidence | 26 | 45 |
+| affection | 100 | 85 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 | Jun Park | 100 | 10 | 15 | 100 |
 | Priya Nair | 89 | 10 | 40 | 75 |
 | Ezra Okafor | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 19 | 0 | 15 | 51 |
+| Tamsin Okoye | 30 | 0 | 15 | 66 |
 
 ## Memories they will keep forever
 
@@ -130,4 +130,5 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-12-22: Ezra stayed on the thread while I sat by the easel with the green streak and the tea ring, and we said Priya's name and didn't fill the quiet. My breathing got a bit more even, and I felt less alone in the fog.
 - 2026-12-23: Mari's box stayed shut and she asked for a line from Ezra, who finally came through with a soft 'here'. I sat by the easel with the tea ring and the green streak and kept my head turned to the thread, and nobody had to fill the quiet.
 - 2026-12-24: I went and stood at the window to look at the street, then came back and sat by the easel. Theo told me about the ferry bell for liars, and it made me laugh for the first time all night. The fog is thinner, but Priya's last line is still out of reach, and I'm leaving it alone.
+- 2026-12-24: Tamsin asked me about the hour before 15:34 on the 20th, and about Priya. I said what I actually have: a busy, ordinary feel, me half-elsewhere, no order or minutes, and no last line from Priya. I talked about the small irritations, the boring things she did better than me, and the dry 'you done?' that always came with her still staying. I said it was kindness with some tiredness under it. I stayed honest about what I can't place, and I'm sitting by the easel with cold tea.
 

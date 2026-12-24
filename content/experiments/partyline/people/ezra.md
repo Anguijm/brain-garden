@@ -14,13 +14,13 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 19 | 50 |
-| tone | 62 | 50 |
-| clarity | 50 | 60 |
-| creativity | 11 | 30 |
-| energy | 33 | 40 |
-| confidence | 50 | 50 |
-| affection | 86 | 65 |
+| social | 13 | 50 |
+| tone | 67 | 50 |
+| clarity | 52 | 60 |
+| creativity | 8 | 30 |
+| energy | 31 | 40 |
+| confidence | 53 | 50 |
+| affection | 94 | 65 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 | Jun Park | 100 | 10 | 22 | 85 |
 | Priya Nair | 82 | 10 | 26 | 73 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 24 | 0 | 10 | 55 |
+| Tamsin Okoye | 30 | 0 | 6 | 60 |
 
 ## Memories they will keep forever
 
@@ -94,4 +94,5 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2026-12-22: Theo kept the line open and asked plainly whether I'd eaten anything real, which I hadn't. The burnt toast is warm and I'm eating it on the floor by the bench leg. Being looked after without being fixed helped more than I expected.
 - 2026-12-22: I was foggy and drifting, and I kept saying Priya's name until Theo asked about water. I drank the glass, let Theo tell Wren and Mari, and let Wren come down. It felt good to be looked after without having to explain myself.
 - 2026-12-23: I surfaced late, still foggy, and kept my first line to 'here' because it was all I had. Mari held the mug and told us about the box plainly, and I was glad to be on the thread when she did.
+- 2026-12-24: Tamsin kept asking the easy questions and let me take the eggs one step at a time. I ate standing at the counter, drank the water, and talked about a kettle rattle instead of the afternoon. I'm still foggy, but I'm glad she stayed.
 

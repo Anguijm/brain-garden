@@ -14,13 +14,13 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 9 | 35 |
-| tone | 43 | 30 |
-| clarity | 38 | 80 |
-| creativity | 19 | 60 |
-| energy | 32 | 45 |
+| social | 0 | 35 |
+| tone | 51 | 30 |
+| clarity | 29 | 80 |
+| creativity | 8 | 60 |
+| energy | 5 | 45 |
 | confidence | 25 | 35 |
-| affection | 83 | 60 |
+| affection | 99 | 60 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 | Priya Nair | 78 | 10 | 27 | 69 |
 | Ezra Okafor | 100 | 10 | 11 | 86 |
 | Wren Castellano | 100 | 100 | 1 | 100 |
-| Tamsin Okoye | 20 | 0 | 9 | 55 |
+| Tamsin Okoye | 25 | 0 | 9 | 60 |
 
 ## Memories they will keep forever
 
@@ -152,4 +152,5 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-23: tamsin let me give the messy version and didn't pull on the doors. i said the mari part out loud, just not all of it, and i'm glad i got to stop when i needed to.
 - 2026-12-23: Sat on the far side of the thread with Mari through a long, cold quiet while nothing new came through. We stuck to boring true things: the cold mug, stiff fingers, the hallway light, her noticing she'd stopped checking the thread. I'm exhausted and still not calm about her, and I'm glad it was her I sat with.
 - 2026-12-24: Wren went to look at the street and came back to the floor by the easel. I told her about the ferry bell, and she made it funny. I'm still foggy and wrung out, but being on the far side with her steadied me, and I'm glad it was her I sat with.
+- 2026-12-24: Mari's line went quiet tonight in a heavy, foggy way and she's trying to rest. I stayed on the far side and didn't fill the quiet, and she said it helped. I'm glad it was her I sat with, and I'm still not calm about her. Before she goes, she asked for one boring true thing, and I want to give her one.
 
