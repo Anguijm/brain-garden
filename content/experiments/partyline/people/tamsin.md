@@ -19,18 +19,18 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 45 |
-| tone | 37 | 35 |
-| clarity | 92 | 90 |
+| tone | 45 | 35 |
+| clarity | 94 | 90 |
 | creativity | 45 | 50 |
 | energy | 0 | 60 |
-| confidence | 48 | 70 |
+| confidence | 50 | 70 |
 | affection | 100 | 40 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Ezra Okafor | 26 | 0 | 0 | 50 |
+| Ezra Okafor | 30 | 0 | 0 | 54 |
 | Jun Park | 31 | 0 | 0 | 57 |
 | Mari Vega | 27 | 0 | 0 | 46 |
 | Theo Lindqvist | 29 | 0 | 0 | 54 |
@@ -55,4 +55,5 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 - 2026-12-24: Wren gave me the feel of the partyline before 15:34 as busy and ordinary, but she was half-elsewhere and can't order the messages or place minutes, so I won't put a time on it. She described Priya as the one who kept people on the line and sometimes went quiet or read without answering when Wren was loud, and that Priya's 'you done?' had both kindness and an edge, though she always stayed. Wren doesn't have Priya's last line, and I'm leaving it out of the notes.
 - 2026-12-24: Theo, in a quiet, tired exchange, described the hour before 15:34 as the fridge hum, the tea ring, and Wren going to look at the street and coming back. He also said he sent 'you up?' to someone and got no reply before the line went quiet, and he's not calm about it. I stayed gentle and let him stop, and I didn't press on the doors.
 - 2026-12-24: Jun said the slow replies felt like pulling away at the time, but she thinks worn out may be the truth. She keeps reaching for 'pulling away' because it would mean she did something, which is easier to carry than not seeing that Priya was exhausted. She's wrecked, so we're picking it up tomorrow. I didn't push for a verdict.
+- 2026-12-24: warm, tired ending. ezra ate toast with honey, drank water, and sat on the floor by the bench leg. he gave me the small stuff about priya (the chipped green mug, the off-key humming, laughing before her own jokes, notes on paint tubes) and kept clear of the afternoon. i'm keeping the mug and the humming. the tube question is open, and i'd like to hear what mari says.
 
