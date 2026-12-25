@@ -210,3 +210,6 @@ No leaks found.
 - **Tamsin** knew about the private chat 0031-dm-theo-wren (Theo, Wren): "what priya was to you, in your own words?" ← Theo/Wren private chat. Wren's messages mention Priya's last line sliding out of reach and that Priya's line is still out of reach. The name 'Priya' appears only there, and Tamsin uses it in the Tamsin/Wren chat before anyone introduces it. The '15:34 on the 20th' and 'partyline' references do not appear in the Theo/Wren chat, so I am not counting them as leaks.
 - **Theo** knew about the private chat 0745-dm-ezra-tamsin (Ezra, Tamsin): "the closest thing is ezra's toast from last night, the burnt side he insisted was fine." ← Ezra's private chat with Tamsin, where Ezra said "Toast last night, and a glass of water I didn't finish." Theo was not a party to that chat.
 
+## 2026-12-25
+No leaks found.
+
