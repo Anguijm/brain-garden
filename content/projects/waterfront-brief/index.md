@@ -40,6 +40,11 @@ last checked.
 Each issue is readable on the web (with links into the rest of this garden) and
 downloadable as the print PDF (source links only).
 
+- **[Vol. 1, No. 24, Week 52, December 2026](2026-w52)**
+  ([download the PDF](pdf/2026-w52.6de6b533.pdf)): the Christmas and year-end issue. The year in review, on finish dates that
+  slip, short jobs cut for money and a thin bench; USS Constitution's 1973 dry docking and the Navy oak that repairs
+  her; two Christmas stories, from a Georgia Liberty ship yard and the Hungnam evacuation; what happened to the stories
+  we ran and how our predictions scored; plus four watch items and the events page.
 - **[Vol. 1, No. 23, Week 51, December 2026](2026-w51)**
   ([download the PDF](pdf/2026-w51.cc8493c1.pdf)): a Navy list released to the brief under the Freedom of Information Act
   gives one reason, "Funding Deficit," for all 18 canceled maintenance periods on it, and three more ships slip into

@@ -7,7 +7,7 @@ tags:
 
 This page lists every external link cited anywhere in the garden, article by article, in the order each source first appears in that article. It is generated from the notes at every publish, so it cannot drift from what the articles actually cite.
 
-1626 citations across 154 articles. Some journal and publisher links (DOIs, Wiley, Oxford, Elsevier and similar) sit behind robot checks or paywalls; they open normally in a regular browser and remain the canonical sources.
+1670 citations across 155 articles. Some journal and publisher links (DOIs, Wiley, Oxford, Elsevier and similar) sit behind robot checks or paywalls; they open normally in a regular browser and remain the canonical sources.
 
 ## Projects
 
@@ -699,6 +699,53 @@ This page lists every external link cited anywhere in the garden, article by art
 20. [The Navy release](https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4679672/mid-atlantic-regional-maintenance-center-returns-uss-gravely-to-the-fleet-ahead-of-schedule/)
 21. [the White House](https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/)
 22. [PBS](https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown)
+
+### [The Waterfront Brief, Vol. 1 No. 24 (week 52)](projects/waterfront-brief/2026-w52)
+
+1. [The Navy's fiscal 2027 shipbuilding budget book](https://www.secnav.navy.mil/fmc/fmb/Documents/27pres/SCN_Book.pdf)
+2. [U.S. Naval Institute (USNI) News reported in June 2024](https://news.usni.org/2024/06/18/carrier-uss-john-c-stennis-overhaul-delayed-work-will-take-more-than-5-years-to-complete)
+3. [Norfolk Naval Shipyard said](https://www.dvidshub.net/news/580626/norfolk-naval-shipyard-completes-extended-availability-uss-john-warner)
+4. [The Navy's fiscal 2023 operations budget book](https://web.archive.org/web/20260315200043/https://www.secnav.navy.mil/fmc/fmb/Documents/23pres/OMN_Book.pdf)
+5. [the Naval Sea Systems Command said](https://www.navsea.navy.mil/Media/News/Article/4535400/uss-illinois-successfully-undocks-at-pearl-harbor-naval-shipyard/)
+6. [the Navy said Dec. 4](https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4668841/pearl-harbor-naval-shipyard-returns-illinois-to-the-fleet/)
+7. [Portsmouth](https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4586562/pnsy-returns-north-dakota-to-the-fleet/)
+8. [The stopgap funding law (continuing resolution), H.R. 6500](https://www.govinfo.gov/content/pkg/BILLS-119hr6500enr/html/BILLS-119hr6500enr.htm)
+9. [the House text of H.R. 1520](https://docs.house.gov/billsthisweek/20261207/H1520%20ANS%20(FY%202027%20CR).pdf)
+10. [the White House records](https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/)
+11. [Office of Personnel Management (OPM) records](https://data.opm.gov/api/v1/files/employment/2026/09/1/download)
+12. [The Navy's fiscal 2027 operations budget book](https://web.archive.org/web/20260927025227/https://www.secnav.navy.mil/fmc/fmb/Documents/27pres/OMN_Book.pdf)
+13. [Portsmouth undocks North Dakota](https://www.dvidshub.net/news/558852/portsmouth-naval-shipyard-undocks-uss-north-dakota-ssn-784)
+14. [The USS Constitution Museum writes](https://ussconstitutionmuseum.org/2024/10/20/built-and-rebuilt-in-boston/)
+15. [The Christian Science Monitor's 2022 report](https://www.csmonitor.com/Environment/2022/0913/Renewing-Old-Ironsides-with-help-from-an-Indiana-forest)
+16. [NHHC's list of the ship's major repair periods](https://www.history.navy.mil/browse-by-topic/ships/original-frigates/uss-constitution-americas-ship-of-state/background-for-media/significant-periods.html)
+17. [NHHC's page on Detachment Boston](https://www.history.navy.mil/browse-by-topic/ships/original-frigates/uss-constitution-americas-ship-of-state/background-for-media/detachment-boston.html)
+18. [had made its December quota by launching its sixth ship on Dec. 23, the Associated Press](https://www.washingtontimes.com/national/20041220-103707-3471r.htm)
+19. [The yard's historical marker notes](https://www.hmdb.org/m.asp?m=12046)
+20. [the 1986 Jacksonville Times-Union account that Elegant Island Living retells](https://elegantislandliving.net/history/a-christmas-gift-to-the-nation%E2%80%99s-war-efforts)
+21. [General manager Emil J. Kratt signed a scroll](https://dlg.usg.edu/record/dlg_vsbg_jaj092)
+22. [staff officer Robert Lunney told the United Services Automobile Association's magazine](https://vos.noaa.gov/MWL/spring_03/voyage.shtml)
+23. [The U.S. Maritime Administration notes](https://www.maritime.dot.gov/history/gallant-ship-award/ss-meredith-victory)
+24. [Stars and Stripes reported](https://stripes.com/history/2023-12-24/korean-war-christmas-ss-meredith-victory-12454303.html)
+25. [Breaking Defense reported](https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/)
+26. [Defense News](https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/)
+27. [Roll Call reported](https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house)
+28. [The Defense Post reported Dec. 21](https://thedefensepost.com/2026/12/21/us-senate-blocks-defense-bill/)
+29. [The congress.gov list of public laws](https://www.congress.gov/public-laws/119th-congress)
+30. [the June 2025 book](https://www.secnav.navy.mil/fmc/fmb/Documents/26pres/SCN_Book.pdf)
+31. [Military Times reported](https://www.militarytimes.com/industry/techwatch/2026/09/30/aircraft-carrier-uss-harry-s-truman-to-undergo-51b-mid-life-overhaul/)
+32. [The Navy's release](https://www.dvidshub.net/news/printable/569529)
+33. [USNI News reported in July](https://news.usni.org/2026/07/14/carrier-uss-gerald-r-ford-starts-first-major-post-deployment-maintenance-period)
+34. [House stopgap bill text, H.R. 1520](https://docs.house.gov/billsthisweek/20261207/H1520%20ANS%20%28FY%202027%20CR%29.pdf)
+35. [Breaking Defense reported Dec. 18](https://breakingdefense.com/2026/12/tote-services-taps-fincantieri-as-lead-shipyard-for-lsm-program/)
+36. [The War Zone reported](https://www.twz.com/sea/heavily-damaged-submarine-uss-connecticut-now-wont-return-to-service-until-2027)
+37. [WorkBoat reported](https://www.workboat.com/navy-completes-517-million-drydock-4-modernization-at-puget-sound-shipyard)
+38. [USNI News reported Dec. 17](https://news.usni.org/2026/12/17/amphib-uss-arlington-in-hii-newport-news-dry-dock-for-unplanned-repair)
+39. [USNI News reported Nov. 18](https://news.usni.org/2026/11/18/senate-appropriators-cut-20b-from-navy-shipbuilding-request)
+40. [explanatory statement](https://web.archive.org/web/20261118010806/https://www.appropriations.senate.gov/imo/media/doc/def_explanatory_stmt.pdf)
+41. [USNI News, Dec. 9](https://news.usni.org/2026/12/09/house-senate-back-60b-navy-shipbuilding-budget-in-2027-ndaa-cr-funds-new-sub-work)
+42. [USNI News reported Dec. 18](https://news.usni.org/2026/12/18/attack-boat-arkansas-delivers-to-the-u-s-navy)
+43. [Defense News reported Dec. 9](https://www.defensenews.com/naval/2026/12/09/us-navy-to-eliminate-most-post-shakedown-availability-for-virginia-class-subs/)
+44. [Section 1017 of H.R. 8800 as reported](https://www.govinfo.gov/content/pkg/BILLS-119hr8800rh/html/BILLS-119hr8800rh.htm)
 
 ### [The Waterfront Brief: reference shelf](projects/waterfront-brief/reference-shelf)
 
