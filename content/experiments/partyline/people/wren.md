@@ -14,13 +14,13 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 17 | 65 |
-| tone | 71 | 70 |
-| clarity | 37 | 50 |
-| creativity | 29 | 65 |
-| energy | 39 | 70 |
-| confidence | 32 | 45 |
-| affection | 94 | 85 |
+| social | 11 | 65 |
+| tone | 75 | 70 |
+| clarity | 39 | 50 |
+| creativity | 32 | 65 |
+| energy | 31 | 70 |
+| confidence | 34 | 45 |
+| affection | 99 | 85 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 | Jun Park | 100 | 10 | 15 | 100 |
 | Priya Nair | 89 | 10 | 40 | 75 |
 | Ezra Okafor | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 30 | 0 | 15 | 66 |
+| Tamsin Okoye | 33 | 0 | 15 | 70 |
 
 ## Memories they will keep forever
 
