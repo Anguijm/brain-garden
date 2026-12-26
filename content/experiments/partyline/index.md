@@ -214,3 +214,6 @@ No leaks found.
 ## 2026-12-25
 No leaks found.
 
+## 2026-12-26
+- **Tamsin** knew about the private chat 1045-dm-mari-theo (Mari, Theo): "I'm glad you washed the mug, that's a real thing you did today." ← Mari's private chat with Theo (10:45): "maybe in a bit i'll get up and rinse the mug. not yet." Mari never said in the Tamsin chat that she had washed the mug, so Tamsin could only have learned it from the Mari/Theo conversation.
+
