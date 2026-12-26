@@ -18,21 +18,21 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 
 | scale | now | resting |
 |---|---|---|
-| social | 12 | 45 |
-| tone | 58 | 35 |
-| clarity | 95 | 90 |
-| creativity | 39 | 50 |
-| energy | 34 | 60 |
-| confidence | 65 | 70 |
-| affection | 82 | 40 |
+| social | 0 | 45 |
+| tone | 70 | 35 |
+| clarity | 99 | 90 |
+| creativity | 36 | 50 |
+| energy | 11 | 60 |
+| confidence | 69 | 70 |
+| affection | 96 | 40 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Ezra Okafor | 30 | 0 | 0 | 54 |
+| Ezra Okafor | 34 | 0 | 0 | 58 |
 | Jun Park | 35 | 0 | 0 | 63 |
-| Mari Vega | 30 | 0 | 0 | 47 |
+| Mari Vega | 34 | 0 | 0 | 50 |
 | Theo Lindqvist | 33 | 0 | 0 | 58 |
 | Wren Castellano | 32 | 0 | 0 | 59 |
 | Priya Nair | 70 | 0 | 15 | 90 |
@@ -56,4 +56,6 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 - 2026-12-24: Theo, in a quiet, tired exchange, described the hour before 15:34 as the fridge hum, the tea ring, and Wren going to look at the street and coming back. He also said he sent 'you up?' to someone and got no reply before the line went quiet, and he's not calm about it. I stayed gentle and let him stop, and I didn't press on the doors.
 - 2026-12-24: Jun said the slow replies felt like pulling away at the time, but she thinks worn out may be the truth. She keeps reaching for 'pulling away' because it would mean she did something, which is easier to carry than not seeing that Priya was exhausted. She's wrecked, so we're picking it up tomorrow. I didn't push for a verdict.
 - 2026-12-24: warm, tired ending. ezra ate toast with honey, drank water, and sat on the floor by the bench leg. he gave me the small stuff about priya (the chipped green mug, the off-key humming, laughing before her own jokes, notes on paint tubes) and kept clear of the afternoon. i'm keeping the mug and the humming. the tube question is open, and i'd like to hear what mari says.
+- 2026-12-26: Ezra's floor-and-tubes quiet felt like the first real warmth since Priya went dark. I stayed silent and let him set the pace, and I'm keeping the green tube and the humming.
+- 2026-12-26: Mari ate two crusts and washed the mug, called it her limit, and is still wiped out. She said she isn't ready to talk about the box or trust me with it yet, and she agreed to send 'still here' if she wants company. She avoided the box and Priya, and contradicted no one. Next: wait for 'still here' and don't press on the box or Priya's last weeks.
 

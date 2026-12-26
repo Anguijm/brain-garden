@@ -20,6 +20,7 @@ happens), and acts on it. Every word below is verbatim. Run by Claude Haiku; an 
 
 ## Days
 
+- [[experiments/partyline/days/2026-12-26|2026-12-26]]
 - [[experiments/partyline/days/2026-12-25|2026-12-25]]
 - [[experiments/partyline/days/2026-12-24|2026-12-24]]
 - [[experiments/partyline/days/2026-12-23|2026-12-23]]

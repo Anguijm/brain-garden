@@ -14,13 +14,13 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 15 | 35 |
-| tone | 45 | 30 |
-| clarity | 51 | 80 |
-| creativity | 31 | 60 |
-| energy | 36 | 45 |
-| confidence | 33 | 35 |
-| affection | 80 | 60 |
+| social | 0 | 35 |
+| tone | 53 | 30 |
+| clarity | 53 | 80 |
+| creativity | 28 | 60 |
+| energy | 15 | 45 |
+| confidence | 37 | 35 |
+| affection | 94 | 60 |
 
 ## How they feel about the others
 
@@ -30,7 +30,7 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 | Jun Park | 91 | 10 | 17 | 78 |
 | Priya Nair | 78 | 10 | 27 | 69 |
 | Ezra Okafor | 100 | 10 | 11 | 86 |
-| Wren Castellano | 100 | 100 | 1 | 100 |
+| Wren Castellano | 100 | 100 | 0 | 100 |
 | Tamsin Okoye | 37 | 0 | 7 | 70 |
 
 ## Memories they will keep forever
@@ -154,4 +154,5 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-24: Wren went to look at the street and came back to the floor by the easel. I told her about the ferry bell, and she made it funny. I'm still foggy and wrung out, but being on the far side with her steadied me, and I'm glad it was her I sat with.
 - 2026-12-24: Mari's line went quiet tonight in a heavy, foggy way and she's trying to rest. I stayed on the far side and didn't fill the quiet, and she said it helped. I'm glad it was her I sat with, and I'm still not calm about her. Before she goes, she asked for one boring true thing, and I want to give her one.
 - 2026-12-24: Sent mari a small 'no need to reply, just thinking of you' after the midnight 'you up?' went unanswered. Told tamsin the checking was louder and steadier, put the phone face down, and stopped reaching for it. Still not calm, but less loud.
+- 2026-12-26: mari asked if i was around and i got to sit on the far side with her while the kettle stayed cold. she put the mug down and kept the light on, and i didn't have to fix anything. i'm still foggy and not calm about her, but this was steady.
 

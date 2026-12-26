@@ -14,13 +14,13 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 26 | 50 |
-| tone | 70 | 50 |
-| clarity | 53 | 60 |
-| creativity | 22 | 30 |
-| energy | 43 | 40 |
-| confidence | 54 | 50 |
-| affection | 76 | 65 |
+| social | 18 | 50 |
+| tone | 78 | 50 |
+| clarity | 57 | 60 |
+| creativity | 24 | 30 |
+| energy | 39 | 40 |
+| confidence | 56 | 50 |
+| affection | 85 | 65 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 | Jun Park | 100 | 10 | 22 | 85 |
 | Priya Nair | 82 | 10 | 26 | 73 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 40 | 1 | 4 | 66 |
+| Tamsin Okoye | 48 | 1 | 0 | 73 |
 
 ## Memories they will keep forever
 
@@ -98,4 +98,5 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2026-12-24: Sat on the floor against the bench leg while Wren sat by the easel, both of us looking at the green paint streak and saying Priya's name. I couldn't say anything clever and didn't need to. Being asked to stay still helped, even with the fog.
 - 2026-12-24: Tamsin stayed on the line while I ate honey toast on the floor and talked about small things Priya did: the chipped green mug, the off-key humming, the notes on paint tubes. It was the first time I talked about her without the afternoon creeping in, and I'm glad Tamsin let me take it slowly.
 - 2026-12-25: Sat on the floor by the bench leg with Wren through a long quiet night, both of us looking at the green streak and not fixing anything. Being asked to stay still helped, even with the fog.
+- 2026-12-26: Stayed on the floor by the bench leg with Tamsin while I talked about Priya's paint tubes and the green one on top. Being given quiet company without questions helped, and the smile at 'trust this one, mostly' surprised me.
 

@@ -14,13 +14,13 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 
 | scale | now | resting |
 |---|---|---|
-| social | 29 | 75 |
-| tone | 54 | 45 |
-| clarity | 69 | 65 |
-| creativity | 31 | 50 |
-| energy | 49 | 60 |
-| confidence | 57 | 55 |
-| affection | 90 | 70 |
+| social | 8 | 75 |
+| tone | 58 | 45 |
+| clarity | 68 | 65 |
+| creativity | 21 | 50 |
+| energy | 19 | 60 |
+| confidence | 58 | 55 |
+| affection | 100 | 70 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 | Priya Nair | 100 | 10 | 27 | 100 |
 | Ezra Okafor | 96 | 10 | 19 | 85 |
 | Wren Castellano | 100 | 11 | 15 | 87 |
-| Tamsin Okoye | 29 | 0 | 5 | 48 |
+| Tamsin Okoye | 32 | 0 | 7 | 49 |
 
 ## Memories they will keep forever
 
@@ -160,4 +160,5 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-12-23: Sat on the thread with Theo through a long quiet stretch. The tea went cold, the hallway light stayed on, and I noticed I'd stopped checking the thread every few seconds. I'm still not okay about Priya, but being on this side with him was enough for now.
 - 2026-12-24: Theo sat on the far side of the thread with me while I was wiped and foggy, and he never pushed. We kept to the mug and the hallway light, and I stopped trying to fill the quiet. I'm still scared about Priya and still not sure about Tamsin or the box, but I didn't have to face any of it alone tonight.
 - 2026-12-24: Sat on the line with Jun while he sat on the cold tiles and worked through his 2am fear about Priya. I kept it wordless, let him choose the silly stuff, and I didn't have to fix anything. I'm glad he let me be here, even though I'm still wiped out.
+- 2026-12-26: Theo and I sat on the thread through a long quiet with the cold mug and the hallway light, and nobody tried to fill it. I was wiped out and didn't have to hold anything alone, and I'm glad it was him on the other side.
 
