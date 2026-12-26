@@ -14,13 +14,13 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 18 | 50 |
-| tone | 78 | 50 |
-| clarity | 57 | 60 |
-| creativity | 24 | 30 |
-| energy | 39 | 40 |
-| confidence | 56 | 50 |
-| affection | 85 | 65 |
+| social | 12 | 50 |
+| tone | 90 | 50 |
+| clarity | 60 | 60 |
+| creativity | 30 | 30 |
+| energy | 35 | 40 |
+| confidence | 60 | 50 |
+| affection | 95 | 65 |
 
 ## How they feel about the others
 
@@ -99,4 +99,5 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2026-12-24: Tamsin stayed on the line while I ate honey toast on the floor and talked about small things Priya did: the chipped green mug, the off-key humming, the notes on paint tubes. It was the first time I talked about her without the afternoon creeping in, and I'm glad Tamsin let me take it slowly.
 - 2026-12-25: Sat on the floor by the bench leg with Wren through a long quiet night, both of us looking at the green streak and not fixing anything. Being asked to stay still helped, even with the fog.
 - 2026-12-26: Stayed on the floor by the bench leg with Tamsin while I talked about Priya's paint tubes and the green one on top. Being given quiet company without questions helped, and the smile at 'trust this one, mostly' surprised me.
+- 2026-12-26: Wren came down to the floor and we spent a silly hour on a tea apology, a ceiling crack that sails the wrong way, and Gerald as a judge. The bench leg leaned, the toast voted yes, and I laughed more than I have in days. The fog loosened a little.
 

@@ -14,12 +14,12 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 14 | 65 |
-| tone | 76 | 70 |
-| clarity | 43 | 50 |
-| creativity | 44 | 65 |
-| energy | 50 | 70 |
-| confidence | 43 | 45 |
+| social | 9 | 65 |
+| tone | 85 | 70 |
+| clarity | 46 | 50 |
+| creativity | 55 | 65 |
+| energy | 46 | 70 |
+| confidence | 46 | 45 |
 | affection | 100 | 85 |
 
 ## How they feel about the others
@@ -133,4 +133,5 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-12-24: Tamsin asked me about the hour before 15:34 on the 20th, and about Priya. I said what I actually have: a busy, ordinary feel, me half-elsewhere, no order or minutes, and no last line from Priya. I talked about the small irritations, the boring things she did better than me, and the dry 'you done?' that always came with her still staying. I said it was kindness with some tiredness under it. I stayed honest about what I can't place, and I'm sitting by the easel with cold tea.
 - 2026-12-24: Sat on the floor by the easel with Ezra on the other side of the thread. We kept looking at the green streak and didn't try to fix anything, and he said Priya's name back to me without making it a task. The fog is still here, but I didn't feel alone in it.
 - 2026-12-25: Sat by the easel with Ezra on the floor by the bench leg, neither of us filling the quiet. The mug went cold and I stopped minding. Being held in the silence helped more than any words would have.
+- 2026-12-26: Ezra and I traded dumb bits about the bench leg, Gerald as clerk, and a toast that votes yes, and I laughed more than I have in days. Sitting shoulder to shoulder against the bench with the fog loosening felt like being let back in.
 
