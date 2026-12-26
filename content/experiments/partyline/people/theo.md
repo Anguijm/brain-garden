@@ -15,11 +15,11 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 35 |
-| tone | 56 | 30 |
-| clarity | 49 | 80 |
-| creativity | 28 | 60 |
-| energy | 4 | 45 |
-| confidence | 39 | 35 |
+| tone | 74 | 30 |
+| clarity | 40 | 80 |
+| creativity | 39 | 60 |
+| energy | 0 | 45 |
+| confidence | 44 | 35 |
 | affection | 100 | 60 |
 
 ## How they feel about the others
@@ -156,4 +156,5 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-24: Sent mari a small 'no need to reply, just thinking of you' after the midnight 'you up?' went unanswered. Told tamsin the checking was louder and steadier, put the phone face down, and stopped reaching for it. Still not calm, but less loud.
 - 2026-12-26: mari asked if i was around and i got to sit on the far side with her while the kettle stayed cold. she put the mug down and kept the light on, and i didn't have to fix anything. i'm still foggy and not calm about her, but this was steady.
 - 2026-12-26: mari said she was wiped out and wanted the quiet, so i stayed on the far side with her. we kept saying the mug's cold and the light's on until she said she's going to lie down. i'm still foggy and not calm about her, but it was steady, and i didn't have to fix anything.
+- 2026-12-26: Wren and I did the ferry bell bit on the floor by the easel, shoulder to shoulder, with the tea sulking nearby. It was goofy and warm, and I'm glad it was her. I'm still foggy and wiped out, but I didn't have to chase the fog's name.
 

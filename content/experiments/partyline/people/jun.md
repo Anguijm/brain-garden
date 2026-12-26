@@ -14,13 +14,13 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 42 | 80 |
-| tone | 66 | 85 |
-| clarity | 44 | 45 |
-| creativity | 45 | 70 |
-| energy | 59 | 75 |
-| confidence | 47 | 70 |
-| affection | 72 | 45 |
+| social | 29 | 80 |
+| tone | 70 | 85 |
+| clarity | 47 | 45 |
+| creativity | 41 | 70 |
+| energy | 44 | 75 |
+| confidence | 49 | 70 |
+| affection | 82 | 45 |
 
 ## How they feel about the others
 
@@ -139,4 +139,5 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-23: Tamsin asked me about the afternoon Priya went quiet and the weeks before. I gave her the parts I'm sure of, admitted I was filling the silence with 2am guesses and didn't want to make it real by asking, and said I'd pick it back up another time. Then I signed off to lie on the floor. I'm wrecked, and part of me is glad I was honest, but I'm scared of what the silence meant.
 - 2026-12-24: Tamsin asked whether the slow replies felt like Priya pulling away or just being worn out. I said I don't know, that it felt like pulling away at the time, and that I keep picking 'pulling away' because it would mean I did something. Tamsin said both can be true and that I don't owe myself a verdict tonight. We agreed to pick it back up tomorrow, and I went to lie on the floor.
 - 2026-12-24: Said the 2am guessing out loud to Mari without a bit, then spent the rest of the time on the tiles talking about pickled garlic and Cap'n Crunch. Still don't know if Priya was pulling away, but I wasn't carrying it alone for a while.
+- 2026-12-26: Sat on the tiles with Mari, no bits, and kept breathing slow until I could take a sip of water. I left Priya's last line closed and didn't have to be alone with it.
 

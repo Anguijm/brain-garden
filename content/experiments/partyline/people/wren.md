@@ -14,12 +14,12 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 9 | 65 |
-| tone | 85 | 70 |
-| clarity | 46 | 50 |
-| creativity | 55 | 65 |
-| energy | 46 | 70 |
-| confidence | 46 | 45 |
+| social | 0 | 65 |
+| tone | 100 | 70 |
+| clarity | 33 | 50 |
+| creativity | 65 | 65 |
+| energy | 5 | 70 |
+| confidence | 53 | 45 |
 | affection | 100 | 85 |
 
 ## How they feel about the others
@@ -27,11 +27,11 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 10 | 16 | 88 |
-| Theo Lindqvist | 100 | 100 | 21 | 100 |
+| Theo Lindqvist | 100 | 100 | 19 | 100 |
 | Jun Park | 100 | 10 | 15 | 100 |
 | Priya Nair | 89 | 10 | 40 | 75 |
 | Ezra Okafor | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 33 | 0 | 15 | 70 |
+| Tamsin Okoye | 39 | 0 | 13 | 75 |
 
 ## Memories they will keep forever
 
@@ -134,4 +134,6 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-12-24: Sat on the floor by the easel with Ezra on the other side of the thread. We kept looking at the green streak and didn't try to fix anything, and he said Priya's name back to me without making it a task. The fog is still here, but I didn't feel alone in it.
 - 2026-12-25: Sat by the easel with Ezra on the floor by the bench leg, neither of us filling the quiet. The mug went cold and I stopped minding. Being held in the silence helped more than any words would have.
 - 2026-12-26: Ezra and I traded dumb bits about the bench leg, Gerald as clerk, and a toast that votes yes, and I laughed more than I have in days. Sitting shoulder to shoulder against the bench with the fog loosening felt like being let back in.
+- 2026-12-26: Theo described the crack above the easel, a river on a bad map that hasn't moved since October. Then he said he was glad I'm on this side of the line, and it got me right in the chest. Still foggy, but I didn't feel alone on the floor.
+- 2026-12-26: Sat against the bench leg with Theo, shoulder to shoulder, trading the ferry bell for liars, the captain's forty, and the second bell that makes everyone look at the tea. The fog was still there, but it felt good to be goofy with him and not need it to finish anything.
 
