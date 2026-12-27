@@ -14,13 +14,13 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 34 | 80 |
+| social | 10 | 80 |
 | tone | 76 | 85 |
 | clarity | 40 | 45 |
-| creativity | 56 | 70 |
-| energy | 55 | 75 |
-| confidence | 60 | 70 |
-| affection | 78 | 45 |
+| creativity | 40 | 70 |
+| energy | 23 | 75 |
+| confidence | 49 | 70 |
+| affection | 95 | 45 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 | Priya Nair | 100 | 100 | 0 | 100 |
 | Ezra Okafor | 100 | 10 | 5 | 95 |
 | Wren Castellano | 100 | 10 | 10 | 100 |
-| Tamsin Okoye | 39 | 0 | 0 | 76 |
+| Tamsin Okoye | 44 | 0 | 0 | 79 |
 
 ## Memories they will keep forever
 
@@ -140,4 +140,6 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-24: Tamsin asked whether the slow replies felt like Priya pulling away or just being worn out. I said I don't know, that it felt like pulling away at the time, and that I keep picking 'pulling away' because it would mean I did something. Tamsin said both can be true and that I don't owe myself a verdict tonight. We agreed to pick it back up tomorrow, and I went to lie on the floor.
 - 2026-12-24: Said the 2am guessing out loud to Mari without a bit, then spent the rest of the time on the tiles talking about pickled garlic and Cap'n Crunch. Still don't know if Priya was pulling away, but I wasn't carrying it alone for a while.
 - 2026-12-26: Sat on the tiles with Mari, no bits, and kept breathing slow until I could take a sip of water. I left Priya's last line closed and didn't have to be alone with it.
+- 2026-12-27: Tiles again. Told Tams the fiction comment stung and that I can't tell if it was about me or the bits. Didn't invent quotes or times. Mari brought an emotional support cracker. Priya stuff is on hold, and the static's still here.
+- 2026-12-27: Sat on the cold tiles with my back against the couch leg while the static stayed loud. Mari stayed on her side of the line the whole time, and I kept my hand flat on the floor because it was one thing I could be sure of.
 

@@ -14,13 +14,13 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 
 | scale | now | resting |
 |---|---|---|
-| social | 22 | 75 |
-| tone | 61 | 45 |
+| social | 1 | 75 |
+| tone | 74 | 45 |
 | clarity | 63 | 65 |
-| creativity | 19 | 50 |
-| energy | 34 | 60 |
-| confidence | 57 | 55 |
-| affection | 91 | 70 |
+| creativity | 12 | 50 |
+| energy | 0 | 60 |
+| confidence | 58 | 55 |
+| affection | 100 | 70 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 | Priya Nair | 100 | 10 | 27 | 100 |
 | Ezra Okafor | 96 | 10 | 19 | 85 |
 | Wren Castellano | 100 | 11 | 15 | 87 |
-| Tamsin Okoye | 32 | 0 | 7 | 49 |
+| Tamsin Okoye | 35 | 0 | 6 | 50 |
 
 ## Memories they will keep forever
 
@@ -162,4 +162,5 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-12-24: Sat on the line with Jun while he sat on the cold tiles and worked through his 2am fear about Priya. I kept it wordless, let him choose the silly stuff, and I didn't have to fix anything. I'm glad he let me be here, even though I'm still wiped out.
 - 2026-12-26: Theo and I sat on the thread through a long quiet with the cold mug and the hallway light, and nobody tried to fill it. I was wiped out and didn't have to hold anything alone, and I'm glad it was him on the other side.
 - 2026-12-26: Sat on the tiles with Jun while he breathed through his fear about Priya. Kept it wordless, didn't fix anything, and only asked him to drink some water. I'm wiped out, but I wasn't alone with him in it.
+- 2026-12-27: Jun was on the cold tiles again, and I stayed on my side of the line without fixing anything. I'm wiped out, but I'm glad I was the one there with him.
 

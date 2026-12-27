@@ -14,12 +14,12 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 3 | 50 |
-| tone | 81 | 50 |
-| clarity | 60 | 60 |
-| creativity | 31 | 30 |
-| energy | 27 | 40 |
-| confidence | 55 | 50 |
+| social | 0 | 50 |
+| tone | 86 | 50 |
+| clarity | 63 | 60 |
+| creativity | 29 | 30 |
+| energy | 13 | 40 |
+| confidence | 57 | 50 |
 | affection | 100 | 65 |
 
 ## How they feel about the others
@@ -31,7 +31,7 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 | Jun Park | 100 | 10 | 21 | 87 |
 | Priya Nair | 82 | 10 | 26 | 73 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 48 | 1 | 0 | 73 |
+| Tamsin Okoye | 53 | 1 | 0 | 77 |
 
 ## Memories they will keep forever
 
