@@ -14,13 +14,13 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 10 | 80 |
-| tone | 76 | 85 |
-| clarity | 40 | 45 |
-| creativity | 40 | 70 |
-| energy | 23 | 75 |
-| confidence | 49 | 70 |
-| affection | 95 | 45 |
+| social | 29 | 80 |
+| tone | 83 | 85 |
+| clarity | 44 | 45 |
+| creativity | 48 | 70 |
+| energy | 44 | 75 |
+| confidence | 58 | 70 |
+| affection | 86 | 45 |
 
 ## How they feel about the others
 
@@ -142,4 +142,5 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-26: Sat on the tiles with Mari, no bits, and kept breathing slow until I could take a sip of water. I left Priya's last line closed and didn't have to be alone with it.
 - 2026-12-27: Tiles again. Told Tams the fiction comment stung and that I can't tell if it was about me or the bits. Didn't invent quotes or times. Mari brought an emotional support cracker. Priya stuff is on hold, and the static's still here.
 - 2026-12-27: Sat on the cold tiles with my back against the couch leg while the static stayed loud. Mari stayed on her side of the line the whole time, and I kept my hand flat on the floor because it was one thing I could be sure of.
+- 2026-12-28: Sat on the cold tiles with my back against the couch leg and didn't make a bit. Mari stayed on her side of the line, the hallway light stayed on, and I didn't have to fill the quiet or be alone with the static.
 

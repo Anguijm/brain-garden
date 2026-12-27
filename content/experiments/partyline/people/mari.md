@@ -14,13 +14,13 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 
 | scale | now | resting |
 |---|---|---|
-| social | 1 | 75 |
+| social | 20 | 75 |
 | tone | 74 | 45 |
-| clarity | 63 | 65 |
-| creativity | 12 | 50 |
-| energy | 0 | 60 |
-| confidence | 58 | 55 |
-| affection | 100 | 70 |
+| clarity | 70 | 65 |
+| creativity | 21 | 50 |
+| energy | 32 | 60 |
+| confidence | 61 | 55 |
+| affection | 94 | 70 |
 
 ## How they feel about the others
 
@@ -163,4 +163,5 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-12-26: Theo and I sat on the thread through a long quiet with the cold mug and the hallway light, and nobody tried to fill it. I was wiped out and didn't have to hold anything alone, and I'm glad it was him on the other side.
 - 2026-12-26: Sat on the tiles with Jun while he breathed through his fear about Priya. Kept it wordless, didn't fix anything, and only asked him to drink some water. I'm wiped out, but I wasn't alone with him in it.
 - 2026-12-27: Jun was on the cold tiles again, and I stayed on my side of the line without fixing anything. I'm wiped out, but I'm glad I was the one there with him.
+- 2026-12-28: Sat on the line with Jun while he was on the cold tiles, couch leg at his back and the static loud but quieter. We kept it wordless, traded 'still here' and mug and hallway-light lines, and I didn't fill the quiet. I'm wiped out, but I was the one on the other side of it with him.
 
