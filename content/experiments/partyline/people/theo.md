@@ -14,24 +14,24 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 15 | 35 |
-| tone | 59 | 30 |
-| clarity | 55 | 80 |
-| creativity | 43 | 60 |
-| energy | 32 | 45 |
-| confidence | 44 | 35 |
-| affection | 92 | 60 |
+| social | 4 | 35 |
+| tone | 66 | 30 |
+| clarity | 45 | 80 |
+| creativity | 37 | 60 |
+| energy | 9 | 45 |
+| confidence | 43 | 35 |
+| affection | 100 | 60 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 100 | 0 | 100 |
-| Jun Park | 91 | 10 | 17 | 78 |
+| Jun Park | 94 | 10 | 17 | 80 |
 | Priya Nair | 78 | 10 | 27 | 69 |
-| Ezra Okafor | 100 | 10 | 11 | 86 |
+| Ezra Okafor | 100 | 10 | 9 | 89 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 37 | 0 | 7 | 70 |
+| Tamsin Okoye | 43 | 0 | 5 | 75 |
 
 ## Memories they will keep forever
 

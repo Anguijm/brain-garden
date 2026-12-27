@@ -14,21 +14,21 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 20 | 50 |
-| tone | 74 | 50 |
-| clarity | 62 | 60 |
-| creativity | 34 | 30 |
-| energy | 49 | 40 |
-| confidence | 52 | 50 |
-| affection | 86 | 65 |
+| social | 3 | 50 |
+| tone | 81 | 50 |
+| clarity | 60 | 60 |
+| creativity | 31 | 30 |
+| energy | 27 | 40 |
+| confidence | 55 | 50 |
+| affection | 100 | 65 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 10 | 16 | 86 |
-| Theo Lindqvist | 100 | 14 | 19 | 84 |
-| Jun Park | 100 | 10 | 22 | 85 |
+| Theo Lindqvist | 100 | 14 | 19 | 86 |
+| Jun Park | 100 | 10 | 21 | 87 |
 | Priya Nair | 82 | 10 | 26 | 73 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
 | Tamsin Okoye | 48 | 1 | 0 | 73 |

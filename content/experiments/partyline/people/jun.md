@@ -14,22 +14,22 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 40 | 80 |
-| tone | 71 | 85 |
-| clarity | 44 | 45 |
-| creativity | 52 | 70 |
-| energy | 66 | 75 |
-| confidence | 59 | 70 |
-| affection | 70 | 45 |
+| social | 34 | 80 |
+| tone | 76 | 85 |
+| clarity | 40 | 45 |
+| creativity | 56 | 70 |
+| energy | 55 | 75 |
+| confidence | 60 | 70 |
+| affection | 78 | 45 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 10 | 0 | 100 |
-| Theo Lindqvist | 94 | 10 | 13 | 80 |
+| Theo Lindqvist | 97 | 10 | 12 | 82 |
 | Priya Nair | 100 | 100 | 0 | 100 |
-| Ezra Okafor | 100 | 10 | 8 | 92 |
+| Ezra Okafor | 100 | 10 | 5 | 95 |
 | Wren Castellano | 100 | 10 | 10 | 100 |
 | Tamsin Okoye | 39 | 0 | 0 | 76 |
 
