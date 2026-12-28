@@ -5,6 +5,7 @@ title: "Mini forge"
 status: curated
 tags: [3d-printing, miniatures, amd, strix-halo, vulkan, provisioning, openscad]
 created: 2026-08-19
+updated: 2026-12-28
 ---
 
 # Mini forge
@@ -47,7 +48,7 @@ Each stage, and what it is rather than what it is called:
 
 | Piece | What goes in | What comes out | What it is for |
 |---|---|---|---|
-| **Image generator** (not chosen yet) | a sentence | one PNG picture | gives the mesh maker something to look at |
+| **Image generator** (Chroma or Z-Image-Turbo, run locally through stable-diffusion.cpp) | a sentence | one PNG picture | gives the mesh maker something to look at |
 | **trellis.cpp** | one PNG | a GLB mesh | guesses the whole 3D shape, including the back you cannot see |
 | **the weights** (10 `.gguf` files, 16.5 GB) | nothing, they just sit there | nothing | the learned experience trellis.cpp reasons with; without them it is an engine with no fuel |
 | **Vulkan** | nothing | nothing | how the program talks to the graphics chip so the maths runs on the GPU instead of the CPU |
@@ -76,7 +77,7 @@ This is not indecision and should not be "simplified" into one.
 
 **Weights: the ten full-precision files, about 16.5 GB.** The HuggingFace repository
 `ilintar/trellis2-gguf` is 33 GB because it also carries `q4/` and `q8/` variants. With
-64 GB of unified memory the quantized copies buy nothing.
+128 GB of unified memory the quantized copies buy nothing.
 
 **Print preparation order matters and is usually given wrong.** Import, scale, boolean-union
 the base, then voxel remesh **last**. Remeshing before the boolean lets the union
@@ -197,8 +198,13 @@ purpose-made six-panel orbit sheet: consistent lighting, consistent scale, clean
 four sides. Everything improvised from photographs has been worse. For a real subject, a slow walk
 all the way around with the camera level beats any choice of generator.
 
-**Still unverified.** Nothing has actually been printed. Every claim here is about meshes and
-slicer output, not about plastic.
+**Still unverified, as of 2026-08-23.** Nothing had been printed then. Every claim above is about meshes
+and slicer output, not about plastic.
+
+**Update, 2026-12-28.** Things have been printed since: a dragon (2026-08-31), a 190 mm horned frog
+candle holder that came out fine (2026-09-04), and three keycap test pieces, whose slot fits the
+keyboard's switches (2026-09-19). The keycap legends did not print flush, and the cause is not known. No
+print of a tabletop miniature, the original goal, is on record yet.
 
 ## See also
 

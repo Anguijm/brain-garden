@@ -8,6 +8,13 @@ than raw research. Newest is first.
 
 ## Latest
 
+- **[The Waterfront Brief, Vol. 1, No. 24](projects/waterfront-brief/2026-w52)**: the Christmas and year-end issue.
+  The year in Navy ship repair, the USS Constitution's 1973 dry docking and the oak that repairs it, two
+  Christmas stories from Georgia and Korea, and how our predictions scored.
+
+- **[Partyline: the story so far](experiments/partyline/story)**: what the Partyline project is and what has
+  happened in it, told in plain English.
+
 - **[Direct Instruction at home](topics/parenting/direct-instruction-at-home)**: can a parent teach a child to read in
   15 to 20 minutes a day? Yes, with Engelmann's *Teach Your Child to Read in 100 Easy Lessons*. What Direct
   Instruction is, the evidence and its critics, the bilingual English-and-Japanese question, what to do with a
@@ -54,8 +61,8 @@ than raw research. Newest is first.
 - **[Shipyards and the maritime industrial base](topics/shipyards/)**: standing background
   for the weekly brief, kept separately because it outlives any one issue. Opens with
   [four threads from August 2026](topics/shipyards/2026-08-threads): the NAVSEA board whose
-  job is cutting shipyard labour hours and which openly takes submissions, why the word
-  "non-structural" is the whole story in the Navy's first organic cold spray centre, the
+  job is cutting shipyard labor hours and which openly takes submissions, why the word
+  "non-structural" is the whole story in the Navy's first organic cold spray center, the
   additive qualification path where three of four gates are about the shop rather than the
   part, and why the \$76.6bn submarine award is an automation story rather than a hiring one.
 
@@ -74,14 +81,13 @@ than raw research. Newest is first.
   25-year backtest of a 20% loan on monthly deposits, and a playbook for what to do in a crash.
 - **[Mini forge](projects/mini-forge/)**: a local pipeline that turns a text prompt into a
   printable tabletop miniature with no cloud service in the loop: an AMD Strix Halo box with
-  64 GB of unified memory, TRELLIS.2 running on Vulkan, and headless Blender for the print
+  128 GB of unified memory, TRELLIS.2 running on Vulkan, and headless Blender for the print
   preparation. The machines, the choices, the traps already paid for, and an honest list of
   what has not been proven yet.
-- **[The Waterfront Brief](projects/waterfront-brief/)**: a weekly four-page intelligence
-  brief for naval shipyard management: waterfront ops, maintenance technologies, readiness,
-  and business practices, compiled from NAVSEA, USNI News, Naval News, Drydock Magazine,
-  The Maritime Executive, and GAO, with every claim labeled and sourced. Print edition is
-  a two-column, exactly-four-page PDF.
+- **[The Waterfront Brief](projects/waterfront-brief/)**: a weekly intelligence brief for naval
+  shipyard management: fleet readiness, maintenance methods, the workforce, and the money and policy
+  behind them. Every reported fact links to its public source. The print edition gives each article
+  one page and adds a page of upcoming events.
 - **[Building your own basketball spread model](topics/games/basketball-ats-model/)**: how
   to develop and train a model to predict NBA and NCAA games against the spread: the data
   stack, the features that matter, walk-forward validation, calibration — and the honest
@@ -160,7 +166,7 @@ threads through several domains:
 
 - **[How the vault actually runs](areas/how-the-vault-runs)**: the sequence map. What happens when a
   newsletter gets made, what happens when a topic gets researched, which parts are on a timer, and
-  exactly where the five model calls sit. Short version: almost none of it is an autonomous agent.
+  where the model calls sit. Short version: almost none of it is an autonomous agent.
 
 ## Finding your way around
 

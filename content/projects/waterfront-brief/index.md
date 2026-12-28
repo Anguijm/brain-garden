@@ -9,30 +9,25 @@ created: 2026-07-15
 
 # The Waterfront Brief
 
-A weekly four-page intelligence brief for middle and senior naval shipyard management.
+A weekly intelligence brief for middle and senior naval shipyard management.
 Scope: **US shipbuilding and ship repair, US Navy sustainment, and INDOPACOM allies and
 partners** (Japan, South Korea, Australia, the Philippines, India, and friends), across
-waterfront operations, maintenance engineering and technologies, fleet readiness
-impacts, and business practices. Out-of-area material appears only when it carries a
+fleet readiness, waterfront operations, maintenance engineering and technologies, and the workforce. Out-of-area material appears only when it carries a
 direct, stated lesson for US or partner yards.
 
-Each issue is compiled by the vault's research engine from a fixed beat: NAVSEA press
-releases, USNI News, Naval News, Drydock Magazine, The Maritime Executive, and GAO
-reports, plus a research beat (NSRP, ASNE, SNAME, arXiv, and academic publishers) and an
-events beat feeding a standing **Upcoming events** section covering the next 90 days,
-emitted from a persistent registry (dates only as the organizers publish them; date-less
-events stay on an internal watchlist). The staged sources are retained for audit, every
-claim is labeled (FACT means the named source says it, in the same sentence; Assessment
-is the editor's read; Speculation is flagged), and every article ends with a one-sentence
-bottom line. The print edition is a two-column PDF: exactly four article pages (two
-sheets, front and back), with the events calendar on its own page after them.
+Candidate stories are gathered every day from Navy news pages, trade press and public records, and
+the editor picks each week's stories from a menu. Every reported fact names its source and links to
+it; a sentence with no link is the desk's own analysis. Earlier issues, through No. 10, print the
+labels FACT and Assessment instead. Every article ends with a bottom line. The print edition gives
+each article one page, with an **Upcoming events** page after them, dated only as the organizers
+publish. The sources are kept for audit.
 
 ## The reference shelf
 
 Beside the issues sits the [reference shelf](projects/waterfront-brief/reference-shelf): the
 standards a repair package is certified to with their current revisions read from the record,
 the plans and reports the queue is read from, the vault's notes on how Navy maintenance is
-organised, and the newest theses and NSRP reports on the work, each with the date it was
+organized, and the newest theses and NSRP reports on the work, each with the date it was
 last checked.
 
 ## Issues
@@ -184,8 +179,8 @@ downloadable as the print PDF (source links only).
   bargaining agreements on twenty-four hours' notice, two Portsmouth unions affected and the
   case now before a judge; the Navy moving 690,000 hours of painting, preservation and
   transportation off a carrier's crew and onto contract, with a small repair firm already
-  holding the fire-watch scope; the \$448 million Ship OS data programme and the two pilot
-  numbers being used to sell it; a maintenance centre printing a \$300,000 pump part for
+  holding the fire-watch scope; the \$448 million Ship OS data program and the two pilot
+  numbers being used to sell it; a maintenance center printing a \$300,000 pump part for
   \$131, and the low-risk boundary that caps the practice; and the fifth public shipyard,
   rejected in 2022, now pushed by the budget office.
 
@@ -215,7 +210,7 @@ downloadable as the print PDF (source links only).
 ## See also
 
 - **[How The Waterfront Brief is made](projects/waterfront-brief/how-it-works)**: the method in
-  plain language: the eighteen subject areas it watches, what gets screened out and why, and what
+  plain language: where the stories come from, what gets screened out and why, and what
   is kept on file so any claim can be checked.
 - **[Corrections](projects/waterfront-brief/corrections)**: every correction ruled on a released issue since 2026-09-19, newest first, with what changed and why, and the two earlier unlogged changes.
 - **[Defense BD Playbook](topics/business-development/defense-bd-playbook/)**: the

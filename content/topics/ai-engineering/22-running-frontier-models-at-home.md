@@ -2,6 +2,7 @@
 title: Running frontier-class models at home
 tags: [ai-engineering, local-llm, hardware, strix-halo, apple-silicon, home-lab]
 created: 2026-09-16
+updated: 2026-12-28
 ---
 
 # Running frontier-class models at home
@@ -13,6 +14,9 @@ most of it ships this month. This note records the state of play, what our own m
 can do today, and a purchase decision with a date on it. Everything here comes from a
 three-way research pass run on 2026-09-16, with pages read rather than search snippets
 trusted; the working record is in staging.
+
+**Note, 2026-12-28.** The model names, scores and prices below are a snapshot from September 2026 and have
+not been checked again. One error is fixed: this page said our machine has 64 GB of memory. It has 128 GB.
 
 ## How close the open models actually are
 
@@ -57,7 +61,7 @@ The current options, with measured speeds on the same test model (gpt-oss-120b, 
 
 | Machine | Memory | Bandwidth | gpt-oss-120b, tokens/sec | Price today |
 |---|---|---|---|---|
-| Our Strix Halo (MS-S1 MAX) | 64 GB | 256 GB/s | ~34 (on 128 GB boxes, same chip) | owned |
+| Our Strix Halo (MS-S1 MAX) | 128 GB | 256 GB/s | ~34 (measured by others, same chip and memory) | owned |
 | NVIDIA DGX Spark | 128 GB | 273 GB/s | 38.6 | \$4,699 |
 | Mac Studio M5 Max, 40-core GPU | up to 128 GB | 614 GB/s | 87.9 | from \$2,499 (base) |
 | Mac Studio M3 Ultra (2025) | up to 512 GB | 819 GB/s | not staged | used market dry |
@@ -93,10 +97,10 @@ all, and the 4-bit compressed versions (quantizations) are the practical floor f
 quality. **FACT** (sizes read from the community build repositories via the Hugging Face
 API, 2026-09-16): the standout models by memory tier:
 
-- **64 GB (our machine):** Qwen3.8-27B, the community's default local workhorse
+- **64 GB:** Qwen3.8-27B, the community's default local workhorse
   (Apache 2.0 licensed, about 16.5 GB at 4-bit), and gpt-oss-120b at roughly 60 GB,
   which fits but leaves little headroom for context.
-- **128 GB:** [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next)
+- **128 GB (our machine):** [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next)
   at 4-bit (93.7 to 111.3 GB), a 180-billion-parameter model that activates only
   6 billion per token, reported around 22 tokens/sec on 128 GB Strix Halo machines.
 - **192 to 256 GB:** GLM-5.3-Flash at 4-bit (156.8 to 199.7 GB), the model practitioners
@@ -112,7 +116,7 @@ datacenter-first.
 
 ## What our existing machine can do today, corrected
 
-Our MS-S1 MAX with 64 GB was undersold in this vault's earlier thinking, and also
+Our MS-S1 MAX with 128 GB was undersold in this vault's earlier thinking, and also
 oversold in one way: the right models make it useful, the wrong ones make it look
 broken. FACT: Dense 70-billion-parameter models generate at roughly 5 tokens/sec on
 Strix Halo, which is unusable for interactive work; mixture-of-experts models are the

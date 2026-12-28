@@ -7,7 +7,7 @@ tags:
 
 This page lists every external link cited anywhere in the garden, article by article, in the order each source first appears in that article. It is generated from the notes at every publish, so it cannot drift from what the articles actually cite.
 
-1670 citations across 155 articles. Some journal and publisher links (DOIs, Wiley, Oxford, Elsevier and similar) sit behind robot checks or paywalls; they open normally in a regular browser and remain the canonical sources.
+1671 citations across 155 articles. Some journal and publisher links (DOIs, Wiley, Oxford, Elsevier and similar) sit behind robot checks or paywalls; they open normally in a regular browser and remain the canonical sources.
 
 ## Projects
 
@@ -986,6 +986,7 @@ This page lists every external link cited anywhere in the garden, article by art
 21. [TechCrunch, 2026-08-28](https://techcrunch.com/2026/08/28/anthropic-gets-its-first-court-win-over-the-pentagons-supply-chain-risk-label/)
 22. [D.C. Circuit opinion, argued 2026-05-19, decided 2026-09-25](https://www.courtlistener.com/opinion/10983481/anthropic-pbc-v-united-states-department-of-war/)
 23. [Nextgov, 2026-09-28](https://www.nextgov.com/acquisition/2026/09/anthropic-lawsuit-supply-chain-risk/416255/)
+24. [Android Headlines reported on 2026-10-06](https://www.androidheadlines.com/2026/10/pentagon-stops-using-removes-anthropic-claude-ai-military.html)
 
 ## Business development
 

@@ -5,7 +5,7 @@ series: waterfront-brief
 status: curated
 tags: [waterfront-brief, method, sourcing, verification]
 created: 2026-07-31
-updated: 2026-08-01
+updated: 2026-12-28
 ---
 
 # How The Waterfront Brief is made
@@ -17,12 +17,13 @@ what the brief prints, and can argue with it on the merits.
 
 ## The short version
 
-Every Friday morning, before anyone is awake, the brief goes looking through a fixed list of
-subjects, at a fixed list of publications, for anything published recently. It saves a full copy
-of the text of everything it finds worth keeping. Then a person, working from those saved copies
-and nothing else, writes the issue: four pages of articles and a page of upcoming events. Along
-the way a series of checks throw out anything too old, anything from a source that cannot be
-followed back, and anything stated more strongly than the source actually supports.
+Every day, scripts collect headlines about Navy ship repair. Each week the desk sorts them and the
+editor picks the stories from a short menu. Only then does the writing start. AI models do the
+searching, drafting, criticism and checking, working from saved copies of the sources. A person
+chooses what runs, reads the finished issue, and decides whether it goes out.
+
+Each article gets one page, and a page of upcoming events follows. Before an issue is filed, every
+sentence that states a fact is checked against the saved source it came from.
 
 ## How it developed
 
@@ -35,90 +36,71 @@ publication rather than the article itself, so a reader who followed one landed 
 and now every link has to go to the specific piece. A claim about a new capability was printed
 as though the thing had already been delivered, which produced the rule that a source saying a
 yard "can" do something is never reported as a yard having done it. Articles were anchored on
-material years old, which produced the freshness rule. One well-covered subject filled an entire
-issue and crowded out the rest, which produced the rule that every subject area gets its turn
-before any of them gets a second story.
+material years old, which produced the freshness rule.
 
-Later corrections were about honesty of presentation rather than sourcing. An issue shipped
-without the standing note explaining how it is compiled, so that note is now mandatory and the
-issue will not print without it. A corrected issue was published on the web while the printable
-version still carried the old text, so the two are now checked against each other before
-anything goes out.
+Later corrections were about whether the brief was worth reading. One draft followed every rule and
+still named things without explaining them. Articles read like stacks of attributed claims, so they
+now open with what happened and why it matters. The printed words "FACT" and "Assessment" made pages
+hard to read, so since No. 11 the reader sees a link to the source instead.
 
-The most recent round was the sharpest. An issue was assembled that technically followed every
-rule and was still not worth reading: it named things without explaining them, it had no
-discussion of policy or legislation at all, it had nothing on the leadership and workforce side,
-and one article existed for no better reason than that there was space left on the page. The
-fixes were to require that jargon be explained rather than named, to add subjects that were
-missing, and to state a length target so that pages get filled with analysis instead of an extra
-item. Filling space is now explicitly not a reason to run a story.
+The hardest lesson of the fall was about checking. The automatic check read only the sentence that
+carried each FACT label. An audit of No. 19 found 14 statements stronger than their sources after that
+check had passed. Every issue now gets a sentence-by-sentence audit as well.
 
 ## What it covers
 
-The brief watches nineteen subject areas through forty-eight standing searches. In plain terms:
+The brief covers US Navy ship repair and what decides whether ships are ready:
 
-**The Navy's own announcements.** Anything the Naval Sea Systems Command or the Navy publishes
-about shipyards, infrastructure, or repair work, including the fleet side of advanced
-manufacturing such as printing parts aboard ship or at exercises.
+- **Readiness.** What maintenance does to the number of ships available, and what operations do to
+  maintenance.
+- **People.** Hiring, training, pay, safety and mishaps in the shipyard trades.
+- **Money, policy and law.** Budgets, stopgap funding, deadlines Congress sets and rules that change.
+- **Accountability.** Audits, what the Navy promised against what it delivered, and the brief's own
+  predictions.
+- **Methods and technology.** Repair techniques, planning and engineering research, through what they do
+  to readiness.
+- **Allies and forward repair.** Work on US ships overseas.
+- **Events.** Conferences and panels a yard leader could attend, with dates as the organizers print them.
 
-**How the work gets planned.** What earns a slot in a major availability, how the shorter
-continuous-maintenance windows get used, how work packages are screened, and the systems the
-yards and regional maintenance centers plan in. This was the largest gap in the first three
-issues: a brief written for people who live inside availabilities had never once looked at the
-planning layer, because the word "availability" appeared in no search at all.
+These are examples, not fences. A story outside the list can run if it passes the tests below.
 
-**Public shipyard infrastructure.** The recapitalization of the four public yards: dry dock
-projects, utilities, and the awards that pay for them, watched by yard name so that Norfolk,
-Portsmouth, Puget Sound and Pearl Harbor each get caught, and watched at the engineering command
-that executes the work rather than only where the news is repeated.
+## Where the stories come from
 
-**Policy, legislation, and money.** Defense authorization and appropriations as they move, the
-House and Senate committees that write them, and maritime law affecting shipbuilding, cargo, and
-the industrial base. This was added after a week in which Congress passed the largest rewrite of
-federal maritime law in decades and the brief did not notice. It also watches the documents that
-lead the news by months rather than following it: unfunded priorities lists, budget justification
-books, and long-range acquisition forecasts.
+Three jobs run every day. The first reads 15 news feeds. The second reads the Department of War's daily
+contract announcements, looking only for signs that repair capacity has changed. The third walks seven
+Navy news listings and then searches by subject for 10 to 15 candidates.
 
-**The trade press.** Naval news outlets covering shipbuilding, ship repair, maintenance
-backlogs, and Pacific sustainment, plus commercial maritime coverage of repair yards.
+These jobs collect headlines. They do not write articles.
 
-**Oversight and research.** Government audits of shipyard performance and business practices,
-congressional research reports, peer-reviewed and preprint engineering work on things like
-welding robotics and maintenance scheduling, and the shipbuilding research programs and
-professional societies where yard techniques actually get shared.
+Once a week the new candidates are pooled with stories set aside in the previous eight weeks. Five AI
+agents with different jobs argue over the pool, and each pick is checked against every issue already
+released. Once a month, a separate pass looks for stories that only show up across several weeks. What
+survives goes to the editor as a menu. Nothing is written until the editor picks.
 
-**Workforce.** Studies, testimony, and named initiatives about the shipyard trades: hiring,
-apprenticeships, retention, and supervision. This is the material behind the leadership item.
+## What a story has to pass
 
-**Additive manufacturing.** The Navy's center of excellence in Danville, its operator, the
-training pipeline next to it, and the trade press that covers metal printing for defense.
+1. **Consequence.** It changes the fleet's readiness, beyond one yard's own business.
+2. **News.** Something happened, was decided or became visible recently.
+3. **Something to add.** The brief can say what the headline does not.
+4. **Evidence.** Primary records carry the facts, and claims are credited to whoever made them.
+5. **Two readers.** It is useful at the yard involved and at yards elsewhere.
+6. **Accountability.** It supports a prediction the brief can be held to, or an honest statement that
+   there is nothing to do yet.
 
-**Allies and partners.** Japan, South Korea, Australia, the Philippines and India, where the
-subject is shipbuilding, repair, or sustainment cooperation.
+Some things stay out: contracting for its own sake, ownership deals, ceremonies, vendor promotion, dry
+dock construction projects and the environmental-review process.
 
-**Events.** Conferences, panels and symposia a yard leader could actually attend, tracked
-separately because they need dates and registration deadlines rather than a story.
-
-## What it searches for
-
-Each search names both a subject and, usually, a specific publication, and asks for the current
-month and year. So the brief is not asking the open internet "what is new in shipbuilding." It
-is asking a defined set of publications a defined set of questions, every week, in the same
-words. That consistency is the point: it makes the coverage repeatable and makes gaps visible,
-because a subject that never returns anything is a subject nobody is publishing about, or a
-search pointed at the wrong place.
-
-Each search returns a handful of candidates. Everything found is set beside everything else, and
-then the screening starts.
+A story the brief has already run is out too. A new, dated development on an old subject can run, as long
+as it is written as new.
 
 ## The second pass: what a story means
 
-Finding a story and understanding it are different jobs, and for the first three issues only the
-first one was a step. The wide net answers what happened. It has nothing to say about whether a
-number is large, whether the same thing has been tried before, or what argues the other way.
+Finding a story and understanding it are different jobs. Headlines answer what happened. They have
+nothing to say about whether a number is large, whether the same thing has been tried before, or what
+argues the other way.
 
-So each story that makes the issue now gets a second, narrower pass before it is written, hunting
-four things on purpose:
+So each picked story first gets a list of questions a reader would ask. Then the research hunts four
+things on purpose:
 
 - **The primary source.** Trade coverage is a report of a thing, not the thing. The
   announcement, filing or record behind it usually carries detail the coverage dropped, and it
@@ -126,55 +108,35 @@ four things on purpose:
 - **The official record.** What the government's own machinery says: oversight reports,
   testimony, budget documents.
 - **The precedent.** The earlier case or figure that tells a reader whether this one is big,
-  normal, or late. A dollar amount with nothing to compare it to teaches nobody anything.
-- **The counter-evidence.** What argues against the easy conclusion. This is the difference
-  between analysis and repeating a press release in a different order.
+  normal, or late.
+- **The counter-evidence.** What argues against the easy conclusion. Before the brief calls anything
+  "first" or "new", it searches for an earlier case.
 
-When that last search comes back empty, the issue says so, rather than leaving the impression
-that nothing argues the other way.
+An empty search for counter-evidence is treated as a weak search, not as proof.
+
+## Writing and criticism
+
+Each article has one writer and one critic. The critic sees the draft without the writer's reasoning.
+A different model then attacks the whole issue. Every objection gets a written answer: fixed, disputed or
+accepted. An issue with an unanswered objection cannot be published.
 
 ## What it screens against
 
-**Who published it.** Every candidate is scored against a list of sixty-four publications
-ranked by how much weight they carry. A command's own announcement outranks a trade report of
-the same event, which outranks a contractor's press release about itself. A program's own
-website is treated as what the program says, never as proof that a thing happened. Anything from
-a publication not on the list is set aside unless it is a government or military source.
+**Old news.** A news story can only anchor an article if it was published within the last twelve months.
+Scholarly work is exempt, because a sound paper does not go stale the way news does.
 
-**How old it is.** An article can only anchor a story if it was published within the last twelve
-months. Anything older is moved to a separate pile and can appear only as clearly dated
-background inside a current story. Anything whose date cannot be determined is flagged for a
-person to check by hand before it is used, which is where most stale material actually gets
-caught.
+**Weak sources.** A command's own announcement outranks a trade report of the same event, which outranks a
+contractor's press release about itself. A program's website is treated as what the program says, never as
+proof that a thing happened.
 
-**Whether we have seen it already.** Anything already judged too old in a previous week is
-remembered and skipped, so the same outdated article does not get fetched, re-examined and
-discarded every single week.
+**Facts with no source.** If a sentence states a fact and does not say who said it, the issue does not
+print. The naming words carry the link. A sentence with no link is the desk's own analysis, which may rest
+only on facts stated in the same article.
 
-**Whether it is a story at all.** A section index or a homepage, a page listing an
-organization's symposia for instance, carries no news, so it loses to a real article. The
-exception is events, where the organizer's front page is often the only place the dates are
-printed.
+**Links to a front page.** Every source link goes to the actual article, or the issue does not print.
 
-**Whether everything gets a turn.** Selection goes around the subject areas one at a time, so
-that a heavily-covered subject cannot take the whole issue before a quieter one gets a single
-story.
-
-Then come the checks on the writing itself.
-
-**Every stated fact names its source in the same sentence.** Not in a footnote, not at the
-bottom. If a sentence claims something and does not say who said it, the issue does not print.
-
-**Claims are labelled.** FACT means a named source says it. Assessment means it is the desk's
-own analysis, and analysis is only allowed to rest on facts stated above it in the same article,
-so conclusions cannot smuggle in new information. Speculation is labelled as such.
-
-**Every source link goes to the actual article.** A link to a publication's front page will stop
-the issue printing.
-
-**The printed edition has to be right too.** Exactly four pages of articles plus the events
-page, the standing explanation of method has to be present, and the web and print versions are
-compared so that a correction made in one cannot be missing from the other.
+**Print and web that disagree.** The two are compared, so a correction made in one cannot be missing from
+the other.
 
 ## How we check that a fact is a fact
 
@@ -193,11 +155,17 @@ full text is saved to file. Checking happens against that saved copy. A source t
 saved, usually because a publisher blocks it or it sits behind a subscription, cannot anchor a
 claim, and the brief will either find another source for the same fact or not print it.
 
-**Every claim is read back against its source, twice.** Before publication, each labelled claim
-is matched to the source it cites and graded: supported, overstated, unsupported, or not
-determinable from what the source says. Anything flagged in that first pass goes to a second,
-deliberately skeptical reading that can overturn the flag or uphold it. Anything still graded
-unsupported stops publication until it is corrected or cut.
+**Every claim is read back against its source, more than once.** First, each labeled claim is matched to
+the source it cites and graded. Anything flagged goes to a second, deliberately skeptical reading by a
+stronger model, which can overturn the flag or uphold it. A claim still graded unsupported stops
+publication until it is corrected or cut.
+
+Then comes the audit. One auditor per article checks every sentence that states a fact, figure, date,
+quotation or name, and redoes the arithmetic. Each gets a verdict: confirmed, wrong, overstated or
+unsupported. Everything not confirmed is fixed before the issue is filed.
+
+The labels FACT and Assessment stay in the working file, because the checks read them. They are removed
+from the printed and web pages. "Speculation" and "Unverified" still print, because they warn the reader.
 
 **The strength rules are explicit**, because most errors are not invented facts, they are true
 things stated too strongly. A capability is not a delivery, so a source saying a facility "can"
@@ -208,10 +176,7 @@ organization's statement about itself supports only that the organization said i
 **Numbers and attributions get read back word by word.** Real examples from this brief: a claim
 that a command "now prints" a part, when the source said its new capability "allows for" it. A
 parts count attributed to the wrong person, and another figure printed as 270 when the record
-said 350. In the most recent issue, a sentence said sailors check a boiler furnace when the
-source said boiler operators, and a release was credited to the engineering command when it came
-from that command's Philadelphia division. None of those change a conclusion. All of them were
-wrong, and a reader who caught one would rightly wonder what else was loose.
+said 350. All of them were wrong, and a reader who caught one would rightly wonder what else was loose.
 
 **Dates are verified separately from the article.** Publication dates are the single most
 common thing to get wrong, because publications bury them in inconsistent places. Two examples
@@ -240,40 +205,40 @@ were the second has a name, tampering, and it reliably makes outcomes worse. So 
 say a figure "improved" off one data point, and where a source itself treats one reading as a
 trend, saying so is the analysis.
 
-**Every mistake caught is written down.** There is a running ledger of errors, currently
-thirty-five entries across the whole vault, each recording what went wrong, what was corrected,
-and what rule or automatic check now prevents a repeat. That ledger is why the rules above exist
-in the form they do, and it is the reason the same error tends not to happen twice.
+**Every mistake caught is written down.** A running ledger of errors, 54 entries across the whole vault as
+of December 28, 2026, records what went wrong, what was corrected, and what rule or automatic check now
+guards against a repeat.
 
-**The checks themselves get checked.** A suite of a hundred and seventeen automatic tests runs before every
-publication, and a good number of them exist solely to prove that a bug found once has not
-quietly returned. Separately, the assumption that everything had been verified was itself
-audited, and it was wrong: at one point only twenty-two of a hundred and sixty-seven published
-pages in this vault had ever been through the claim-by-claim check, because the check only ever
-ran on what had changed recently. That gap is being worked through wing by wing, and saying so
-here is part of the point.
+**The checks themselves get checked.** A suite of 1,522 automatic tests covers the machinery, and many of
+them exist to prove that a bug found once has not returned. A quick set runs before every publication.
+The full publishing check writes its own receipt, showing which gates ran and which did not.
+
+## When the brief is wrong
+
+A released issue is frozen. It is not quietly edited. A correction appears in three places: a dated note
+in the issue, the [corrections page](projects/waterfront-brief/corrections), and a new printable file.
+
+The brief also makes predictions and grades them in print, including the ones it got wrong.
 
 ## What the library looks like
 
-Nothing the brief uses is a link and a memory. Every source is saved as its own file containing
-the full text as published, its address, its publication date, who captured it and when. Three
-weeks in, that is ninety-two source files kept and twenty-nine set aside as too old.
+Nothing the brief uses is a link and a memory. Every source is saved as its own file with its text, its
+address, its publication date and when it was captured. Newer files also carry a digital fingerprint of
+the text and, where one could be made, the address of a public archive copy. By late December 2026, after
+24 issues, more than 1,500 source files were on hand.
 
-Alongside those sit four working records. A register of nineteen events with dates exactly as
-the organizers print them, including the ones with no dates yet, which are tracked but never
-printed. A running record of what each week's search turned up, what was chosen, and how each
-choice turned out, which exists to answer whether the selection method is actually any good. A
-written ledger of every mistake caught, thirty-five entries so far across the whole vault, each
-with what went wrong, what was changed, and what now prevents it. And the issues themselves,
-each one kept as both a web page and a printable file.
+Four working records sit beside them: a register of events, a ledger of every candidate story and why it
+ran or did not, a list of predictions with their grades, and the ledger of mistakes.
 
-The reason for keeping all of it is simple. Any number in any issue can be traced back to the
-saved copy of the source it came from, on the date it was captured, and checked. If the brief is
-wrong, it should be possible to prove that it is wrong.
+The reason for keeping all of it is simple. Any number in any issue should be traceable to the saved copy
+of the source it came from, on the date it was captured. If the brief is wrong, it should be possible to
+prove that it is wrong.
 
 ## See also
 
 - [The Waterfront Brief overview](projects/waterfront-brief/): the issues themselves and the
   print archive.
-- [Using AI well](connections/using-ai-well): why everything here is labelled and sourced: a
-  confident summary is not evidence.
+- [How the vault actually runs](areas/how-the-vault-runs): the same process by script name, with the
+  timers and the publishing checks in order.
+- [Using AI well](connections/using-ai-well): why everything here is sourced: a confident summary is not
+  evidence.

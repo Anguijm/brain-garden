@@ -6,6 +6,7 @@ title: "GenAI.mil: what it can automate, and what it cannot"
 status: curated
 tags: [ai, ai-agents, agent-engineering, genai-mil, cui, government, loops, state]
 created: 2026-10-15
+updated: 2026-12-28
 ---
 
 # GenAI.mil: what it can automate, and what it cannot
@@ -138,7 +139,9 @@ images (same commentary). Assessment: the persistent-files complaint was answere
 August projects features; the API complaint was not. No official page read for this note
 announces an API, a scheduled job, or a trigger that fires when a new file lands. Grok's
 "automations" that "provide timely updates" are the one phrase that could mean a timer, and
-nothing read says what starts them. **Unverified** (2026-10-15): whether any of the three
+nothing read says what starts them.
+
+**Unverified** (2026-10-15): whether any of the three
 apps can run an agent on a schedule or on a new upload without a person starting it. The
 portal's own FAQ at https://genai.mil/resources/faq would say, and it is behind the CAC wall
 (HTTP 503 from the open internet when checked the same day).
@@ -188,7 +191,9 @@ information owner, public law, or other government regulations"
 ([DISA Cloud Computing SRG, web page edition, undated on the page](https://dl.dod.cyber.mil/wp-content/uploads/cloud/SRG/index-old.html)).
 FACT: the same guide says Level 5 also supports unclassified National Security Systems, and
 that Level 6 is the level where "only information classified as SECRET or below" may be
-hosted (same guide). **Unverified** (2026-10-15): whether the current edition, the January
+hosted (same guide).
+
+**Unverified** (2026-10-15): whether the current edition, the January
 2025 DoD Cloud Service Provider SRG, changed that wording; it sits behind a JavaScript wall
 at https://public.cyber.mil/dccs/ and the staged copy is the older HTML edition.
 
@@ -269,6 +274,12 @@ Assessment: the two cases ran on two different statutes, and the Department won 
 that governs its purchasing. For anyone doing Department business as a contractor, the
 operative fact is the September ruling, not the August one. Claude stays off the portal and
 off Department work until that changes.
+
+**Checked 2026-12-28.** This section rests on the 2026-09-25 ruling. A search that day found no later
+ruling, appeal or settlement. That is a search coming up empty, not proof that nothing is pending.
+Unverified: [Android Headlines reported on 2026-10-06](https://www.androidheadlines.com/2026/10/pentagon-stops-using-removes-anthropic-claude-ai-military.html)
+that the Department had finished removing Claude from its systems. The article names no official, and no
+Department statement was found to confirm it.
 
 ## So: loop, graph, or neither?
 
