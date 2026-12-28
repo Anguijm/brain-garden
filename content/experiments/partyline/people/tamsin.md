@@ -18,23 +18,23 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 
 | scale | now | resting |
 |---|---|---|
-| social | 13 | 45 |
-| tone | 65 | 35 |
-| clarity | 86 | 90 |
-| creativity | 26 | 50 |
-| energy | 31 | 60 |
-| confidence | 74 | 70 |
-| affection | 81 | 40 |
+| social | 0 | 45 |
+| tone | 76 | 35 |
+| clarity | 82 | 90 |
+| creativity | 19 | 50 |
+| energy | 4 | 60 |
+| confidence | 76 | 70 |
+| affection | 95 | 40 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Ezra Okafor | 38 | 0 | 0 | 62 |
-| Jun Park | 38 | 0 | 0 | 67 |
+| Jun Park | 42 | 0 | 0 | 70 |
 | Mari Vega | 37 | 0 | 0 | 52 |
 | Theo Lindqvist | 41 | 0 | 0 | 65 |
-| Wren Castellano | 39 | 0 | 0 | 67 |
+| Wren Castellano | 41 | 0 | 0 | 69 |
 | Priya Nair | 70 | 0 | 15 | 90 |
 
 ## Memories they will keep forever

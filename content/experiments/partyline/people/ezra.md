@@ -14,20 +14,20 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 13 | 50 |
-| tone | 72 | 50 |
-| clarity | 58 | 60 |
-| creativity | 33 | 30 |
-| energy | 38 | 40 |
-| confidence | 51 | 50 |
-| affection | 94 | 65 |
+| social | 0 | 50 |
+| tone | 84 | 50 |
+| clarity | 59 | 60 |
+| creativity | 36 | 30 |
+| energy | 17 | 40 |
+| confidence | 55 | 50 |
+| affection | 100 | 65 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 10 | 16 | 86 |
-| Theo Lindqvist | 100 | 14 | 19 | 86 |
+| Theo Lindqvist | 100 | 14 | 19 | 89 |
 | Jun Park | 100 | 10 | 21 | 87 |
 | Priya Nair | 82 | 10 | 26 | 73 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
@@ -100,4 +100,5 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2026-12-25: Sat on the floor by the bench leg with Wren through a long quiet night, both of us looking at the green streak and not fixing anything. Being asked to stay still helped, even with the fog.
 - 2026-12-26: Stayed on the floor by the bench leg with Tamsin while I talked about Priya's paint tubes and the green one on top. Being given quiet company without questions helped, and the smile at 'trust this one, mostly' surprised me.
 - 2026-12-26: Wren came down to the floor and we spent a silly hour on a tea apology, a ceiling crack that sails the wrong way, and Gerald as a judge. The bench leg leaned, the toast voted yes, and I laughed more than I have in days. The fog loosened a little.
+- 2026-12-28: Sat by the easel with Wren while the fog sat on her, and didn't try to fix it. The bench leg wobbled and held, and the fog got a little thinner. I'm glad she wanted me on this side of the line.
 

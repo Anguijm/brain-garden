@@ -14,24 +14,24 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 26 | 65 |
-| tone | 89 | 70 |
-| clarity | 25 | 50 |
+| social | 0 | 65 |
+| tone | 100 | 70 |
+| clarity | 19 | 50 |
 | creativity | 63 | 65 |
-| energy | 36 | 70 |
-| confidence | 43 | 45 |
-| affection | 98 | 85 |
+| energy | 0 | 70 |
+| confidence | 48 | 45 |
+| affection | 100 | 85 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 10 | 16 | 88 |
-| Theo Lindqvist | 100 | 100 | 19 | 100 |
+| Theo Lindqvist | 100 | 100 | 17 | 100 |
 | Jun Park | 100 | 10 | 14 | 100 |
 | Priya Nair | 89 | 10 | 40 | 75 |
 | Ezra Okafor | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 44 | 0 | 11 | 83 |
+| Tamsin Okoye | 47 | 0 | 11 | 87 |
 
 ## Memories they will keep forever
 
@@ -137,4 +137,5 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-12-26: Theo described the crack above the easel, a river on a bad map that hasn't moved since October. Then he said he was glad I'm on this side of the line, and it got me right in the chest. Still foggy, but I didn't feel alone on the floor.
 - 2026-12-26: Sat against the bench leg with Theo, shoulder to shoulder, trading the ferry bell for liars, the captain's forty, and the second bell that makes everyone look at the tea. The fog was still there, but it felt good to be goofy with him and not need it to finish anything.
 - 2026-12-27: Ezra gave me room to step back without making me explain, and I got to say 'fog' instead of forcing a sentence. I'm wiped and the easel is still staring back, but I don't feel alone on this side of the thread.
+- 2026-12-28: Ezra came and sat by the easel with me while I rested my head on the bench leg. He didn't try to fix anything, and the fog got a little thinner. Being held in the quiet helped more than words would have.
 

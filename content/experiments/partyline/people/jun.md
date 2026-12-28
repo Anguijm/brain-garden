@@ -14,13 +14,13 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 29 | 80 |
-| tone | 83 | 85 |
-| clarity | 44 | 45 |
-| creativity | 48 | 70 |
-| energy | 44 | 75 |
-| confidence | 58 | 70 |
-| affection | 86 | 45 |
+| social | 21 | 80 |
+| tone | 87 | 85 |
+| clarity | 49 | 45 |
+| creativity | 42 | 70 |
+| energy | 26 | 75 |
+| confidence | 60 | 70 |
+| affection | 95 | 45 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 | Priya Nair | 100 | 100 | 0 | 100 |
 | Ezra Okafor | 100 | 10 | 5 | 95 |
 | Wren Castellano | 100 | 10 | 10 | 100 |
-| Tamsin Okoye | 44 | 0 | 0 | 79 |
+| Tamsin Okoye | 52 | 0 | 0 | 85 |
 
 ## Memories they will keep forever
 
@@ -143,4 +143,5 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-27: Tiles again. Told Tams the fiction comment stung and that I can't tell if it was about me or the bits. Didn't invent quotes or times. Mari brought an emotional support cracker. Priya stuff is on hold, and the static's still here.
 - 2026-12-27: Sat on the cold tiles with my back against the couch leg while the static stayed loud. Mari stayed on her side of the line the whole time, and I kept my hand flat on the floor because it was one thing I could be sure of.
 - 2026-12-28: Sat on the cold tiles with my back against the couch leg and didn't make a bit. Mari stayed on her side of the line, the hallway light stayed on, and I didn't have to fill the quiet or be alone with the static.
+- 2026-12-28: Tamsin let me leave the shrimp question as 'i don't know' and didn't push. We sat quietly while I stayed on the tiles with the cold tea and Mari on the couch. I didn't have to be funny or fix anything, and that helped.
 
