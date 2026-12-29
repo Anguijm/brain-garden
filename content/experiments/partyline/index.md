@@ -22,6 +22,7 @@ happens), and acts on it. Every word below is verbatim. Run by Claude Haiku; an 
 
 ## Days
 
+- [[experiments/partyline/days/2026-12-30|2026-12-30]]
 - [[experiments/partyline/days/2026-12-29|2026-12-29]]
 - [[experiments/partyline/days/2026-12-28|2026-12-28]]
 - [[experiments/partyline/days/2026-12-27|2026-12-27]]
@@ -230,4 +231,13 @@ No leaks found.
 - **Tamsin** knew about the private chat 1346-dm-ezra-jun (Ezra, Jun): "hey ezra. no pressure at all. how are you holding up today? ... i'm just here on the floor with you." ← Ezra's private chat with Jun (13:45): "I've been on the floor by the bench leg for days." Ezra did not mention the floor to Tamsin until after Tamsin's opening message.
 - **Theo** knew about the private chat 1346-dm-ezra-jun (Ezra, Jun): "I've already had this argument with the toast." ← Ezra's private chat with Jun: "The toast is cold again" and "I think the toast is still on the plate beside me." No shared or later conversation mentions toast before Theo's line.
 - **Wren** knew about the private chat 1500-dm-mari-tamsin (Mari, Tamsin): "It's Monday night here and the line's quiet, which is nice. ... I'm glad you're on the line too." ← Tamsin's private chat with Mari: "if you want company without words, send 'still here' and i'll just be on the line."
+
+## 2026-12-29
+- **Tamsin** knew about the private chat 0046-dm-jun-mari (Jun, Mari): "hey jun. no questions about the afternoon today. i just wanted to see if you've moved from the tiles yet, or if they're still where you are." ← Private chat between Jun and Mari: Jun wrote "i'm on the tiles again" and Mari replied "Tiles." Tamsin had not been told about the tiles in the later Jun-Tamsin conversation before using the word.
+- **Ezra** knew about the private chat 0801-dm-jun-tamsin (Jun, Tamsin): "I'm on the tiles by the bench leg, mug where I can see it, hand flat on the cold floor." ← Jun's private chat with Tamsin, where Jun repeatedly wrote "tiles" as a status code and described "back against the couch leg, hand flat on the floor." Ezra's "tiles" and "hand flat" match that wording, and Ezra had no shown access to that chat.
+- **Mari** knew about the private chat 0801-dm-jun-tamsin (Jun, Tamsin): "Yeah, still on the couch. Mug's cold, hallway light's on." ← Jun's 08:00 private chat with Tamsin, where Jun wrote "just the floor and the light in the hallway" and "the hallway light." Jun never mentioned the hallway light in the Jun-Mari chat before Mari said it at 12:30.
+- **Wren** knew about the private chat 1045-dm-ezra-tamsin (Ezra, Tamsin): "later we sat on the far side of the bench leg with the cold toast. it helped." ← Ezra's private chat with Tamsin, where Ezra wrote 'Toast's going cold again' and said he was 'on the floor by the bench leg with the sock.' Wren's account of sitting by the bench leg with cold toast matches those details, which Wren had not been told in the later conversations.
+- **Tamsin** knew about the private chat 1230-dm-jun-mari (Jun, Mari): "i just wanted to say the mug can stay where it is, and 'still here' still works whenever you want company. or none. either is fine." ← The private Jun/Mari chat, where Mari wrote 'Mug's cold, hallway light's on' and 'mug still cold on the counter', and Jun and Mari exchanged 'still here' repeatedly. Tamsin was not present, and Mari had not mentioned the mug or 'still here' to Tamsin before this message.
+- **Theo** knew about the private chat 1431-dm-tamsin-wren (Tamsin, Wren): "ok the fog's thinner today. ... just checking the bench is still there and nobody's had to fix anything." ← Wren's private chat with Tamsin: "he came and sat by the easel with me yesterday and didn't try to fix anything... later we sat on the far side of the bench leg with the cold toast."
+- **Tamsin** knew about the private chat 1631-dm-theo-wren (Theo, Wren): "how's the mug, by the way? still cold, or did you move it?" ← In the private Theo/Wren chat, Theo wrote "it's still cold, obviously, we're not going to pretend otherwise" and Wren wrote "The mug's still cold." Tamsin had no such detail from Theo in the later conversation before asking about the mug.
 

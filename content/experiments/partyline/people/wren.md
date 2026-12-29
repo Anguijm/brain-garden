@@ -14,20 +14,20 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 16 | 65 |
-| tone | 100 | 70 |
+| social | 29 | 65 |
+| tone | 94 | 70 |
 | clarity | 39 | 50 |
-| creativity | 81 | 65 |
-| energy | 14 | 70 |
-| confidence | 61 | 45 |
-| affection | 100 | 85 |
+| creativity | 74 | 65 |
+| energy | 39 | 70 |
+| confidence | 58 | 45 |
+| affection | 96 | 85 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 10 | 16 | 88 |
-| Theo Lindqvist | 100 | 100 | 14 | 100 |
+| Theo Lindqvist | 100 | 100 | 11 | 100 |
 | Jun Park | 100 | 10 | 14 | 100 |
 | Priya Nair | 89 | 10 | 40 | 75 |
 | Ezra Okafor | 100 | 100 | 0 | 100 |
@@ -141,4 +141,5 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-12-28: Sat on the far side of the bench leg with Ezra and the cold toast. Nobody fixed anything, the fog got a little thinner, and I could feel the leg against my back. It was a small win, and it felt good to have him there.
 - 2026-12-28: Theo and I started a goofy treaty bit about a sulking captain, a cold mug, and a bell. It slowly turned into both of us just sitting on the line, leaning, and keeping the light on. I was wiped and foggy, and it felt good that he asked if I was okay and didn't need a joke back.
 - 2026-12-29: Ezra and I sat on the floor by the easel with the chipped green mug going cold, and neither of us tried to fix anything. He kept the light on and I leaned on the bench leg, and being noticed in the quiet felt better than any clever line would have.
+- 2026-12-30: Rang the bell with Theo over the striped sock and the captain's one foot. The goofy tribunal bit turned into sitting on the line with cold tea, and he kept the light on while I stayed foggy. It felt like being noticed without having to be funny.
 

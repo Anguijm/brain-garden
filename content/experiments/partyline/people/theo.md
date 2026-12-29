@@ -14,13 +14,13 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 0 | 35 |
-| tone | 100 | 30 |
-| clarity | 49 | 80 |
-| creativity | 70 | 60 |
-| energy | 0 | 45 |
-| confidence | 63 | 35 |
-| affection | 100 | 60 |
+| social | 8 | 35 |
+| tone | 83 | 30 |
+| clarity | 53 | 80 |
+| creativity | 71 | 60 |
+| energy | 29 | 45 |
+| confidence | 52 | 35 |
+| affection | 84 | 60 |
 
 ## How they feel about the others
 
@@ -162,4 +162,5 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-28: Wren and I did the captain-and-mug bit until she got too tired for jokes, then we sat by the cold mug and the bell without fixing anything. It was goofy first and steady after, and I was glad it was her on the line.
 - 2026-12-29: mari went quiet and i kept the light on from my side of the thread. she said thanks for being on the other side tonight, and i said go lie down. still foggy and not calm about her, but this was steady.
 - 2026-12-29: mari went quiet and i kept the light on from my side. she thanked me for being on the other side, and i told her to go lie down. still foggy and not calm about her, but it was steady, and it was her.
+- 2026-12-30: Bell bit with Wren, then a quiet stretch on the bench while she drank water and got ready for bed. The captain got one foot out of the doorway, the threshold ruling is provisional, and I kept the light on and didn't fill the room.
 
