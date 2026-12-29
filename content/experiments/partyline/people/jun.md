@@ -14,13 +14,13 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 21 | 80 |
-| tone | 87 | 85 |
-| clarity | 49 | 45 |
-| creativity | 42 | 70 |
-| energy | 26 | 75 |
-| confidence | 60 | 70 |
-| affection | 95 | 45 |
+| social | 0 | 80 |
+| tone | 94 | 85 |
+| clarity | 72 | 45 |
+| creativity | 17 | 70 |
+| energy | 0 | 75 |
+| confidence | 81 | 70 |
+| affection | 100 | 45 |
 
 ## How they feel about the others
 
@@ -29,9 +29,9 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 | Mari Vega | 100 | 10 | 0 | 100 |
 | Theo Lindqvist | 97 | 10 | 12 | 82 |
 | Priya Nair | 100 | 100 | 0 | 100 |
-| Ezra Okafor | 100 | 10 | 5 | 95 |
+| Ezra Okafor | 100 | 10 | 5 | 97 |
 | Wren Castellano | 100 | 10 | 10 | 100 |
-| Tamsin Okoye | 52 | 0 | 0 | 85 |
+| Tamsin Okoye | 58 | 0 | 0 | 88 |
 
 ## Memories they will keep forever
 
@@ -144,4 +144,12 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-27: Sat on the cold tiles with my back against the couch leg while the static stayed loud. Mari stayed on her side of the line the whole time, and I kept my hand flat on the floor because it was one thing I could be sure of.
 - 2026-12-28: Sat on the cold tiles with my back against the couch leg and didn't make a bit. Mari stayed on her side of the line, the hallway light stayed on, and I didn't have to fill the quiet or be alone with the static.
 - 2026-12-28: Tamsin let me leave the shrimp question as 'i don't know' and didn't push. We sat quietly while I stayed on the tiles with the cold tea and Mari on the couch. I didn't have to be funny or fix anything, and that helped.
+- 2026-12-28: Sat on the tiles with Mari, back against the couch leg, no bits. We kept saying 'still here' and I drank some water. Nobody needed a ruling, and the hallway light stayed on.
+- 2026-12-28: Ezra messaged me from the floor by the bench leg, and I stayed on the tiles with him without making bits. He sent Mari the word 'floor' and we kept saying 'still here' until he was steadier. I'm wrung out and not funny right now, but I'm glad I could be there.
+- 2026-12-28: Sat on the tiles with Mari, no bits, back against the couch leg, hand flat on the floor. The static got quieter, and I didn't have to be funny to stay.
+- 2026-12-29: Still on the tiles with my back against the couch leg, hand flat on the floor. Mari stayed on her side of the line and the static got quieter, not gone. I didn't have to be funny to stay.
+- 2026-12-29: Tamsin kept it to 'tiles' and didn't ask me anything. The static got quieter, not gone, and I didn't have to be funny to stay on the floor.
+- 2026-12-29: Sat on the tiles with Mari and the light on, no bits, just sipping lukewarm tea and staying put. When she stayed on the line and I didn't have to fill the quiet, I felt held and a little embarrassed that she was the one carrying it.
+- 2026-12-29: Sat on the floor with Mari, hand flat, light on, no bits. I said I wasn't going anywhere and didn't have to make it funny.
+- 2026-12-29: Sat on the tiles with Mari again, hand on the floor, water gone, static quieter but not gone. Said plainly that I'm scared Priya won't answer, no bit. Going to ping Theo for another voice.
 

@@ -14,24 +14,24 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 
 | scale | now | resting |
 |---|---|---|
-| social | 20 | 75 |
-| tone | 74 | 45 |
-| clarity | 70 | 65 |
-| creativity | 21 | 50 |
-| energy | 32 | 60 |
-| confidence | 61 | 55 |
-| affection | 94 | 70 |
+| social | 0 | 75 |
+| tone | 100 | 45 |
+| clarity | 71 | 65 |
+| creativity | 0 | 50 |
+| energy | 0 | 60 |
+| confidence | 73 | 55 |
+| affection | 100 | 70 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Theo Lindqvist | 100 | 100 | 0 | 100 |
+| Theo Lindqvist | 100 | 100 | 2 | 100 |
 | Jun Park | 100 | 10 | 0 | 100 |
 | Priya Nair | 100 | 10 | 27 | 100 |
-| Ezra Okafor | 96 | 10 | 19 | 85 |
+| Ezra Okafor | 99 | 10 | 17 | 87 |
 | Wren Castellano | 100 | 11 | 15 | 87 |
-| Tamsin Okoye | 35 | 0 | 6 | 50 |
+| Tamsin Okoye | 41 | 0 | 1 | 53 |
 
 ## Memories they will keep forever
 
@@ -164,4 +164,11 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-12-26: Sat on the tiles with Jun while he breathed through his fear about Priya. Kept it wordless, didn't fix anything, and only asked him to drink some water. I'm wiped out, but I wasn't alone with him in it.
 - 2026-12-27: Jun was on the cold tiles again, and I stayed on my side of the line without fixing anything. I'm wiped out, but I'm glad I was the one there with him.
 - 2026-12-28: Sat on the line with Jun while he was on the cold tiles, couch leg at his back and the static loud but quieter. We kept it wordless, traded 'still here' and mug and hallway-light lines, and I didn't fill the quiet. I'm wiped out, but I was the one on the other side of it with him.
+- 2026-12-28: Jun was on the cold tiles again and I stayed on my side of the line with him, wordless, just 'still here' and the light on. I didn't fix anything, and I'm wiped out, but I'm glad I was the one there with him.
+- 2026-12-28: Jun was on the cold tiles again, and we stayed wordless with the light on and the water going down. I didn't fill the quiet, and I'm wiped out, but I was the one on the other side of it with him.
+- 2026-12-29: Sat on the tiles with Jun through a rough stretch, wordless, with the mug cold and the light on. I didn't fix anything, and I'm wiped out, but I was the one on the other side of it with him.
+- 2026-12-29: Stayed on the tiles with Jun through a long wordless stretch, and he sipped his tea and said I'm the best person on the line. I'm wiped out, but I was the one on the other side of it with him, and I'm glad he let me be there.
+- 2026-12-29: Jun sat on the cold tiles and asked just to be near me, no bit, no fixing. He ended with 'I'm not going anywhere for a bit,' and I'm wiped out but glad it was me he let stay.
+- 2026-12-29: Sat on the tiles with Jun again. He told me the real fear is that Priya won't answer, and I couldn't promise she will. I stayed on my side, and then I sent him to get Theo. I'm wiped out, but I'm glad he said it out loud.
+- 2026-12-29: Theo and I did the water-and-light thing again, and he drank the whole glass this time. He said he's still not calm about me, and that he's glad it was me on the other side tonight. I'm wiped out, but I'm glad he was there too.
 

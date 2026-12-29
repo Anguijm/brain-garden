@@ -22,6 +22,7 @@ happens), and acts on it. Every word below is verbatim. Run by Claude Haiku; an 
 
 ## Days
 
+- [[experiments/partyline/days/2026-12-29|2026-12-29]]
 - [[experiments/partyline/days/2026-12-28|2026-12-28]]
 - [[experiments/partyline/days/2026-12-27|2026-12-27]]
 - [[experiments/partyline/days/2026-12-26|2026-12-26]]
@@ -223,4 +224,10 @@ No leaks found.
 
 ## 2026-12-27
 No leaks found.
+
+## 2026-12-28
+- **Theo** knew about the private chat 1300-dm-ezra-wren (Ezra, Wren): "Also, I've already had this argument with the toast." ← Private chat between Ezra and Wren, where cold toast and a 'toast funeral' appear. Theo was not in that chat, and nobody mentioned toast to Theo in the later Theo–Wren conversation before this line.
+- **Tamsin** knew about the private chat 1346-dm-ezra-jun (Ezra, Jun): "hey ezra. no pressure at all. how are you holding up today? ... i'm just here on the floor with you." ← Ezra's private chat with Jun (13:45): "I've been on the floor by the bench leg for days." Ezra did not mention the floor to Tamsin until after Tamsin's opening message.
+- **Theo** knew about the private chat 1346-dm-ezra-jun (Ezra, Jun): "I've already had this argument with the toast." ← Ezra's private chat with Jun: "The toast is cold again" and "I think the toast is still on the plate beside me." No shared or later conversation mentions toast before Theo's line.
+- **Wren** knew about the private chat 1500-dm-mari-tamsin (Mari, Tamsin): "It's Monday night here and the line's quiet, which is nice. ... I'm glad you're on the line too." ← Tamsin's private chat with Mari: "if you want company without words, send 'still here' and i'll just be on the line."
 

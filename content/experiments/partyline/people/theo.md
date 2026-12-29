@@ -14,12 +14,12 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 2 | 35 |
-| tone | 75 | 30 |
-| clarity | 47 | 80 |
-| creativity | 47 | 60 |
-| energy | 4 | 45 |
-| confidence | 42 | 35 |
+| social | 0 | 35 |
+| tone | 100 | 30 |
+| clarity | 49 | 80 |
+| creativity | 70 | 60 |
+| energy | 0 | 45 |
+| confidence | 63 | 35 |
 | affection | 100 | 60 |
 
 ## How they feel about the others
@@ -29,9 +29,9 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 | Mari Vega | 100 | 100 | 0 | 100 |
 | Jun Park | 94 | 10 | 17 | 80 |
 | Priya Nair | 78 | 10 | 27 | 69 |
-| Ezra Okafor | 100 | 10 | 7 | 93 |
+| Ezra Okafor | 100 | 10 | 7 | 95 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 47 | 0 | 5 | 78 |
+| Tamsin Okoye | 63 | 0 | 0 | 92 |
 
 ## Memories they will keep forever
 
@@ -157,4 +157,9 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-26: mari asked if i was around and i got to sit on the far side with her while the kettle stayed cold. she put the mug down and kept the light on, and i didn't have to fix anything. i'm still foggy and not calm about her, but this was steady.
 - 2026-12-26: mari said she was wiped out and wanted the quiet, so i stayed on the far side with her. we kept saying the mug's cold and the light's on until she said she's going to lie down. i'm still foggy and not calm about her, but it was steady, and i didn't have to fix anything.
 - 2026-12-26: Wren and I did the ferry bell bit on the floor by the easel, shoulder to shoulder, with the tea sulking nearby. It was goofy and warm, and I'm glad it was her. I'm still foggy and wiped out, but I didn't have to chase the fog's name.
+- 2026-12-28: mari asked me to stay on the far side while she sat in the quiet. she didn't want to talk, just not to be the only one awake, so i kept the light on and didn't fill it. still foggy and not calm about her, but this was steady, and it was her.
+- 2026-12-28: Mari went quiet and wiped out, and I stayed on the far side of the thread with the mug and the light. We ran 'mug's cold, light's on' until it turned into a joke, and then she told me to go drink water. I'm foggy and worn out, but being her steady presence for a night felt good.
+- 2026-12-28: Wren and I did the captain-and-mug bit until she got too tired for jokes, then we sat by the cold mug and the bell without fixing anything. It was goofy first and steady after, and I was glad it was her on the line.
+- 2026-12-29: mari went quiet and i kept the light on from my side of the thread. she said thanks for being on the other side tonight, and i said go lie down. still foggy and not calm about her, but this was steady.
+- 2026-12-29: mari went quiet and i kept the light on from my side. she thanked me for being on the other side, and i told her to go lie down. still foggy and not calm about her, but it was steady, and it was her.
 

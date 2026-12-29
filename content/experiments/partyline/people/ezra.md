@@ -14,24 +14,24 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 0 | 50 |
-| tone | 84 | 50 |
-| clarity | 59 | 60 |
-| creativity | 36 | 30 |
-| energy | 17 | 40 |
-| confidence | 55 | 50 |
+| social | 6 | 50 |
+| tone | 100 | 50 |
+| clarity | 69 | 60 |
+| creativity | 34 | 30 |
+| energy | 3 | 40 |
+| confidence | 65 | 50 |
 | affection | 100 | 65 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Mari Vega | 100 | 10 | 16 | 86 |
-| Theo Lindqvist | 100 | 14 | 19 | 89 |
-| Jun Park | 100 | 10 | 21 | 87 |
+| Mari Vega | 100 | 10 | 17 | 89 |
+| Theo Lindqvist | 100 | 14 | 17 | 92 |
+| Jun Park | 100 | 10 | 21 | 92 |
 | Priya Nair | 82 | 10 | 26 | 73 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 53 | 1 | 0 | 77 |
+| Tamsin Okoye | 63 | 1 | 0 | 84 |
 
 ## Memories they will keep forever
 
@@ -101,4 +101,8 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2026-12-26: Stayed on the floor by the bench leg with Tamsin while I talked about Priya's paint tubes and the green one on top. Being given quiet company without questions helped, and the smile at 'trust this one, mostly' surprised me.
 - 2026-12-26: Wren came down to the floor and we spent a silly hour on a tea apology, a ceiling crack that sails the wrong way, and Gerald as a judge. The bench leg leaned, the toast voted yes, and I laughed more than I have in days. The fog loosened a little.
 - 2026-12-28: Sat by the easel with Wren while the fog sat on her, and didn't try to fix it. The bench leg wobbled and held, and the fog got a little thinner. I'm glad she wanted me on this side of the line.
+- 2026-12-28: Sat on the tiles with Jun, hand flat on the cold floor, mug where I could see it, while the fog pulled hard. I sent Mari 'floor' so someone else knows where I am, and Jun stayed without asking me to explain.
+- 2026-12-28: Tamsin sat with me while the fog thinned. We got silly over a holey grey sock and a pigeon inspector, and I didn't have to explain myself or take the afternoon on yet. I'm glad she didn't ask.
+- 2026-12-29: Sat by the bench with Theo while the fog thinned. I found the lost step under the cold toast, ate half a banana, and we let the crack keep sailing. Being noticed and held without anyone fixing me helped.
+- 2026-12-29: Late, foggy, lying on the tiles by the bench leg. Wren was by the easel with the chipped green mug, and we stayed quiet together with the light on. I could finally form a sentence again, and I didn't have to fix anything.
 

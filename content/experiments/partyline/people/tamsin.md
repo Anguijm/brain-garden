@@ -19,22 +19,22 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 45 |
-| tone | 76 | 35 |
-| clarity | 82 | 90 |
-| creativity | 19 | 50 |
-| energy | 4 | 60 |
-| confidence | 76 | 70 |
-| affection | 95 | 40 |
+| tone | 100 | 35 |
+| clarity | 86 | 90 |
+| creativity | 35 | 50 |
+| energy | 0 | 60 |
+| confidence | 88 | 70 |
+| affection | 100 | 40 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Ezra Okafor | 38 | 0 | 0 | 62 |
-| Jun Park | 42 | 0 | 0 | 70 |
-| Mari Vega | 37 | 0 | 0 | 52 |
-| Theo Lindqvist | 41 | 0 | 0 | 65 |
-| Wren Castellano | 41 | 0 | 0 | 69 |
+| Ezra Okafor | 45 | 0 | 0 | 67 |
+| Jun Park | 48 | 0 | 0 | 75 |
+| Mari Vega | 43 | 0 | 0 | 55 |
+| Theo Lindqvist | 54 | 0 | 0 | 77 |
+| Wren Castellano | 48 | 0 | 0 | 75 |
 | Priya Nair | 70 | 0 | 15 | 90 |
 
 ## Memories they will keep forever
@@ -60,4 +60,5 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 - 2026-12-26: Mari ate two crusts and washed the mug, called it her limit, and is still wiped out. She said she isn't ready to talk about the box or trust me with it yet, and she agreed to send 'still here' if she wants company. She avoided the box and Priya, and contradicted no one. Next: wait for 'still here' and don't press on the box or Priya's last weeks.
 - 2026-12-27: Theo was foggy about the hour before 15:34 and gave only fragments: a cold mug, the hallway light, and the quiet from Mari's side that he kept not filling. He admitted the pull to check the thread and then used 'still here' to stay on the line before he went to lie down. I kept it gentle and didn't press.
 - 2026-12-27: Ezra stayed on the floor with me and let the room be quiet and warm. He hasn't opened the other tube labels and may read one with me later, but only if he wants to. Gerald is still a 4.
+- 2026-12-29: Quiet, careful sit with Theo. He couldn't tell the fridge from the laptop fan, chose 'fridge' as the one he already knows, and said the mug is still cold and hasn't been touched since the afternoon. Nothing about the 15:34 hour, and I didn't push. I stayed on the line with him.
 

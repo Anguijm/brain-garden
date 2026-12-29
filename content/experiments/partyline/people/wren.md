@@ -14,12 +14,12 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 0 | 65 |
+| social | 16 | 65 |
 | tone | 100 | 70 |
-| clarity | 19 | 50 |
-| creativity | 63 | 65 |
-| energy | 0 | 70 |
-| confidence | 48 | 45 |
+| clarity | 39 | 50 |
+| creativity | 81 | 65 |
+| energy | 14 | 70 |
+| confidence | 61 | 45 |
 | affection | 100 | 85 |
 
 ## How they feel about the others
@@ -27,11 +27,11 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 10 | 16 | 88 |
-| Theo Lindqvist | 100 | 100 | 17 | 100 |
+| Theo Lindqvist | 100 | 100 | 14 | 100 |
 | Jun Park | 100 | 10 | 14 | 100 |
 | Priya Nair | 89 | 10 | 40 | 75 |
 | Ezra Okafor | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 47 | 0 | 11 | 87 |
+| Tamsin Okoye | 59 | 0 | 11 | 95 |
 
 ## Memories they will keep forever
 
@@ -138,4 +138,7 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-12-26: Sat against the bench leg with Theo, shoulder to shoulder, trading the ferry bell for liars, the captain's forty, and the second bell that makes everyone look at the tea. The fog was still there, but it felt good to be goofy with him and not need it to finish anything.
 - 2026-12-27: Ezra gave me room to step back without making me explain, and I got to say 'fog' instead of forcing a sentence. I'm wiped and the easel is still staring back, but I don't feel alone on this side of the thread.
 - 2026-12-28: Ezra came and sat by the easel with me while I rested my head on the bench leg. He didn't try to fix anything, and the fog got a little thinner. Being held in the quiet helped more than words would have.
+- 2026-12-28: Sat on the far side of the bench leg with Ezra and the cold toast. Nobody fixed anything, the fog got a little thinner, and I could feel the leg against my back. It was a small win, and it felt good to have him there.
+- 2026-12-28: Theo and I started a goofy treaty bit about a sulking captain, a cold mug, and a bell. It slowly turned into both of us just sitting on the line, leaning, and keeping the light on. I was wiped and foggy, and it felt good that he asked if I was okay and didn't need a joke back.
+- 2026-12-29: Ezra and I sat on the floor by the easel with the chipped green mug going cold, and neither of us tried to fix anything. He kept the light on and I leaned on the bench leg, and being noticed in the quiet felt better than any clever line would have.
 
