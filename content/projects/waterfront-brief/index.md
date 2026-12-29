@@ -41,7 +41,7 @@ downloadable as the print PDF (source links only).
   her; two Christmas stories, from a Georgia Liberty ship yard and the Hungnam evacuation; what happened to the stories
   we ran and how our predictions scored; plus four watch items and the events page.
 - **[Vol. 1, No. 23, Week 51, December 2026](2026-w51)**
-  ([download the PDF](pdf/2026-w51.cc8493c1.pdf)): a Navy list released to the brief under the Freedom of Information Act
+  ([download the PDF](pdf/2026-w51.aa4f1cf1.pdf)): a Navy list released to the brief under the Freedom of Information Act
   gives one reason, "Funding Deficit," for all 18 canceled maintenance periods on it, and three more ships slip into
   fiscal 2028; the Navy says most Virginia-class boats will skip the yard period after delivery; USS Abraham Lincoln
   is at Puget Sound with no stated end date for its docking; plus four watch items and the events page.

@@ -26,6 +26,15 @@ three claim changes; they are the three entries dated 2026-09-19 below, each wit
 dated note in the issue. The re-rendered print editions of the other eight issues had no
 ruling, and this paragraph is their record.
 
+## 2026-12-29, No. 23 (week 51): what WOO stands for
+
+- **Issue:** [Vol. 1, No. 23, week 51](projects/waterfront-brief/2026-w51)
+- **What changed:** In the article on canceled maintenance periods, one term is spelled out correctly. No count or finding changes.
+- **Before:** work opportunity windows (WOOs)
+- **After:** windows of opportunity (WOOs)
+- **Why:** The Navy's Joint Fleet Maintenance Manual, volume II, spells it "Window of Opportunity (WOO)."
+- **Ruled by:** the editor, 2026-12-29.
+
 ## 2026-11-25, No. 8 (week 36): North Dakota "first ever", the boat count, and the sea-trials date
 
 - **Issue:** [Vol. 1, No. 8, week 36](projects/waterfront-brief/2026-w36)
