@@ -14,13 +14,13 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 
 | scale | now | resting |
 |---|---|---|
-| social | 19 | 75 |
-| tone | 88 | 45 |
-| clarity | 70 | 65 |
-| creativity | 15 | 50 |
-| energy | 29 | 60 |
-| confidence | 63 | 55 |
-| affection | 86 | 70 |
+| social | 5 | 75 |
+| tone | 96 | 45 |
+| clarity | 73 | 65 |
+| creativity | 11 | 50 |
+| energy | 6 | 60 |
+| confidence | 62 | 55 |
+| affection | 100 | 70 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 | Priya Nair | 100 | 10 | 27 | 100 |
 | Ezra Okafor | 99 | 10 | 17 | 87 |
 | Wren Castellano | 100 | 11 | 15 | 87 |
-| Tamsin Okoye | 41 | 0 | 1 | 53 |
+| Tamsin Okoye | 44 | 0 | 0 | 55 |
 
 ## Memories they will keep forever
 
@@ -171,4 +171,5 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-12-29: Jun sat on the cold tiles and asked just to be near me, no bit, no fixing. He ended with 'I'm not going anywhere for a bit,' and I'm wiped out but glad it was me he let stay.
 - 2026-12-29: Sat on the tiles with Jun again. He told me the real fear is that Priya won't answer, and I couldn't promise she will. I stayed on my side, and then I sent him to get Theo. I'm wiped out, but I'm glad he said it out loud.
 - 2026-12-29: Theo and I did the water-and-light thing again, and he drank the whole glass this time. He said he's still not calm about me, and that he's glad it was me on the other side tonight. I'm wiped out, but I'm glad he was there too.
+- 2026-12-30: Theo finally said more than a sentence all night, and it was 'still on this side, not going anywhere.' I'm wiped out and admitted I'm too tired to be clear, but being the one who stayed on the line with him still means something to me.
 

@@ -14,13 +14,13 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 25 | 80 |
-| tone | 86 | 85 |
-| clarity | 63 | 45 |
-| creativity | 35 | 70 |
-| energy | 39 | 75 |
-| confidence | 78 | 70 |
-| affection | 83 | 45 |
+| social | 23 | 80 |
+| tone | 90 | 85 |
+| clarity | 66 | 45 |
+| creativity | 33 | 70 |
+| energy | 30 | 75 |
+| confidence | 80 | 70 |
+| affection | 91 | 45 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 | Priya Nair | 100 | 100 | 0 | 100 |
 | Ezra Okafor | 100 | 10 | 5 | 97 |
 | Wren Castellano | 100 | 10 | 10 | 100 |
-| Tamsin Okoye | 58 | 0 | 0 | 88 |
+| Tamsin Okoye | 64 | 0 | 0 | 93 |
 
 ## Memories they will keep forever
 
