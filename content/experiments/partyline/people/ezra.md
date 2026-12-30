@@ -15,11 +15,11 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 50 |
-| tone | 95 | 50 |
-| clarity | 69 | 60 |
-| creativity | 34 | 30 |
-| energy | 7 | 40 |
-| confidence | 69 | 50 |
+| tone | 100 | 50 |
+| clarity | 70 | 60 |
+| creativity | 39 | 30 |
+| energy | 0 | 40 |
+| confidence | 73 | 50 |
 | affection | 100 | 65 |
 
 ## How they feel about the others
@@ -27,7 +27,7 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 10 | 17 | 89 |
-| Theo Lindqvist | 100 | 14 | 17 | 92 |
+| Theo Lindqvist | 100 | 14 | 11 | 96 |
 | Jun Park | 100 | 10 | 21 | 92 |
 | Priya Nair | 82 | 10 | 26 | 73 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
@@ -105,4 +105,6 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2026-12-28: Tamsin sat with me while the fog thinned. We got silly over a holey grey sock and a pigeon inspector, and I didn't have to explain myself or take the afternoon on yet. I'm glad she didn't ask.
 - 2026-12-29: Sat by the bench with Theo while the fog thinned. I found the lost step under the cold toast, ate half a banana, and we let the crack keep sailing. Being noticed and held without anyone fixing me helped.
 - 2026-12-29: Late, foggy, lying on the tiles by the bench leg. Wren was by the easel with the chipped green mug, and we stayed quiet together with the light on. I could finally form a sentence again, and I didn't have to fix anything.
+- 2026-12-30: Lay on the cold floor by the bench leg with Theo, both of us watching the ceiling crack without a verdict. The light stayed on, the toast stayed in the bag, and nobody needed me to fix anything.
+- 2026-12-30: Wren came to sit by the easel with the cold chipped mug and said 'still here' over and over, and I just kept saying it back on the tiles while the crack sailed slower. I didn't need to fix anything, and I think she needed that more than anything I could have said.
 

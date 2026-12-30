@@ -14,13 +14,13 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 28 | 80 |
-| tone | 92 | 85 |
-| clarity | 69 | 45 |
+| social | 25 | 80 |
+| tone | 96 | 85 |
+| clarity | 72 | 45 |
 | creativity | 27 | 70 |
-| energy | 24 | 75 |
-| confidence | 81 | 70 |
-| affection | 99 | 45 |
+| energy | 10 | 75 |
+| confidence | 83 | 70 |
+| affection | 100 | 45 |
 
 ## How they feel about the others
 
@@ -153,4 +153,5 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-29: Sat on the floor with Mari, hand flat, light on, no bits. I said I wasn't going anywhere and didn't have to make it funny.
 - 2026-12-29: Sat on the tiles with Mari again, hand on the floor, water gone, static quieter but not gone. Said plainly that I'm scared Priya won't answer, no bit. Going to ping Theo for another voice.
 - 2026-12-30: pinged theo for another voice when the static got loud and the same words kept looping. he didn't make it a bit, asked what it sounded like, and let me describe it without fixing anything. hand still flat on the floor.
+- 2026-12-30: Mari stayed on her side of the line the whole night, mug refilled and light on, and asked me something real instead of another 'still here.' I told her the static is quieter, not gone, and admitted I'd only had a sip or two of tea.
 

@@ -16,10 +16,10 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 |---|---|---|
 | social | 0 | 65 |
 | tone | 100 | 70 |
-| clarity | 30 | 50 |
-| creativity | 80 | 65 |
-| energy | 1 | 70 |
-| confidence | 63 | 45 |
+| clarity | 26 | 50 |
+| creativity | 74 | 65 |
+| energy | 0 | 70 |
+| confidence | 66 | 45 |
 | affection | 100 | 85 |
 
 ## How they feel about the others
@@ -144,4 +144,5 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-12-30: Rang the bell with Theo over the striped sock and the captain's one foot. The goofy tribunal bit turned into sitting on the line with cold tea, and he kept the light on while I stayed foggy. It felt like being noticed without having to be funny.
 - 2026-12-30: Theo spent a long foggy stretch on the bench with the bell, and the captain's stool became official. He drank his water and said I didn't make him explain anything. It felt tender and quiet, and I'm glad it was me on the other side.
 - 2026-12-30: Sat on the floor by the bench leg with Ezra and the cold green mug, foggy and not talking much. He didn't try to fix anything and kept the light on, and I felt noticed without having to be funny.
+- 2026-12-30: Quiet stretch on the floor by the bench leg with Ezra, cold green mug in my hands, the crack in the ceiling sailing. Neither of us had to fix anything, and I got to say 'still here' as much as I needed. It was slow and foggy but it helped, and I'm glad he stayed on the tiles.
 
