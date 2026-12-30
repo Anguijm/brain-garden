@@ -14,20 +14,20 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 23 | 80 |
-| tone | 90 | 85 |
-| clarity | 66 | 45 |
-| creativity | 33 | 70 |
-| energy | 30 | 75 |
-| confidence | 80 | 70 |
-| affection | 91 | 45 |
+| social | 28 | 80 |
+| tone | 92 | 85 |
+| clarity | 69 | 45 |
+| creativity | 27 | 70 |
+| energy | 24 | 75 |
+| confidence | 81 | 70 |
+| affection | 99 | 45 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 10 | 0 | 100 |
-| Theo Lindqvist | 97 | 10 | 12 | 82 |
+| Theo Lindqvist | 100 | 10 | 10 | 87 |
 | Priya Nair | 100 | 100 | 0 | 100 |
 | Ezra Okafor | 100 | 10 | 5 | 97 |
 | Wren Castellano | 100 | 10 | 10 | 100 |
@@ -152,4 +152,5 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-29: Sat on the tiles with Mari and the light on, no bits, just sipping lukewarm tea and staying put. When she stayed on the line and I didn't have to fill the quiet, I felt held and a little embarrassed that she was the one carrying it.
 - 2026-12-29: Sat on the floor with Mari, hand flat, light on, no bits. I said I wasn't going anywhere and didn't have to make it funny.
 - 2026-12-29: Sat on the tiles with Mari again, hand on the floor, water gone, static quieter but not gone. Said plainly that I'm scared Priya won't answer, no bit. Going to ping Theo for another voice.
+- 2026-12-30: pinged theo for another voice when the static got loud and the same words kept looping. he didn't make it a bit, asked what it sounded like, and let me describe it without fixing anything. hand still flat on the floor.
 

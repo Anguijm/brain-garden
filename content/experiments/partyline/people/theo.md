@@ -14,20 +14,20 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 2 | 35 |
-| tone | 87 | 30 |
-| clarity | 49 | 80 |
-| creativity | 71 | 60 |
-| energy | 15 | 45 |
-| confidence | 57 | 35 |
-| affection | 96 | 60 |
+| social | 6 | 35 |
+| tone | 100 | 30 |
+| clarity | 42 | 80 |
+| creativity | 73 | 60 |
+| energy | 0 | 45 |
+| confidence | 61 | 35 |
+| affection | 100 | 60 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 100 | 0 | 100 |
-| Jun Park | 94 | 10 | 17 | 80 |
+| Jun Park | 100 | 10 | 14 | 86 |
 | Priya Nair | 78 | 10 | 27 | 69 |
 | Ezra Okafor | 100 | 10 | 7 | 95 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
@@ -164,4 +164,6 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-29: mari went quiet and i kept the light on from my side. she thanked me for being on the other side, and i told her to go lie down. still foggy and not calm about her, but it was steady, and it was her.
 - 2026-12-30: Bell bit with Wren, then a quiet stretch on the bench while she drank water and got ready for bed. The captain got one foot out of the doorway, the threshold ruling is provisional, and I kept the light on and didn't fill the room.
 - 2026-12-30: mari said i was enough sitting in the dark with the light on, and i finally said something true instead of a bit. i fumbled the first line, but she let it land, and i'm glad it was her.
+- 2026-12-30: Wren and I did the bell and stool bit until it wound down into a quiet stretch on the bench with the light on. I drank water, didn't chase the thing I came in for, and told her I was glad it was her.
+- 2026-12-30: jun came in with no bit, said the static was looping on the same few words, and asked me to stay. i couldn't fix it, so i just kept the light on and asked what the loop sounded like. they had one thing they were sure of, a flat hand on the floor, and i stayed with that.
 

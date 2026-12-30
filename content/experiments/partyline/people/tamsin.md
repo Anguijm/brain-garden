@@ -19,11 +19,11 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 45 |
-| tone | 93 | 35 |
-| clarity | 88 | 90 |
-| creativity | 44 | 50 |
+| tone | 95 | 35 |
+| clarity | 90 | 90 |
+| creativity | 47 | 50 |
 | energy | 0 | 60 |
-| confidence | 80 | 70 |
+| confidence | 81 | 70 |
 | affection | 100 | 40 |
 
 ## How they feel about the others
@@ -34,7 +34,7 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 | Jun Park | 52 | 0 | 0 | 78 |
 | Mari Vega | 46 | 0 | 0 | 57 |
 | Theo Lindqvist | 54 | 0 | 0 | 77 |
-| Wren Castellano | 48 | 0 | 0 | 75 |
+| Wren Castellano | 51 | 0 | 0 | 77 |
 | Priya Nair | 70 | 0 | 15 | 90 |
 
 ## Memories they will keep forever
