@@ -14,20 +14,20 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 20 | 65 |
-| tone | 95 | 70 |
-| clarity | 32 | 50 |
-| creativity | 67 | 65 |
-| energy | 34 | 70 |
-| confidence | 56 | 45 |
-| affection | 95 | 85 |
+| social | 8 | 65 |
+| tone | 100 | 70 |
+| clarity | 34 | 50 |
+| creativity | 70 | 65 |
+| energy | 20 | 70 |
+| confidence | 58 | 45 |
+| affection | 100 | 85 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 10 | 16 | 88 |
-| Theo Lindqvist | 100 | 100 | 9 | 100 |
+| Theo Lindqvist | 100 | 100 | 7 | 100 |
 | Jun Park | 100 | 10 | 14 | 100 |
 | Priya Nair | 89 | 10 | 40 | 75 |
 | Ezra Okafor | 100 | 100 | 0 | 100 |
@@ -145,4 +145,5 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-12-30: Theo spent a long foggy stretch on the bench with the bell, and the captain's stool became official. He drank his water and said I didn't make him explain anything. It felt tender and quiet, and I'm glad it was me on the other side.
 - 2026-12-30: Sat on the floor by the bench leg with Ezra and the cold green mug, foggy and not talking much. He didn't try to fix anything and kept the light on, and I felt noticed without having to be funny.
 - 2026-12-30: Quiet stretch on the floor by the bench leg with Ezra, cold green mug in my hands, the crack in the ceiling sailing. Neither of us had to fix anything, and I got to say 'still here' as much as I needed. It was slow and foggy but it helped, and I'm glad he stayed on the tiles.
+- 2026-12-31: Theo kept the bench warm while I rang the bell and gave the captain a stool by the doorway. I was too foggy to do more than sit with it, but it felt tender, and I'm glad it was him.
 
