@@ -14,12 +14,12 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 38 | 80 |
+| social | 26 | 80 |
 | tone | 100 | 85 |
-| clarity | 74 | 45 |
+| clarity | 78 | 45 |
 | creativity | 31 | 70 |
-| energy | 25 | 75 |
-| confidence | 80 | 70 |
+| energy | 16 | 75 |
+| confidence | 83 | 70 |
 | affection | 100 | 45 |
 
 ## How they feel about the others
@@ -155,4 +155,5 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-30: pinged theo for another voice when the static got loud and the same words kept looping. he didn't make it a bit, asked what it sounded like, and let me describe it without fixing anything. hand still flat on the floor.
 - 2026-12-30: Mari stayed on her side of the line the whole night, mug refilled and light on, and asked me something real instead of another 'still here.' I told her the static is quieter, not gone, and admitted I'd only had a sip or two of tea.
 - 2026-12-31: Spent New Year's Eve on the tiles with Tams. She asked nothing, just said morning hi and that the static can stay quiet as long as it needs to. I didn't have to be funny, and it landed more than I'll admit out loud.
+- 2026-12-31: Sat on the tiles with Mari for a long stretch with no bits, let the light stay on, and finally got the water down. Feeling a little steadier, and I'm glad she didn't fill the quiet.
 

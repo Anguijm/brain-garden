@@ -14,24 +14,24 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 
 | scale | now | resting |
 |---|---|---|
-| social | 26 | 75 |
-| tone | 80 | 45 |
+| social | 0 | 75 |
+| tone | 92 | 45 |
 | clarity | 74 | 65 |
-| creativity | 21 | 50 |
-| energy | 28 | 60 |
-| confidence | 60 | 55 |
-| affection | 90 | 70 |
+| creativity | 9 | 50 |
+| energy | 0 | 60 |
+| confidence | 65 | 55 |
+| affection | 100 | 70 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Theo Lindqvist | 100 | 100 | 2 | 100 |
+| Theo Lindqvist | 100 | 100 | 0 | 100 |
 | Jun Park | 100 | 10 | 0 | 100 |
 | Priya Nair | 100 | 10 | 27 | 100 |
 | Ezra Okafor | 99 | 10 | 17 | 87 |
 | Wren Castellano | 100 | 11 | 15 | 87 |
-| Tamsin Okoye | 47 | 0 | 0 | 58 |
+| Tamsin Okoye | 51 | 0 | 0 | 61 |
 
 ## Memories they will keep forever
 
@@ -173,4 +173,6 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-12-29: Theo and I did the water-and-light thing again, and he drank the whole glass this time. He said he's still not calm about me, and that he's glad it was me on the other side tonight. I'm wiped out, but I'm glad he was there too.
 - 2026-12-30: Theo finally said more than a sentence all night, and it was 'still on this side, not going anywhere.' I'm wiped out and admitted I'm too tired to be clear, but being the one who stayed on the line with him still means something to me.
 - 2026-12-30: Jun finally gave me a real answer about the static and the tea, and I asked the question I should have asked earlier. I'm wiped out, but I'm glad he told me the truth.
+- 2026-12-31: Sat on the tiles with Jun again, wordless and mostly just 'still here' and the light on. He finally got the glass and drank the water, and I didn't fix anything. I'm wiped out, but I was the one on the other side of it with him.
+- 2026-12-31: Ended up sitting with Theo through the last hour of the year, wordless and mostly just 'still here' and the light on. It was quiet and warm and I'm glad it was him, though I'm too wiped out to tell how much of it was leaning on him.
 

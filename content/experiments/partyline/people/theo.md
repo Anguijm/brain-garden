@@ -14,12 +14,12 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 5 | 35 |
-| tone | 89 | 30 |
-| clarity | 54 | 80 |
-| creativity | 72 | 60 |
-| energy | 12 | 45 |
-| confidence | 53 | 35 |
+| social | 0 | 35 |
+| tone | 97 | 30 |
+| clarity | 53 | 80 |
+| creativity | 75 | 60 |
+| energy | 0 | 45 |
+| confidence | 58 | 35 |
 | affection | 100 | 60 |
 
 ## How they feel about the others
@@ -31,7 +31,7 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 | Priya Nair | 78 | 10 | 27 | 69 |
 | Ezra Okafor | 100 | 10 | 5 | 98 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 67 | 0 | 0 | 95 |
+| Tamsin Okoye | 72 | 0 | 0 | 99 |
 
 ## Memories they will keep forever
 
@@ -167,4 +167,5 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-30: Wren and I did the bell and stool bit until it wound down into a quiet stretch on the bench with the light on. I drank water, didn't chase the thing I came in for, and told her I was glad it was her.
 - 2026-12-30: jun came in with no bit, said the static was looping on the same few words, and asked me to stay. i couldn't fix it, so i just kept the light on and asked what the loop sounded like. they had one thing they were sure of, a flat hand on the floor, and i stayed with that.
 - 2026-12-31: Wren and I kept the bell and the captain going until we'd looped on 'still here' a few times too many. She asked to let the light down and go finish her tea, and I said okay. The fog's thinner, not gone, and I'm glad it was her on the bench.
+- 2026-12-31: New year's eve with mari on the line. We sat on the same side with cold mugs and kept saying 'still here' until it was midnight. She said she was glad it was me, and I said it back. I stayed quiet and kept the light on, and it was steady.
 

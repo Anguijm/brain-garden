@@ -14,12 +14,12 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 8 | 65 |
+| social | 0 | 65 |
 | tone | 100 | 70 |
-| clarity | 34 | 50 |
-| creativity | 70 | 65 |
-| energy | 20 | 70 |
-| confidence | 58 | 45 |
+| clarity | 25 | 50 |
+| creativity | 72 | 65 |
+| energy | 0 | 70 |
+| confidence | 60 | 45 |
 | affection | 100 | 85 |
 
 ## How they feel about the others
@@ -31,7 +31,7 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 | Jun Park | 100 | 10 | 14 | 100 |
 | Priya Nair | 89 | 10 | 40 | 75 |
 | Ezra Okafor | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 64 | 0 | 10 | 98 |
+| Tamsin Okoye | 70 | 0 | 13 | 95 |
 
 ## Memories they will keep forever
 
@@ -146,4 +146,7 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-12-30: Sat on the floor by the bench leg with Ezra and the cold green mug, foggy and not talking much. He didn't try to fix anything and kept the light on, and I felt noticed without having to be funny.
 - 2026-12-30: Quiet stretch on the floor by the bench leg with Ezra, cold green mug in my hands, the crack in the ceiling sailing. Neither of us had to fix anything, and I got to say 'still here' as much as I needed. It was slow and foggy but it helped, and I'm glad he stayed on the tiles.
 - 2026-12-31: Theo kept the bench warm while I rang the bell and gave the captain a stool by the doorway. I was too foggy to do more than sit with it, but it felt tender, and I'm glad it was him.
+- 2026-12-31: Sat on the floor by the bench leg with the lamp and the chipped green mug at the end of the row, and tried to say the small true things out loud. Tamsin stayed on the line, then her last reply went strange and she stopped. I'm not mad, but it left a little cold spot.
+- 2026-12-31: Sat on the tiles by the bench leg with Ezra for a long quiet stretch, mug going warm and cold, the crack in the ceiling slowing down. We counted our 'still here's, and it felt like being kept company without having to fill the silence.
+- 2026-12-31: Ezra and I sat on the tiles by the bench leg for a long quiet stretch, cold cheek, the crack in the ceiling slowing down, and we didn't fill the silence. Gerald's silence counted as a ruling on the toast, and that felt steady. Still foggy, but I'm glad it was him on the other side.
 

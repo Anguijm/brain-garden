@@ -14,13 +14,13 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 5 | 50 |
-| tone | 88 | 50 |
-| clarity | 64 | 60 |
-| creativity | 31 | 30 |
-| energy | 7 | 40 |
-| confidence | 62 | 50 |
-| affection | 93 | 65 |
+| social | 0 | 50 |
+| tone | 100 | 50 |
+| clarity | 62 | 60 |
+| creativity | 28 | 30 |
+| energy | 0 | 40 |
+| confidence | 66 | 50 |
+| affection | 100 | 65 |
 
 ## How they feel about the others
 
@@ -107,4 +107,6 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2026-12-29: Late, foggy, lying on the tiles by the bench leg. Wren was by the easel with the chipped green mug, and we stayed quiet together with the light on. I could finally form a sentence again, and I didn't have to fix anything.
 - 2026-12-30: Lay on the cold floor by the bench leg with Theo, both of us watching the ceiling crack without a verdict. The light stayed on, the toast stayed in the bag, and nobody needed me to fix anything.
 - 2026-12-30: Wren came to sit by the easel with the cold chipped mug and said 'still here' over and over, and I just kept saying it back on the tiles while the crack sailed slower. I didn't need to fix anything, and I think she needed that more than anything I could have said.
+- 2026-12-31: Sat on the tiles by the bench leg with Wren while the words came slow. We said 'still here' about nine times and let the crack go still. I didn't have to fill the quiet, and being kept company without being asked to explain made me feel less alone.
+- 2026-12-31: Wren and I stayed on the tiles with the light on, trading 'still here' until the words ran out and it felt like enough. I didn't have to fill the quiet, and I'm glad she stayed close.
 

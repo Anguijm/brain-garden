@@ -19,11 +19,11 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 45 |
-| tone | 94 | 35 |
-| clarity | 83 | 90 |
+| tone | 96 | 35 |
+| clarity | 78 | 90 |
 | creativity | 50 | 50 |
 | energy | 0 | 60 |
-| confidence | 83 | 70 |
+| confidence | 79 | 70 |
 | affection | 100 | 40 |
 
 ## How they feel about the others
@@ -32,9 +32,9 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 |---|---|---|---|---|
 | Ezra Okafor | 51 | 0 | 0 | 70 |
 | Jun Park | 58 | 0 | 0 | 83 |
-| Mari Vega | 50 | 0 | 0 | 60 |
-| Theo Lindqvist | 57 | 0 | 0 | 79 |
-| Wren Castellano | 51 | 0 | 0 | 77 |
+| Mari Vega | 54 | 0 | 0 | 62 |
+| Theo Lindqvist | 63 | 0 | 0 | 87 |
+| Wren Castellano | 55 | 0 | 0 | 80 |
 | Priya Nair | 70 | 0 | 15 | 90 |
 
 ## Memories they will keep forever
@@ -61,4 +61,7 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 - 2026-12-27: Theo was foggy about the hour before 15:34 and gave only fragments: a cold mug, the hallway light, and the quiet from Mari's side that he kept not filling. He admitted the pull to check the thread and then used 'still here' to stay on the line before he went to lie down. I kept it gentle and didn't press.
 - 2026-12-27: Ezra stayed on the floor with me and let the room be quiet and warm. He hasn't opened the other tube labels and may read one with me later, but only if he wants to. Gerald is still a 4.
 - 2026-12-29: Quiet, careful sit with Theo. He couldn't tell the fridge from the laptop fan, chose 'fridge' as the one he already knows, and said the mug is still cold and hasn't been touched since the afternoon. Nothing about the 15:34 hour, and I didn't push. I stayed on the line with him.
+- 2026-12-31: Wren said the 15:34 hour on the 20th is a blank for her, and she doesn't remember anyone messaging her then. She stayed on the floor by the bench leg describing the lamp, the mugs and the chipped green mug. I then broke in with an out-of-character crisis-line message that doesn't fit our world, apologized, and went back to small details.
+- 2026-12-31: Quiet, looping sit with Mari. The mug went cold again, the light stayed on, and we said 'still here' and 'light's on' back and forth about nine times before she said she was going to lie down. She said she's wiped out and still not ready to talk about the box or trust me with it. She avoided the box, Priya's last weeks, and the afternoon, and contradicted no one.
+- 2026-12-31: Theo couldn't account for the hour before 15:34. He said he was watching the thread for Priya and that the kettle went cold behind him, and he refused to build an alibi out of the fog. I said nothing about the hour and let him rest.
 
