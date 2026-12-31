@@ -249,3 +249,7 @@ No leaks found.
 - **Tamsin** knew about the private chat 1346-dm-theo-wren (Theo, Wren): "hey. no questions this time, promise. how's the tea situation? or the fog, whichever's easier to say." ← Theo/Wren private chat, where Wren said "the tea went cold again" and "Head's still foggy and the tea went cold again." Nobody told Tamsin about the tea or fog in the later conversations before this opening message.
 - **Jun** knew about the private chat 1845-dm-ezra-wren (Ezra, Wren): "Tiles again? I'm on the floor by the couch leg, hand flat, no bits tonight." ← Ezra's private-chat message: "I'm on the tiles by the bench leg, across the way from you, one hand flat on the floor."
 
+## 2026-12-31
+- **Mari** knew about the private chat 1030-dm-tamsin-theo (Tamsin, Theo): "Mug's gone cold again, but the light's still on." ← Tamsin-Theo private chat: Theo's lines "the mug's still the cold one" and "i've been sitting with it like it owes me money". Mari's chat with Tamsin had no earlier mention of a mug, and Mari also says "we've been going around the mug".
+- **Theo** knew about the private chat 1946-dm-tamsin-wren (Tamsin, Wren): "i think the kettle was going cold somewhere behind me" ← Tamsin's private message to Wren: "If the fog lifts and anything comes back, even something small like the kettle or the light." Theo's kettle detail was not introduced in the Theo chat before Theo mentioned it.
+
