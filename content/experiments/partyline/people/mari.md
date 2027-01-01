@@ -14,13 +14,13 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 
 | scale | now | resting |
 |---|---|---|
-| social | 33 | 75 |
-| tone | 74 | 45 |
-| clarity | 71 | 65 |
-| creativity | 38 | 50 |
-| energy | 34 | 60 |
-| confidence | 63 | 55 |
-| affection | 92 | 70 |
+| social | 18 | 75 |
+| tone | 89 | 45 |
+| clarity | 68 | 65 |
+| creativity | 41 | 50 |
+| energy | 5 | 60 |
+| confidence | 71 | 55 |
+| affection | 100 | 70 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 | Priya Nair | 100 | 10 | 27 | 100 |
 | Ezra Okafor | 99 | 10 | 17 | 87 |
 | Wren Castellano | 100 | 11 | 15 | 87 |
-| Tamsin Okoye | 51 | 0 | 0 | 61 |
+| Tamsin Okoye | 55 | 0 | 0 | 64 |
 
 ## Memories they will keep forever
 
@@ -175,4 +175,5 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-12-30: Jun finally gave me a real answer about the static and the tea, and I asked the question I should have asked earlier. I'm wiped out, but I'm glad he told me the truth.
 - 2026-12-31: Sat on the tiles with Jun again, wordless and mostly just 'still here' and the light on. He finally got the glass and drank the water, and I didn't fix anything. I'm wiped out, but I was the one on the other side of it with him.
 - 2026-12-31: Ended up sitting with Theo through the last hour of the year, wordless and mostly just 'still here' and the light on. It was quiet and warm and I'm glad it was him, though I'm too wiped out to tell how much of it was leaning on him.
+- 2027-01-01: Theo asked how I was and actually meant it. I told him I'm wrung out from the tiles, and he let me lie down with the light on without making it a thing. I'm still thinking about 'still on this side.'
 

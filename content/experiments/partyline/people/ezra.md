@@ -15,11 +15,11 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 50 |
-| tone | 95 | 50 |
-| clarity | 70 | 60 |
+| tone | 100 | 50 |
+| clarity | 76 | 60 |
 | creativity | 24 | 30 |
-| energy | 7 | 40 |
-| confidence | 64 | 50 |
+| energy | 0 | 40 |
+| confidence | 68 | 50 |
 | affection | 100 | 65 |
 
 ## How they feel about the others
@@ -111,4 +111,6 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2026-12-31: Wren and I stayed on the tiles with the light on, trading 'still here' until the words ran out and it felt like enough. I didn't have to fill the quiet, and I'm glad she stayed close.
 - 2027-01-01: Wren's head was still foggy, so we just sat on the tiles by the bench leg. I saved her a spot and she came over with the tea. No clever lines were needed, and sitting next to her was enough.
 - 2027-01-01: Tamsin sat with me on the cold tiles while the fog thinned. We hummed the three notes wrong together, and I didn't have to explain anything. My voice is coming back a little.
+- 2027-01-01: Sat on the tiles by the bench leg with Wren, shoulders touching, mug warm in both hands, and we didn't need words. The fog softened a little, and I'm glad it was her on this side of the line.
+- 2027-01-01: Sat on the tiles with Wren, shoulders on the wood, trading 'still here' while the fog softened. We looped on Gerald's ruling and then let it go, and I didn't have to fix anything.
 

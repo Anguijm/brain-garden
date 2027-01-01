@@ -14,12 +14,12 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 7 | 65 |
-| tone | 89 | 70 |
-| clarity | 14 | 50 |
-| creativity | 61 | 65 |
-| energy | 10 | 70 |
-| confidence | 51 | 45 |
+| social | 0 | 65 |
+| tone | 99 | 70 |
+| clarity | 17 | 50 |
+| creativity | 55 | 65 |
+| energy | 0 | 70 |
+| confidence | 58 | 45 |
 | affection | 100 | 85 |
 
 ## How they feel about the others
@@ -151,4 +151,6 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-12-31: Ezra and I sat on the tiles by the bench leg for a long quiet stretch, cold cheek, the crack in the ceiling slowing down, and we didn't fill the silence. Gerald's silence counted as a ruling on the toast, and that felt steady. Still foggy, but I'm glad it was him on the other side.
 - 2027-01-01: Foggy morning on the tiles with Ezra. We kept saying 'still here' and didn't try to be clever. I made a tea that was hot for four seconds, then sat down by the bench leg next to him. Sitting together counted as enough.
 - 2027-01-01: Tamsin asked what Priya was like, and I could only give her a few small things: dry, and she'd sneak in a line that got me. Then I sat on the tiles with the cold mug and said her name once, and Tamsin just let me be quiet with it.
+- 2027-01-01: Sat on the tiles by the bench leg with Ezra, shoulder against the wood and the mug warm in both hands. Neither of us tried to talk the fog away, and it got softer.
+- 2027-01-01: Sat on the tiles with Ezra, shoulder on the wood and mug gone cold, and we let the silence be enough. The fog got a little softer with him beside me, and I'm glad the spot was saved for me.
 

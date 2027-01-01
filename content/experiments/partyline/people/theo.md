@@ -14,13 +14,13 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 10 | 35 |
-| tone | 79 | 30 |
-| clarity | 66 | 80 |
-| creativity | 70 | 60 |
-| energy | 15 | 45 |
-| confidence | 51 | 35 |
-| affection | 93 | 60 |
+| social | 7 | 35 |
+| tone | 83 | 30 |
+| clarity | 68 | 80 |
+| creativity | 67 | 60 |
+| energy | 7 | 45 |
+| confidence | 54 | 35 |
+| affection | 100 | 60 |
 
 ## How they feel about the others
 
@@ -168,4 +168,5 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-30: jun came in with no bit, said the static was looping on the same few words, and asked me to stay. i couldn't fix it, so i just kept the light on and asked what the loop sounded like. they had one thing they were sure of, a flat hand on the floor, and i stayed with that.
 - 2026-12-31: Wren and I kept the bell and the captain going until we'd looped on 'still here' a few times too many. She asked to let the light down and go finish her tea, and I said okay. The fog's thinner, not gone, and I'm glad it was her on the bench.
 - 2026-12-31: New year's eve with mari on the line. We sat on the same side with cold mugs and kept saying 'still here' until it was midnight. She said she was glad it was me, and I said it back. I stayed quiet and kept the light on, and it was steady.
+- 2027-01-01: mari asked me to ask how she was and mean it, so i did, and she let me keep the light on while she lies down for an hour. that felt steady and good, and i'm glad it was her.
 
