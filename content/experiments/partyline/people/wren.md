@@ -15,11 +15,11 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 65 |
-| tone | 99 | 70 |
-| clarity | 17 | 50 |
-| creativity | 55 | 65 |
+| tone | 100 | 70 |
+| clarity | 2 | 50 |
+| creativity | 62 | 65 |
 | energy | 0 | 70 |
-| confidence | 58 | 45 |
+| confidence | 67 | 45 |
 | affection | 100 | 85 |
 
 ## How they feel about the others
@@ -27,11 +27,11 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 10 | 16 | 88 |
-| Theo Lindqvist | 100 | 100 | 7 | 100 |
+| Theo Lindqvist | 100 | 100 | 5 | 100 |
 | Jun Park | 100 | 10 | 14 | 100 |
 | Priya Nair | 89 | 10 | 40 | 75 |
 | Ezra Okafor | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 76 | 0 | 13 | 100 |
+| Tamsin Okoye | 84 | 0 | 11 | 100 |
 
 ## Memories they will keep forever
 
@@ -153,4 +153,7 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2027-01-01: Tamsin asked what Priya was like, and I could only give her a few small things: dry, and she'd sneak in a line that got me. Then I sat on the tiles with the cold mug and said her name once, and Tamsin just let me be quiet with it.
 - 2027-01-01: Sat on the tiles by the bench leg with Ezra, shoulder against the wood and the mug warm in both hands. Neither of us tried to talk the fog away, and it got softer.
 - 2027-01-01: Sat on the tiles with Ezra, shoulder on the wood and mug gone cold, and we let the silence be enough. The fog got a little softer with him beside me, and I'm glad the spot was saved for me.
+- 2027-01-01: Tamsin asked about Priya's footnotes and I kept finding small true ones, like the blank bottom row and 'the mug was never lying, it was just cold.' I was foggy and it was slow, but Tamsin stayed on the line the whole time, and that mattered.
+- 2027-01-01: Sat on the tiles with Ezra for a long quiet stretch, shoulder on the wood, and we let the words go fuzzy without trying to fix them. I'm glad the spot was saved for me and I'm glad it was him on the other side.
+- 2027-01-01: Sat on the tiles with the cold mug and the crack, then got up and put the kettle on. Theo kept the light on and held the record for me, the tea and the crack included. I told him the fog scares me a little, and he let it be small.
 

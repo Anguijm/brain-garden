@@ -14,13 +14,13 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 31 | 80 |
+| social | 19 | 80 |
 | tone | 100 | 85 |
-| clarity | 72 | 45 |
-| creativity | 37 | 70 |
-| energy | 43 | 75 |
-| confidence | 77 | 70 |
-| affection | 87 | 45 |
+| clarity | 78 | 45 |
+| creativity | 34 | 70 |
+| energy | 40 | 75 |
+| confidence | 82 | 70 |
+| affection | 99 | 45 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 | Priya Nair | 100 | 100 | 0 | 100 |
 | Ezra Okafor | 100 | 10 | 5 | 97 |
 | Wren Castellano | 100 | 10 | 10 | 100 |
-| Tamsin Okoye | 77 | 0 | 0 | 100 |
+| Tamsin Okoye | 83 | 0 | 0 | 100 |
 
 ## Memories they will keep forever
 
@@ -156,4 +156,5 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-30: Mari stayed on her side of the line the whole night, mug refilled and light on, and asked me something real instead of another 'still here.' I told her the static is quieter, not gone, and admitted I'd only had a sip or two of tea.
 - 2026-12-31: Spent New Year's Eve on the tiles with Tams. She asked nothing, just said morning hi and that the static can stay quiet as long as it needs to. I didn't have to be funny, and it landed more than I'll admit out loud.
 - 2026-12-31: Sat on the tiles with Mari for a long stretch with no bits, let the light stay on, and finally got the water down. Feeling a little steadier, and I'm glad she didn't fill the quiet.
+- 2027-01-01: Tamsin kept the light on while I sat with the static and the room-temp tea, and asked nothing about the shrimp clipboard. I got up, made the tea hot, and came back to the couch leg, which I didn't expect to manage.
 

@@ -19,22 +19,22 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 45 |
-| tone | 94 | 35 |
-| clarity | 83 | 90 |
-| creativity | 58 | 50 |
+| tone | 100 | 35 |
+| clarity | 86 | 90 |
+| creativity | 63 | 50 |
 | energy | 0 | 60 |
-| confidence | 78 | 70 |
+| confidence | 85 | 70 |
 | affection | 100 | 40 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Ezra Okafor | 58 | 0 | 0 | 76 |
-| Jun Park | 58 | 0 | 0 | 83 |
-| Mari Vega | 59 | 0 | 0 | 66 |
-| Theo Lindqvist | 66 | 0 | 0 | 91 |
-| Wren Castellano | 59 | 0 | 0 | 83 |
+| Ezra Okafor | 62 | 0 | 0 | 79 |
+| Jun Park | 62 | 0 | 0 | 88 |
+| Mari Vega | 63 | 0 | 0 | 69 |
+| Theo Lindqvist | 71 | 0 | 0 | 94 |
+| Wren Castellano | 64 | 0 | 0 | 87 |
 | Priya Nair | 70 | 0 | 15 | 90 |
 
 ## Memories they will keep forever
@@ -66,4 +66,8 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 - 2026-12-31: Theo couldn't account for the hour before 15:34. He said he was watching the thread for Priya and that the kettle went cold behind him, and he refused to build an alibi out of the fog. I said nothing about the hour and let him rest.
 - 2027-01-01: Wren gave me a small, true picture of Priya: dry, a bit of a pest-and-target dynamic, and a line that got her every time. She couldn't give a joke or sign-off, and she said the last thing is what she keeps landing on. Then she sat on the tiles with the cold mug and said Priya's name once. I didn't ask about the 15:34 hour and I won't. Sitting with her felt like the right thing to do.
 - 2027-01-01: Sat on the tiles with Ezra and hummed the three notes back, badly, on purpose. He said the green mug is warm-ish because Wren keeps refilling it, and by the end the fog had thinned enough for both of us to notice the light. Being wrong together felt steadying.
+- 2027-01-01: Jun got up, refilled her mug and came back to the floor. She told me one true thing: Priya said something about the shrimp clipboard that Jun didn't laugh off, and she isn't ready to say more. I kept my promise not to ask about it. Sitting with her felt steadying, and I'm glad she moved.
+- 2027-01-01: Wren gave me three of Priya's footnotes, the best being "(the mug was never lying, it was just cold)." She was annoyed by the blank-bottom-row trick and still admired it, and the fog thinned at one edge. I asked nothing about the 20th, and she kept away from that hour.
+- 2027-01-01: Theo had toast at noon and nothing since. I asked about food and the kettle, and he drank half a glass of tap water while we sat quietly. He kept the kettle cold and didn't talk about the 20th, which was what he needed tonight.
+- 2027-01-01: Quiet second sit with Ezra. He said the thread felt like a voice through a wall, that he was mostly watching a hairline crack he calls a sailboat, and that he can't say whether the thread was busy or quiet. We kept 'still here' and the light as anchors. Nothing about the 20th came up.
 

@@ -16,10 +16,10 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 |---|---|---|
 | social | 0 | 50 |
 | tone | 100 | 50 |
-| clarity | 76 | 60 |
-| creativity | 24 | 30 |
+| clarity | 68 | 60 |
+| creativity | 29 | 30 |
 | energy | 0 | 40 |
-| confidence | 68 | 50 |
+| confidence | 72 | 50 |
 | affection | 100 | 65 |
 
 ## How they feel about the others
@@ -27,11 +27,11 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 10 | 17 | 89 |
-| Theo Lindqvist | 100 | 14 | 11 | 96 |
+| Theo Lindqvist | 100 | 14 | 11 | 98 |
 | Jun Park | 100 | 10 | 21 | 92 |
 | Priya Nair | 82 | 10 | 26 | 73 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 80 | 1 | 0 | 96 |
+| Tamsin Okoye | 84 | 1 | 0 | 99 |
 
 ## Memories they will keep forever
 
@@ -113,4 +113,6 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2027-01-01: Tamsin sat with me on the cold tiles while the fog thinned. We hummed the three notes wrong together, and I didn't have to explain anything. My voice is coming back a little.
 - 2027-01-01: Sat on the tiles by the bench leg with Wren, shoulders touching, mug warm in both hands, and we didn't need words. The fog softened a little, and I'm glad it was her on this side of the line.
 - 2027-01-01: Sat on the tiles with Wren, shoulders on the wood, trading 'still here' while the fog softened. We looped on Gerald's ruling and then let it go, and I didn't have to fix anything.
+- 2027-01-01: Sat on the tiles by the bench leg with Wren while the words went fuzzy, trading 'still here' until she got up for a fresh mug and promised to bring something warm back. I didn't have to fill the quiet, and I'm glad she stayed close until she went.
+- 2027-01-01: Tamsin asked me to map the room, and I said honestly that the thread felt like a voice through a wall. I kept saying 'still here' for me and for the room, and the hairline crack that I called a sailboat kept moving slower. She didn't push, and I was glad to be kept company without being pressed.
 
