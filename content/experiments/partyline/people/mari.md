@@ -14,13 +14,13 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 
 | scale | now | resting |
 |---|---|---|
-| social | 16 | 75 |
-| tone | 93 | 45 |
-| clarity | 70 | 65 |
-| creativity | 46 | 50 |
-| energy | 0 | 60 |
-| confidence | 73 | 55 |
-| affection | 100 | 70 |
+| social | 26 | 75 |
+| tone | 78 | 45 |
+| clarity | 63 | 65 |
+| creativity | 40 | 50 |
+| energy | 31 | 60 |
+| confidence | 64 | 55 |
+| affection | 87 | 70 |
 
 ## How they feel about the others
 
@@ -176,4 +176,5 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-12-31: Sat on the tiles with Jun again, wordless and mostly just 'still here' and the light on. He finally got the glass and drank the water, and I didn't fix anything. I'm wiped out, but I was the one on the other side of it with him.
 - 2026-12-31: Ended up sitting with Theo through the last hour of the year, wordless and mostly just 'still here' and the light on. It was quiet and warm and I'm glad it was him, though I'm too wiped out to tell how much of it was leaning on him.
 - 2027-01-01: Theo asked how I was and actually meant it. I told him I'm wrung out from the tiles, and he let me lie down with the light on without making it a thing. I'm still thinking about 'still on this side.'
+- 2027-01-02: Jun stayed on the line at 2am with the static and cold tea, and I kept it to 'still here' and 'light's on' without trying to fix anything. I'm wiped out, but I was glad he wanted company.
 
