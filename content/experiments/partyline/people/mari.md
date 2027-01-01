@@ -14,10 +14,10 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 
 | scale | now | resting |
 |---|---|---|
-| social | 18 | 75 |
+| social | 33 | 75 |
 | tone | 74 | 45 |
 | clarity | 71 | 65 |
-| creativity | 23 | 50 |
+| creativity | 38 | 50 |
 | energy | 34 | 60 |
 | confidence | 63 | 55 |
 | affection | 92 | 70 |

@@ -14,13 +14,13 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 13 | 35 |
-| tone | 75 | 30 |
-| clarity | 60 | 80 |
+| social | 10 | 35 |
+| tone | 79 | 30 |
+| clarity | 66 | 80 |
 | creativity | 70 | 60 |
-| energy | 25 | 45 |
-| confidence | 53 | 35 |
-| affection | 85 | 60 |
+| energy | 15 | 45 |
+| confidence | 51 | 35 |
+| affection | 93 | 60 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 | Priya Nair | 78 | 10 | 27 | 69 |
 | Ezra Okafor | 100 | 10 | 5 | 98 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 72 | 0 | 0 | 99 |
+| Tamsin Okoye | 76 | 0 | 0 | 100 |
 
 ## Memories they will keep forever
 

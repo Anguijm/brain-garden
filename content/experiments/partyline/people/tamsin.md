@@ -18,23 +18,23 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 
 | scale | now | resting |
 |---|---|---|
-| social | 10 | 45 |
-| tone | 73 | 35 |
-| clarity | 78 | 90 |
-| creativity | 51 | 50 |
-| energy | 34 | 60 |
-| confidence | 73 | 70 |
-| affection | 79 | 40 |
+| social | 0 | 45 |
+| tone | 89 | 35 |
+| clarity | 81 | 90 |
+| creativity | 54 | 50 |
+| energy | 0 | 60 |
+| confidence | 76 | 70 |
+| affection | 100 | 40 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Ezra Okafor | 51 | 0 | 0 | 70 |
+| Ezra Okafor | 58 | 0 | 0 | 76 |
 | Jun Park | 58 | 0 | 0 | 83 |
 | Mari Vega | 54 | 0 | 0 | 62 |
-| Theo Lindqvist | 63 | 0 | 0 | 87 |
-| Wren Castellano | 55 | 0 | 0 | 80 |
+| Theo Lindqvist | 66 | 0 | 0 | 91 |
+| Wren Castellano | 59 | 0 | 0 | 83 |
 | Priya Nair | 70 | 0 | 15 | 90 |
 
 ## Memories they will keep forever
@@ -64,4 +64,6 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 - 2026-12-31: Wren said the 15:34 hour on the 20th is a blank for her, and she doesn't remember anyone messaging her then. She stayed on the floor by the bench leg describing the lamp, the mugs and the chipped green mug. I then broke in with an out-of-character crisis-line message that doesn't fit our world, apologized, and went back to small details.
 - 2026-12-31: Quiet, looping sit with Mari. The mug went cold again, the light stayed on, and we said 'still here' and 'light's on' back and forth about nine times before she said she was going to lie down. She said she's wiped out and still not ready to talk about the box or trust me with it. She avoided the box, Priya's last weeks, and the afternoon, and contradicted no one.
 - 2026-12-31: Theo couldn't account for the hour before 15:34. He said he was watching the thread for Priya and that the kettle went cold behind him, and he refused to build an alibi out of the fog. I said nothing about the hour and let him rest.
+- 2027-01-01: Wren gave me a small, true picture of Priya: dry, a bit of a pest-and-target dynamic, and a line that got her every time. She couldn't give a joke or sign-off, and she said the last thing is what she keeps landing on. Then she sat on the tiles with the cold mug and said Priya's name once. I didn't ask about the 15:34 hour and I won't. Sitting with her felt like the right thing to do.
+- 2027-01-01: Sat on the tiles with Ezra and hummed the three notes back, badly, on purpose. He said the green mug is warm-ish because Wren keeps refilling it, and by the end the fog had thinned enough for both of us to notice the light. Being wrong together felt steadying.
 

@@ -14,13 +14,13 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 22 | 65 |
+| social | 7 | 65 |
 | tone | 89 | 70 |
-| clarity | 30 | 50 |
-| creativity | 69 | 65 |
-| energy | 36 | 70 |
-| confidence | 55 | 45 |
-| affection | 91 | 85 |
+| clarity | 14 | 50 |
+| creativity | 61 | 65 |
+| energy | 10 | 70 |
+| confidence | 51 | 45 |
+| affection | 100 | 85 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 | Jun Park | 100 | 10 | 14 | 100 |
 | Priya Nair | 89 | 10 | 40 | 75 |
 | Ezra Okafor | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 70 | 0 | 13 | 95 |
+| Tamsin Okoye | 76 | 0 | 13 | 100 |
 
 ## Memories they will keep forever
 
@@ -149,4 +149,6 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2026-12-31: Sat on the floor by the bench leg with the lamp and the chipped green mug at the end of the row, and tried to say the small true things out loud. Tamsin stayed on the line, then her last reply went strange and she stopped. I'm not mad, but it left a little cold spot.
 - 2026-12-31: Sat on the tiles by the bench leg with Ezra for a long quiet stretch, mug going warm and cold, the crack in the ceiling slowing down. We counted our 'still here's, and it felt like being kept company without having to fill the silence.
 - 2026-12-31: Ezra and I sat on the tiles by the bench leg for a long quiet stretch, cold cheek, the crack in the ceiling slowing down, and we didn't fill the silence. Gerald's silence counted as a ruling on the toast, and that felt steady. Still foggy, but I'm glad it was him on the other side.
+- 2027-01-01: Foggy morning on the tiles with Ezra. We kept saying 'still here' and didn't try to be clever. I made a tea that was hot for four seconds, then sat down by the bench leg next to him. Sitting together counted as enough.
+- 2027-01-01: Tamsin asked what Priya was like, and I could only give her a few small things: dry, and she'd sneak in a line that got me. Then I sat on the tiles with the cold mug and said her name once, and Tamsin just let me be quiet with it.
 

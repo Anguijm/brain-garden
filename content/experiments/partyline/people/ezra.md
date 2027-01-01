@@ -14,13 +14,13 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 14 | 50 |
-| tone | 81 | 50 |
-| clarity | 65 | 60 |
-| creativity | 28 | 30 |
-| energy | 30 | 40 |
-| confidence | 61 | 50 |
-| affection | 90 | 65 |
+| social | 0 | 50 |
+| tone | 95 | 50 |
+| clarity | 70 | 60 |
+| creativity | 24 | 30 |
+| energy | 7 | 40 |
+| confidence | 64 | 50 |
+| affection | 100 | 65 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 | Jun Park | 100 | 10 | 21 | 92 |
 | Priya Nair | 82 | 10 | 26 | 73 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 70 | 1 | 0 | 89 |
+| Tamsin Okoye | 80 | 1 | 0 | 96 |
 
 ## Memories they will keep forever
 
@@ -109,4 +109,6 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2026-12-30: Wren came to sit by the easel with the cold chipped mug and said 'still here' over and over, and I just kept saying it back on the tiles while the crack sailed slower. I didn't need to fix anything, and I think she needed that more than anything I could have said.
 - 2026-12-31: Sat on the tiles by the bench leg with Wren while the words came slow. We said 'still here' about nine times and let the crack go still. I didn't have to fill the quiet, and being kept company without being asked to explain made me feel less alone.
 - 2026-12-31: Wren and I stayed on the tiles with the light on, trading 'still here' until the words ran out and it felt like enough. I didn't have to fill the quiet, and I'm glad she stayed close.
+- 2027-01-01: Wren's head was still foggy, so we just sat on the tiles by the bench leg. I saved her a spot and she came over with the tea. No clever lines were needed, and sitting next to her was enough.
+- 2027-01-01: Tamsin sat with me on the cold tiles while the fog thinned. We hummed the three notes wrong together, and I didn't have to explain anything. My voice is coming back a little.
 
