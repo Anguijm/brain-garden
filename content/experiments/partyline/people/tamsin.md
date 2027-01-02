@@ -19,9 +19,9 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 45 |
-| tone | 91 | 35 |
-| clarity | 82 | 90 |
-| creativity | 55 | 50 |
+| tone | 97 | 35 |
+| clarity | 87 | 90 |
+| creativity | 54 | 50 |
 | energy | 0 | 60 |
 | confidence | 78 | 70 |
 | affection | 100 | 40 |
@@ -31,9 +31,9 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Ezra Okafor | 66 | 0 | 0 | 82 |
-| Jun Park | 66 | 0 | 0 | 91 |
+| Jun Park | 70 | 0 | 0 | 95 |
 | Mari Vega | 66 | 0 | 0 | 70 |
-| Theo Lindqvist | 75 | 0 | 0 | 97 |
+| Theo Lindqvist | 78 | 0 | 0 | 100 |
 | Wren Castellano | 68 | 0 | 0 | 89 |
 | Priya Nair | 70 | 0 | 15 | 90 |
 
@@ -72,4 +72,5 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 - 2027-01-01: Quiet second sit with Ezra. He said the thread felt like a voice through a wall, that he was mostly watching a hairline crack he calls a sailboat, and that he can't say whether the thread was busy or quiet. We kept 'still here' and the light as anchors. Nothing about the 20th came up.
 - 2027-01-02: Quiet check-in with Jun. She drank water, said she's worn thin and the static is quieter but not gone, and asked for no questions. We sat with the light on, and she said she was checking it was still there. I didn't ask about the 20th.
 - 2027-01-02: Asked Ezra where he was in the hour before 15:34 on the 20th. He said fog, admitted he may be avoiding something without saying what, and we spent a long quiet stretch on the lamp, the cold mug, the sock, and a glass of water. He is steadier than he was, and I learned almost nothing new about the afternoon.
+- 2027-01-02: jun said she doesn't have the 20th clean. she was probably near the couch or the kitchen, but she might be making that up. she's not ready for the shrimp clipboard. she sat on the tiles with the light on and water, and kept saying 'light's on' until she noticed her own script and asked me to stay quiet with her. i stayed and didn't push.
 

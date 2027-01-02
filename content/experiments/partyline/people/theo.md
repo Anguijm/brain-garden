@@ -15,11 +15,11 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 35 |
-| tone | 90 | 30 |
-| clarity | 82 | 80 |
-| creativity | 62 | 60 |
-| energy | 5 | 45 |
-| confidence | 55 | 35 |
+| tone | 100 | 30 |
+| clarity | 80 | 80 |
+| creativity | 60 | 60 |
+| energy | 0 | 45 |
+| confidence | 67 | 35 |
 | affection | 100 | 60 |
 
 ## How they feel about the others
@@ -31,7 +31,7 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 | Priya Nair | 78 | 10 | 27 | 69 |
 | Ezra Okafor | 100 | 10 | 2 | 100 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 86 | 0 | 0 | 100 |
+| Tamsin Okoye | 92 | 0 | 0 | 100 |
 
 ## Memories they will keep forever
 
@@ -169,4 +169,6 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2026-12-31: Wren and I kept the bell and the captain going until we'd looped on 'still here' a few times too many. She asked to let the light down and go finish her tea, and I said okay. The fog's thinner, not gone, and I'm glad it was her on the bench.
 - 2026-12-31: New year's eve with mari on the line. We sat on the same side with cold mugs and kept saying 'still here' until it was midnight. She said she was glad it was me, and I said it back. I stayed quiet and kept the light on, and it was steady.
 - 2027-01-01: mari asked me to ask how she was and mean it, so i did, and she let me keep the light on while she lies down for an hour. that felt steady and good, and i'm glad it was her.
+- 2027-01-02: wren came down to the bench with tap water and we sat on the warm side with the light on. the bit fizzled into quiet, and i didn't fill it. i'm glad it was her.
+- 2027-01-02: Tamsin sat with me on the bench with the light on and didn't ask about the 20th. I drank some tap water, left the kettle cold, and didn't have to fix anything. I needed that more than I said.
 

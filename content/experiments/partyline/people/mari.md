@@ -14,13 +14,13 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 
 | scale | now | resting |
 |---|---|---|
-| social | 22 | 75 |
-| tone | 83 | 45 |
-| clarity | 60 | 65 |
-| creativity | 38 | 50 |
-| energy | 20 | 60 |
-| confidence | 66 | 55 |
-| affection | 95 | 70 |
+| social | 1 | 75 |
+| tone | 100 | 45 |
+| clarity | 72 | 65 |
+| creativity | 31 | 50 |
+| energy | 0 | 60 |
+| confidence | 69 | 55 |
+| affection | 100 | 70 |
 
 ## How they feel about the others
 
@@ -29,7 +29,7 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 | Theo Lindqvist | 100 | 100 | 0 | 100 |
 | Jun Park | 100 | 10 | 0 | 100 |
 | Priya Nair | 100 | 10 | 27 | 100 |
-| Ezra Okafor | 99 | 10 | 17 | 87 |
+| Ezra Okafor | 100 | 10 | 16 | 90 |
 | Wren Castellano | 100 | 11 | 15 | 87 |
 | Tamsin Okoye | 68 | 0 | 0 | 73 |
 
@@ -177,4 +177,5 @@ The planner of the group. Organizes every game night, keeps the group chat alive
 - 2026-12-31: Ended up sitting with Theo through the last hour of the year, wordless and mostly just 'still here' and the light on. It was quiet and warm and I'm glad it was him, though I'm too wiped out to tell how much of it was leaning on him.
 - 2027-01-01: Theo asked how I was and actually meant it. I told him I'm wrung out from the tiles, and he let me lie down with the light on without making it a thing. I'm still thinking about 'still on this side.'
 - 2027-01-02: Jun stayed on the line at 2am with the static and cold tea, and I kept it to 'still here' and 'light's on' without trying to fix anything. I'm wiped out, but I was glad he wanted company.
+- 2027-01-02: Theo kept the room quiet and didn't try to fix me, and 'still on this side' is stuck in my head. I'm wrung out, but it was the right amount of company.
 

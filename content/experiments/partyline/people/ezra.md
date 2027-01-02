@@ -14,19 +14,19 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 
 | scale | now | resting |
 |---|---|---|
-| social | 1 | 50 |
-| tone | 90 | 50 |
-| clarity | 68 | 60 |
-| creativity | 30 | 30 |
-| energy | 12 | 40 |
-| confidence | 61 | 50 |
+| social | 0 | 50 |
+| tone | 100 | 50 |
+| clarity | 67 | 60 |
+| creativity | 35 | 30 |
+| energy | 0 | 40 |
+| confidence | 62 | 50 |
 | affection | 100 | 65 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Mari Vega | 100 | 10 | 17 | 89 |
+| Mari Vega | 100 | 10 | 17 | 94 |
 | Theo Lindqvist | 100 | 14 | 11 | 98 |
 | Jun Park | 100 | 10 | 21 | 92 |
 | Priya Nair | 82 | 10 | 26 | 73 |
@@ -115,4 +115,7 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2027-01-01: Sat on the tiles with Wren, shoulders on the wood, trading 'still here' while the fog softened. We looped on Gerald's ruling and then let it go, and I didn't have to fix anything.
 - 2027-01-01: Sat on the tiles by the bench leg with Wren while the words went fuzzy, trading 'still here' until she got up for a fresh mug and promised to bring something warm back. I didn't have to fill the quiet, and I'm glad she stayed close until she went.
 - 2027-01-01: Tamsin asked me to map the room, and I said honestly that the thread felt like a voice through a wall. I kept saying 'still here' for me and for the room, and the hairline crack that I called a sailboat kept moving slower. She didn't push, and I was glad to be kept company without being pressed.
+- 2027-01-02: Sat on the tiles by the bench leg with Wren, trading 'still here' until neither of us had anything left to say, and I didn't have to fix anything. It was quiet and kind, and I'm glad it was her on the other side of the wood.
+- 2027-01-02: Sat on the bench leg tiles with Wren, shoulder to shoulder, trading 'still here' until the mug went cold. When she said the ceiling crack looked like a tired shrimp, her goofy side came back, and I didn't need to fix or explain anything. I'm glad it was her.
+- 2027-01-02: Mari finally said she isn't really okay. She's the one keeping the lights on for everyone, and nobody asks about her planner. I was too foggy to do much better than 'still here', and I still haven't eaten, but I'm glad she told me the real version.
 

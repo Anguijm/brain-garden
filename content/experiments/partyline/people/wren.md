@@ -14,12 +14,12 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 15 | 65 |
+| social | 0 | 65 |
 | tone | 100 | 70 |
-| clarity | 6 | 50 |
-| creativity | 61 | 65 |
-| energy | 23 | 70 |
-| confidence | 62 | 45 |
+| clarity | 0 | 50 |
+| creativity | 58 | 65 |
+| energy | 0 | 70 |
+| confidence | 69 | 45 |
 | affection | 100 | 85 |
 
 ## How they feel about the others
@@ -27,7 +27,7 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 10 | 16 | 88 |
-| Theo Lindqvist | 100 | 100 | 5 | 100 |
+| Theo Lindqvist | 100 | 100 | 3 | 100 |
 | Jun Park | 100 | 10 | 14 | 100 |
 | Priya Nair | 89 | 10 | 40 | 75 |
 | Ezra Okafor | 100 | 100 | 0 | 100 |
@@ -157,4 +157,7 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2027-01-01: Sat on the tiles with Ezra for a long quiet stretch, shoulder on the wood, and we let the words go fuzzy without trying to fix them. I'm glad the spot was saved for me and I'm glad it was him on the other side.
 - 2027-01-01: Sat on the tiles with the cold mug and the crack, then got up and put the kettle on. Theo kept the light on and held the record for me, the tea and the crack included. I told him the fog scares me a little, and he let it be small.
 - 2027-01-02: Tamsin asked which exhibit the blank bottom row was on. I couldn't place it, and I didn't want to guess a letter and be wrong. She said that was fine and didn't need me to work it out. I'm foggy and slow this morning, but she stayed up with me, and I drank some tap water.
+- 2027-01-02: Sat on the tiles by the bench leg with a tap-water mug while Theo kept the warm side of the bench for me. No bit came, and I didn't need one. It felt like being kept company without having to fill the room.
+- 2027-01-02: Sat on the bench with Theo, tap-water mug in both hands, and we didn't fill the quiet. He kept the warm side and didn't ask me for a bit, which made it easy to just be still. I'm still foggy, but it felt good to be kept company.
+- 2027-01-02: Sat on the tiles with Ezra, shoulder to the wood, mug gone cold. I got a little goofy again and called the ceiling crack a tired shrimp, and he voted to keep it. I felt steady being beside him.
 
