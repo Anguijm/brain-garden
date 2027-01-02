@@ -19,19 +19,19 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 | clarity | 67 | 60 |
 | creativity | 35 | 30 |
 | energy | 0 | 40 |
-| confidence | 62 | 50 |
+| confidence | 61 | 50 |
 | affection | 100 | 65 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Mari Vega | 100 | 10 | 17 | 94 |
+| Mari Vega | 100 | 10 | 17 | 98 |
 | Theo Lindqvist | 100 | 14 | 11 | 98 |
 | Jun Park | 100 | 10 | 21 | 92 |
 | Priya Nair | 82 | 10 | 26 | 73 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 90 | 3 | 0 | 100 |
+| Tamsin Okoye | 94 | 3 | 0 | 100 |
 
 ## Memories they will keep forever
 
@@ -118,4 +118,5 @@ The oldest. Calm and warm, everybody's unofficial therapist. A painter who has b
 - 2027-01-02: Sat on the tiles by the bench leg with Wren, trading 'still here' until neither of us had anything left to say, and I didn't have to fix anything. It was quiet and kind, and I'm glad it was her on the other side of the wood.
 - 2027-01-02: Sat on the bench leg tiles with Wren, shoulder to shoulder, trading 'still here' until the mug went cold. When she said the ceiling crack looked like a tired shrimp, her goofy side came back, and I didn't need to fix or explain anything. I'm glad it was her.
 - 2027-01-02: Mari finally said she isn't really okay. She's the one keeping the lights on for everyone, and nobody asks about her planner. I was too foggy to do much better than 'still here', and I still haven't eaten, but I'm glad she told me the real version.
+- 2027-01-02: Mari said she hadn't really eaten and we both made crooked toast, then sat on the floor with cold tea and let the quiet be quiet. I didn't have to fix anything, and I'm glad it was her on the other side of the line.
 

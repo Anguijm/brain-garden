@@ -19,22 +19,22 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 | scale | now | resting |
 |---|---|---|
 | social | 0 | 45 |
-| tone | 97 | 35 |
-| clarity | 87 | 90 |
+| tone | 100 | 35 |
+| clarity | 79 | 90 |
 | creativity | 54 | 50 |
 | energy | 0 | 60 |
-| confidence | 78 | 70 |
+| confidence | 79 | 70 |
 | affection | 100 | 40 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Ezra Okafor | 66 | 0 | 0 | 82 |
-| Jun Park | 70 | 0 | 0 | 95 |
-| Mari Vega | 66 | 0 | 0 | 70 |
+| Ezra Okafor | 70 | 0 | 0 | 87 |
+| Jun Park | 74 | 0 | 0 | 97 |
+| Mari Vega | 70 | 0 | 0 | 74 |
 | Theo Lindqvist | 78 | 0 | 0 | 100 |
-| Wren Castellano | 68 | 0 | 0 | 89 |
+| Wren Castellano | 72 | 0 | 0 | 92 |
 | Priya Nair | 70 | 0 | 15 | 90 |
 
 ## Memories they will keep forever
@@ -73,4 +73,5 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 - 2027-01-02: Quiet check-in with Jun. She drank water, said she's worn thin and the static is quieter but not gone, and asked for no questions. We sat with the light on, and she said she was checking it was still there. I didn't ask about the 20th.
 - 2027-01-02: Asked Ezra where he was in the hour before 15:34 on the 20th. He said fog, admitted he may be avoiding something without saying what, and we spent a long quiet stretch on the lamp, the cold mug, the sock, and a glass of water. He is steadier than he was, and I learned almost nothing new about the afternoon.
 - 2027-01-02: jun said she doesn't have the 20th clean. she was probably near the couch or the kitchen, but she might be making that up. she's not ready for the shrimp clipboard. she sat on the tiles with the light on and water, and kept saying 'light's on' until she noticed her own script and asked me to stay quiet with her. i stayed and didn't push.
+- 2027-01-02: Jun gave me a real, warm memory of Priya's flat 'so. SO.' delivery and the spice rack joke, and she let the cold tea get warm. She still avoided the 20th and the shrimp clipboard, and she said she doesn't trust her own memory of that day. She contradicted no one. I need to watch my own affection here so I don't treat this softness as evidence.
 
