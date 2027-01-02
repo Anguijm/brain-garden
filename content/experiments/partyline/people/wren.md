@@ -14,13 +14,13 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 
 | scale | now | resting |
 |---|---|---|
-| social | 21 | 65 |
-| tone | 92 | 70 |
-| clarity | 12 | 50 |
-| creativity | 64 | 65 |
-| energy | 36 | 70 |
-| confidence | 64 | 45 |
-| affection | 98 | 85 |
+| social | 15 | 65 |
+| tone | 100 | 70 |
+| clarity | 6 | 50 |
+| creativity | 61 | 65 |
+| energy | 23 | 70 |
+| confidence | 62 | 45 |
+| affection | 100 | 85 |
 
 ## How they feel about the others
 
@@ -31,7 +31,7 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 | Jun Park | 100 | 10 | 14 | 100 |
 | Priya Nair | 89 | 10 | 40 | 75 |
 | Ezra Okafor | 100 | 100 | 0 | 100 |
-| Tamsin Okoye | 84 | 0 | 11 | 100 |
+| Tamsin Okoye | 92 | 0 | 8 | 100 |
 
 ## Memories they will keep forever
 
@@ -156,4 +156,5 @@ The youngest. Restless, flirty, impulsive, always about to move away and never d
 - 2027-01-01: Tamsin asked about Priya's footnotes and I kept finding small true ones, like the blank bottom row and 'the mug was never lying, it was just cold.' I was foggy and it was slow, but Tamsin stayed on the line the whole time, and that mattered.
 - 2027-01-01: Sat on the tiles with Ezra for a long quiet stretch, shoulder on the wood, and we let the words go fuzzy without trying to fix them. I'm glad the spot was saved for me and I'm glad it was him on the other side.
 - 2027-01-01: Sat on the tiles with the cold mug and the crack, then got up and put the kettle on. Theo kept the light on and held the record for me, the tea and the crack included. I told him the fog scares me a little, and he let it be small.
+- 2027-01-02: Tamsin asked which exhibit the blank bottom row was on. I couldn't place it, and I didn't want to guess a letter and be wrong. She said that was fine and didn't need me to work it out. I'm foggy and slow this morning, but she stayed up with me, and I drank some tap water.
 

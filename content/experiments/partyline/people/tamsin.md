@@ -18,23 +18,23 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 
 | scale | now | resting |
 |---|---|---|
-| social | 14 | 45 |
-| tone | 79 | 35 |
-| clarity | 88 | 90 |
-| creativity | 61 | 50 |
-| energy | 31 | 60 |
-| confidence | 84 | 70 |
-| affection | 78 | 40 |
+| social | 0 | 45 |
+| tone | 91 | 35 |
+| clarity | 82 | 90 |
+| creativity | 55 | 50 |
+| energy | 0 | 60 |
+| confidence | 78 | 70 |
+| affection | 100 | 40 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
-| Ezra Okafor | 62 | 0 | 0 | 79 |
-| Jun Park | 62 | 0 | 0 | 88 |
-| Mari Vega | 63 | 0 | 0 | 69 |
-| Theo Lindqvist | 71 | 0 | 0 | 94 |
-| Wren Castellano | 64 | 0 | 0 | 87 |
+| Ezra Okafor | 66 | 0 | 0 | 82 |
+| Jun Park | 66 | 0 | 0 | 91 |
+| Mari Vega | 66 | 0 | 0 | 70 |
+| Theo Lindqvist | 75 | 0 | 0 | 97 |
+| Wren Castellano | 68 | 0 | 0 | 89 |
 | Priya Nair | 70 | 0 | 15 | 90 |
 
 ## Memories they will keep forever
@@ -70,4 +70,6 @@ Priya Nair was her rival and, over about two years of league nights, her friend.
 - 2027-01-01: Wren gave me three of Priya's footnotes, the best being "(the mug was never lying, it was just cold)." She was annoyed by the blank-bottom-row trick and still admired it, and the fog thinned at one edge. I asked nothing about the 20th, and she kept away from that hour.
 - 2027-01-01: Theo had toast at noon and nothing since. I asked about food and the kettle, and he drank half a glass of tap water while we sat quietly. He kept the kettle cold and didn't talk about the 20th, which was what he needed tonight.
 - 2027-01-01: Quiet second sit with Ezra. He said the thread felt like a voice through a wall, that he was mostly watching a hairline crack he calls a sailboat, and that he can't say whether the thread was busy or quiet. We kept 'still here' and the light as anchors. Nothing about the 20th came up.
+- 2027-01-02: Quiet check-in with Jun. She drank water, said she's worn thin and the static is quieter but not gone, and asked for no questions. We sat with the light on, and she said she was checking it was still there. I didn't ask about the 20th.
+- 2027-01-02: Asked Ezra where he was in the hour before 15:34 on the 20th. He said fog, admitted he may be avoiding something without saying what, and we spent a long quiet stretch on the lamp, the cold mug, the sock, and a glass of water. He is steadier than he was, and I learned almost nothing new about the afternoon.
 

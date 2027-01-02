@@ -14,24 +14,24 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 34 | 80 |
-| tone | 90 | 85 |
-| clarity | 69 | 45 |
-| creativity | 42 | 70 |
-| energy | 51 | 75 |
-| confidence | 76 | 70 |
-| affection | 84 | 45 |
+| social | 15 | 80 |
+| tone | 98 | 85 |
+| clarity | 76 | 45 |
+| creativity | 36 | 70 |
+| energy | 28 | 75 |
+| confidence | 82 | 70 |
+| affection | 100 | 45 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 10 | 0 | 100 |
-| Theo Lindqvist | 100 | 10 | 10 | 87 |
+| Theo Lindqvist | 100 | 10 | 7 | 91 |
 | Priya Nair | 100 | 100 | 0 | 100 |
 | Ezra Okafor | 100 | 10 | 5 | 97 |
 | Wren Castellano | 100 | 10 | 10 | 100 |
-| Tamsin Okoye | 83 | 0 | 0 | 100 |
+| Tamsin Okoye | 87 | 0 | 0 | 100 |
 
 ## Memories they will keep forever
 
@@ -157,4 +157,6 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2026-12-31: Spent New Year's Eve on the tiles with Tams. She asked nothing, just said morning hi and that the static can stay quiet as long as it needs to. I didn't have to be funny, and it landed more than I'll admit out loud.
 - 2026-12-31: Sat on the tiles with Mari for a long stretch with no bits, let the light stay on, and finally got the water down. Feeling a little steadier, and I'm glad she didn't fill the quiet.
 - 2027-01-01: Tamsin kept the light on while I sat with the static and the room-temp tea, and asked nothing about the shrimp clipboard. I got up, made the tea hot, and came back to the couch leg, which I didn't expect to manage.
+- 2027-01-02: Tamsin checked in this morning and didn't ask me anything, so I got up and drank a glass of water and sat on the tiles by the couch leg with the light on. We said 'light's on' about nine times, and I admitted I was just checking it was still there. I'm glad she let me sit without narrating it.
+- 2027-01-02: Sat on the floor with Theo, no bits, just 'light's on' coming back. Got up and heated the tea, which felt like a small real move. Theo didn't try to fix anything.
 
