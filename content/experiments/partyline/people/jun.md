@@ -14,20 +14,20 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 
 | scale | now | resting |
 |---|---|---|
-| social | 0 | 80 |
-| tone | 100 | 85 |
-| clarity | 88 | 45 |
-| creativity | 30 | 70 |
-| energy | 0 | 75 |
-| confidence | 84 | 70 |
-| affection | 100 | 45 |
+| social | 27 | 80 |
+| tone | 96 | 85 |
+| clarity | 75 | 45 |
+| creativity | 42 | 70 |
+| energy | 40 | 75 |
+| confidence | 77 | 70 |
+| affection | 79 | 45 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 10 | 0 | 100 |
-| Theo Lindqvist | 100 | 10 | 7 | 91 |
+| Theo Lindqvist | 100 | 10 | 3 | 94 |
 | Priya Nair | 100 | 100 | 0 | 100 |
 | Ezra Okafor | 100 | 10 | 5 | 97 |
 | Wren Castellano | 100 | 10 | 10 | 100 |
@@ -160,4 +160,5 @@ The goofball. Makes up games (he wrote the group's house rules for Fuck Marry Ki
 - 2027-01-02: Tamsin checked in this morning and didn't ask me anything, so I got up and drank a glass of water and sat on the tiles by the couch leg with the light on. We said 'light's on' about nine times, and I admitted I was just checking it was still there. I'm glad she let me sit without narrating it.
 - 2027-01-02: Sat on the floor with Theo, no bits, just 'light's on' coming back. Got up and heated the tea, which felt like a small real move. Theo didn't try to fix anything.
 - 2027-01-02: tams asked about priya's funny voice and i gave her the 'so. SO.' thing, eyebrows doing nothing, the spice rack by vibes. we kept the light on and i let the mug get warm without making a bit of it. i still miss her and i'm not ready for the 20th.
+- 2027-01-03: Sat on the tiles with Theo at 1:45am, light on, mug cold, no bits. We looped on 'light's on' and I didn't fight it. He didn't try to make the 20th make sense, and I'm still not ready for it.
 

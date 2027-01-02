@@ -22,6 +22,7 @@ happens), and acts on it. Every word below is verbatim. Run by Claude Haiku; an 
 
 ## Days
 
+- [[experiments/partyline/days/2027-01-03|2027-01-03]]
 - [[experiments/partyline/days/2027-01-02|2027-01-02]]
 - [[experiments/partyline/days/2027-01-01|2027-01-01]]
 - [[experiments/partyline/days/2026-12-31|2026-12-31]]
@@ -269,4 +270,14 @@ No leaks found.
 - **Theo** knew about the private chat 2015-dm-ezra-wren (Ezra, Wren): "i'll keep the light on from my side while you sit with the cold mug and the crack." ← Ezra's opening private-chat message: "I'm on the tiles by the bench leg with the light on and the mug gone lukewarm." Wren never mentions a light in the later conversations.
 - **Ezra** knew about the private chat 2130-dm-theo-wren (Theo, Wren): "I was mostly watching the crack in the ceiling." ← Wren's private chat with Theo: "The crack in the ceiling is doing its slow thing and I'm weirdly into it." Ezra brings up the ceiling crack before Tamsin mentions it, and later says it's "moving slower than it was earlier," which echoes Wren's "slow thing" and her report that the crack was moving sideways.
 - **Tamsin** knew about the private chat 2130-dm-theo-wren (Theo, Wren): "hey. still by the bench leg? the light's still on in here." ← Wren's private-chat line "I'm on the tiles by the bench leg" and Theo's "i'll keep the light on from my side".
+
+## 2027-01-02
+- **Mari** knew about the private chat 0800-dm-jun-tamsin (Jun, Tamsin): "hey. still wiped out from the tiles. not asking for anything, just wanted you to know i'm here." ← Jun's private chat with Tamsin (08:00), where Jun wrote about sitting on the floor by the couch leg with a hand on the tiles. Mari's first mention of 'the tiles' appears in a later chat with Theo, and Mari had no stated prior context for it.
+- **Ezra** knew about the private chat 1645-dm-theo-wren (Theo, Wren): "The light's on, the crack is still moving slow, and I'm just sitting here with you." ← Theo/Wren private chat, where Wren said "let the crack in the ceiling do its slow thing" and "the crack's still going slow." Ezra was not in that chat and had not been told about the crack when he first mentioned it in the Ezra/Wren chat.
+- **Mari** knew about the private chat 1645-dm-theo-wren (Theo, Wren): "still wiped out from the tiles but kind of goofy about it lol." ← Private chat Theo/Wren: Wren says "sit on the tiles by the bench leg" and "Sitting down on the tiles by the bench leg now." Mari opens her 17:15 chat with Jun referring to "the tiles" with no prior mention in that conversation.
+- **Ezra** knew about the private chat 1646-dm-theo-wren (Theo, Wren): "The light's on, the crack is still moving slow, and I'm just sitting here with you." ← Theo/Wren private chat: Wren wrote "the crack is slow today" and "the crack is still going slow," and Theo wrote "Light's on." Ezra was not in that chat, and in the Ezra/Wren chat Ezra introduced the crack and light before Wren mentioned either.
+- **Tamsin** knew about the private chat 1715-dm-jun-mari (Jun, Mari): "we can just sit with the light on." ← Private chat between Jun and Mari: Jun and Mari repeatedly use the private "light's on 💡" phrasing as a shared check-in (e.g., Jun: "glad you're here though. light's on 💡"; Mari: "Still here, light's on 💡"). Jun had not used the phrase in the later Jun/Tamsin chat before Tamsin did.
+- **Jun** knew about the private chat 1730-dm-ezra-wren (Ezra, Wren): "ok this one's harder than the shrimp thing lol" ← Wren's message in the Ezra/Wren private chat: "The crack in the ceiling looks a bit like a shrimp now."
+- **Tamsin** knew about the private chat 1730-dm-ezra-wren (Ezra, Wren): "i think wren's been refilling it again." ← Ezra/Wren private chat: Wren wrote "Tea's gone cold again, so I'm bringing the mug and sitting down by the bench leg," and "Mug's gone lukewarm again." Tamsin's reference to Wren refilling the mug in the later Ezra/Tamsin chat matches this, and no shown Tamsin chat mentions it.
+- **Jun** knew about the private chat 1915-dm-mari-tamsin (Mari, Tamsin): "Jun here, still on the tiles 🫠" ← Mari's private chat with Tamsin: "Mari here, still on the tiles." and "Still on the tiles. Light's on." Jun's first reply in the later chat uses the same unusual phrase, and Tamsin had not used it there.
 

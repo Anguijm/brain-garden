@@ -14,20 +14,20 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 
 | scale | now | resting |
 |---|---|---|
-| social | 0 | 35 |
-| tone | 100 | 30 |
+| social | 5 | 35 |
+| tone | 79 | 30 |
 | clarity | 80 | 80 |
-| creativity | 60 | 60 |
-| energy | 0 | 45 |
-| confidence | 67 | 35 |
-| affection | 100 | 60 |
+| creativity | 64 | 60 |
+| energy | 23 | 45 |
+| confidence | 53 | 35 |
+| affection | 92 | 60 |
 
 ## How they feel about the others
 
 | friend | closeness | attraction | irritation | trust |
 |---|---|---|---|---|
 | Mari Vega | 100 | 100 | 0 | 100 |
-| Jun Park | 100 | 10 | 14 | 88 |
+| Jun Park | 100 | 10 | 12 | 91 |
 | Priya Nair | 78 | 10 | 27 | 69 |
 | Ezra Okafor | 100 | 10 | 2 | 100 |
 | Wren Castellano | 100 | 100 | 0 | 100 |
@@ -171,4 +171,5 @@ Deadpan, dry, overthinks everything. Writes long essays about movies the others 
 - 2027-01-01: mari asked me to ask how she was and mean it, so i did, and she let me keep the light on while she lies down for an hour. that felt steady and good, and i'm glad it was her.
 - 2027-01-02: wren came down to the bench with tap water and we sat on the warm side with the light on. the bit fizzled into quiet, and i didn't fill it. i'm glad it was her.
 - 2027-01-02: Tamsin sat with me on the bench with the light on and didn't ask about the 20th. I drank some tap water, left the kettle cold, and didn't have to fix anything. I needed that more than I said.
+- 2027-01-03: jun got stuck on 'light's on' and kept coming back to the 20th and priya. i stayed on the tiles with them and didn't try to fix it or make it make sense. they're still here, and so am i.
 
